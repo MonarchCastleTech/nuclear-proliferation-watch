@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-11-28T08:28:39.764466+00:00",
+    "generated": "2026-11-28T20:35:52.857343+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-11-28T08:28:39.759949+00:00",
+    "issued_at": "2026-11-28T20:35:52.852950+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.4,
@@ -28,10 +28,10 @@
         "available": true,
         "score": 0.0,
         "current_14d_weight": 0.0,
-        "current_14d_titles": 9,
+        "current_14d_titles": 7,
         "baseline_periods": 8,
         "baseline_median": 2.3,
-        "anomaly_z": -0.78,
+        "anomaly_z": -0.91,
         "evidence": [],
         "retained": false
       },
@@ -81,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1790,
+        "events_considered": 1792,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-09-26T16:46:24.851842+00:00",
-        "score": 13.2,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 26.0,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 20.7,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-09-26T21:35:43.467300+00:00",
         "score": 13.2,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 2.2,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-11-28T20:35:52.852950+00:00",
+        "score": 0.4,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 2.2,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 38,
+      "iaea_titles": 36,
       "npwmd_entries": 1205,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "38",
+      "value": "36",
       "delta": "official indexed pages"
     },
     {
@@ -2145,6 +2145,15 @@
   "live_data": {
     "iaea_titles": {
       "signals": [
+        {
+          "title": "IAEA Visitor Centre Launches Pilot Programme for High Schools",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcFlYb0JBSzQyMWV5YzJXYkRwdFlqemhFbGtfVXhjaFZHLXlvRS1BY2dPQTRacFlHNlVXYTYxT241bWxNZHN5X3hDalEwaUR6U0d6TXI1RjVlNmFHVXlTbnRyREdEaWJ5eGNFUVJjeEZieXVYbGVPeDRBbzNITUdGaFd5ZHBqcy1MVlRIOGFkaFBybXlsYW9BUi1WOUFJZw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261126T080000Z",
+          "source": "GoogleNews"
+        },
         {
           "title": "Update 377 – IAEA Director General Statement on Situation in Ukraine",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWx4WTZkVld2UnBHQ3FPVlFaSjJiTzVqRXM0RjJkOWxnYlM3dU9ucTFuQm5pa3FhaFRvM1hYSTNTSi10aU8tZXk0c0JBNHQ2TTFtQ2RubF9QZzczOGpTdDBWOWhxOFJSSkVwb0Z4VHcwR0hDbVA2M25sVTNqYmxsZkpqS2xhVlNHQUpxamRVeXNVQXVnQnJDaXNzZ0FDNmdkVnFzbE5COUVyOXVtZnV3Rw?oc=5",
@@ -2326,15 +2335,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "Symposium on International Safeguards: Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pRk1FY1hxcVlJWmZ5M2UxSTVsejdQTzU2bDFSNVFXNmRuczVwQ0YxdHMxNnhiaXJFYTg1akJQVW9XaXRWdGlsejZmaw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261112T080000Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "From Concept to Implementation: Safeguards by Design implementation strategies for effective and efficient safeguards",
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYjNiSVFFVU9zMEFfWDBTVjlGZG5fTWI2MkJ3MW94U1YtRVJ3UG05RkRadjJpZW52VWt0SVVoS0RpMDlfRUxPd0wtQS0zQ0IzLUVfa3RuZFdjUy12Z2FoeEFJRmtxZlN3TXgxM1JZWkxxNmxBSEJXWDhQXzRBN21iSzZJaHQtVXA3UUdTeUZzWW81elFFeTdubDdQR1hlN3lyMDJ6YUNTNlFDQXZhZjlPWGlkU1NlVVpPclAtSmp4Z3BWdEI3d3pFQlo3S2FvS2JyMkVicW1YQ21VTVNIT3JvczZoN1YwR2JUUDh0eFNtN1FCM2lKd0RHb0Q0ZUtuZFU?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2359,6 +2359,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20160827T061834Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA Symposium on International Safeguards 2026: Call for Papers and Student Competition",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IU0lwcjViX1NfLVpWOGZWeHZ1YjRncVl5R2lhMl9QaDFiRS00NExHQ0ZpRjVzTmxDMXNHWUwySk9VSGRJOXhvbE1wNA?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260904T070000Z",
           "source": "GoogleNews"
         },
         {
@@ -2425,33 +2434,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "IAEA Visitor Centre Launches Pilot Programme for High Schools",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcFlYb0JBSzQyMWV5YzJXYkRwdFlqemhFbGtfVXhjaFZHLXlvRS1BY2dPQTRacFlHNlVXYTYxT241bWxNZHN5X3hDalEwaUR6U0d6TXI1RjVlNmFHVXlTbnRyREdEaWJ5eGNFUVJjeEZieXVYbGVPeDRBbzNITUdGaFd5ZHBqcy1MVlRIOGFkaFBybXlsYW9BUi1WOUFJZw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261126T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Long Term Operation and Plant Life Management of Nuclear Power Plants",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDlWMXpJN2tiaVh0aWo5QU9oZm5pWU5NZU5QdTFNbTlUbnJpTERITWdFdE8tdUhXVXppSEF0ODIxaVFRMFVjZXlLYjJhXzVXblpvRTFZLXQwWDFOSUlucXdjelVFVlkxVWlST1FiS1ppcjA3RVRXNXZUa1ZRdEFCcmZqdkozaC1tR1BWZmlHcEJnZnEtM1RPdk9FUFF4Q2tLS1lqZjAyNWl3a0QycUE?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261127T080213Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA Workshop Fosters Leadership for a Growing Nuclear Sector",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdkpKZ3JpN1RXUzVtNklNVjZaVUg0Z3R1cjNpWVBLUkNYN1Q3THJfeEZaaWFJV0FyWGx6X21yWlJaLWM5VXhxcmFkcG04NS0zek5XbkhXdUJEUW81RlY2NUw0ekhINWw2c1dKYTI3NXhId1RNczFNejRGZHpocFhoWFVZdG9jaUZveTRpbHRnTjZSdXR0d1J5SnNHUUpvcFk?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261126T083039Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "IAEA SMR School in the Republic of Korea Highlights Pathways to Deployment",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMUJNNzN5Qko0eHFJNHcwSmZtRlAtamlzSklVOTdhakdYOHZucnRRVUtETVk5Z0toR2NJUGVnOVRaa1JxcVZpT3NQTXVyTWVjOW51bGU0bFN2SmtCWl84bElGUlFNSGdRZHRBSHVqbk9oYzJwSUlWR1B1YmVKN3BkR1dwc3NJMXNDUWtsaGtFS0k4Y2xzUzFnYVF4X3ZETUozcWxkd3FTYlVrQ2NKcnQ3bQ?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2461,12 +2443,12 @@
           "source": "GoogleNews"
         },
         {
-          "title": "IAEA Reviews Progress of Zambia’s Infrastructure Development for Nuclear Power",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSENtRFVqLVBQLUp2NEF3Sm81ekE1eUlxTHNRVmFPdUdMb2k4X3FfMmVJd2R3cGduUkp5SHNicVVBbUVMN0ZiRm1yNGxCOUoxT3NsdTdtYzU4bEFvdjJNOGFjcW5iLVFyeEx4YmJ0enRxaEdoclBYQ2oxM0NISnFLQ0p3T2loMU9PZFJRdFhnVWxIZkhmRUd0d1UwZW81ZzItZ0ZJWG03bE8zdEZIVnBCU3ZxR0RFNUR5Q0ttVDV0OA?oc=5",
+          "title": "IAEA Forum in Singapore Explores Southeast Asia’s Nuclear Energy Prospects",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQzlxenRVZU1TUlh3VXBxaEpOVGJnaFJnZjhOTTRQOTRwNDhxRVBXVWNWOXNKc05ERFJDbzY0R2RkSjhTRFM5WHByMGlmNFRYYm1aLTZoOUg0NGlDNzNqVjAwU0tiUTRoWnJWYWMwVEJQb0Ytb0NaOUxCLXJYR09XUWdBNDhsT2xfNHd1RWhvWjkwS2hlZTRTb2JnSVAwNVlFVmlfdlBBVE10cWx5MHd3?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
-          "seendate": "20261117T155446Z",
+          "seendate": "20261125T132527Z",
           "source": "GoogleNews"
         },
         {
@@ -10198,6 +10180,22 @@
           "source": "USGS"
         },
         {
+          "id": "ci41581424",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1795891791550,
+          "magnitude": 1.78,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "14 km ENE of Ridgecrest, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581424",
+          "lon": -117.53567,
+          "lat": 35.66867,
+          "depth_km": 4.59,
+          "source": "USGS"
+        },
+        {
           "id": "nn00927525",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
@@ -10982,6 +10980,22 @@
           "source": "USGS"
         },
         {
+          "id": "nc75468117",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1795052839500,
+          "magnitude": 1.75,
+          "magnitude_type": "md",
+          "event_type": "earthquake",
+          "place": "2 km NNE of West Bishop, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75468117",
+          "lon": -118.446333333333,
+          "lat": 37.3786666666667,
+          "depth_km": 11.64,
+          "source": "USGS"
+        },
+        {
           "id": "nn00927157",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
@@ -11002,15 +11016,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1795042149480,
-          "magnitude": 1.96,
+          "time": 1795042149450,
+          "magnitude": 2.11,
           "magnitude_type": "md",
           "event_type": "earthquake",
           "place": "2 km NNE of West Bishop, CA",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75468072",
-          "lon": -118.446998596191,
-          "lat": 37.3748321533203,
-          "depth_km": 11.3599996566772,
+          "lon": -118.449,
+          "lat": 37.374,
+          "depth_km": 11.64,
           "source": "USGS"
         },
         {
