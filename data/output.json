@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-11-29T07:58:45.793149+00:00",
+    "generated": "2026-11-29T20:56:02.302749+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-11-29T07:58:45.788190+00:00",
+    "issued_at": "2026-11-29T20:56:02.296716+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.4,
@@ -28,10 +28,10 @@
         "available": true,
         "score": 0.0,
         "current_14d_weight": 0.0,
-        "current_14d_titles": 6,
+        "current_14d_titles": 7,
         "baseline_periods": 8,
         "baseline_median": 2.5,
-        "anomaly_z": -0.67,
+        "anomaly_z": -1.12,
         "evidence": [],
         "retained": false
       },
@@ -81,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1793,
+        "events_considered": 1794,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-09-27T05:49:13.492740+00:00",
-        "score": 13.2,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 26.0,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 20.7,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-09-27T12:29:10.476009+00:00",
         "score": 12.3,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 2.2,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-11-29T20:56:02.296716+00:00",
+        "score": 0.4,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 2.2,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 70,
+      "iaea_titles": 73,
       "npwmd_entries": 1205,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "70",
+      "value": "73",
       "delta": "official indexed pages"
     },
     {
@@ -2173,6 +2173,15 @@
           "source": "GoogleNews"
         },
         {
+          "title": "IAEA Director General's Introductory Statement to the Board of Governors",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSEwzMzYwQjVRakYxQnZmM0ppam5zLUdOSlZnMzMxeXk4b25DYnZGb3Zfa0lEd3A2ZFNCUWx0U0NmSFBIbXo3bWQyT0FJQlZYUkU3bVA3RTZ0UHY4NzM3OExDb2prXzlSZzltcUMxUFVSVURZMHJkbDY5MmRSYW95T2ZXbXh2M2tORG9fMmdNcVVSZ1FEbm5RbGx4TF9DM29INl9nMzhkYUFXaDg4dGMtcG1SMWwxTDdVQmhlMklSY3NEUmNMOEl2Vkxn?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261118T080000Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "Update 376 – IAEA Director General Statement on Situation in Ukraine",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObjJ0T2Fwcm5XcWk2dlJieVN1Yl9nT19lQzVuS2FPOVFOTHNnVkFlMDQybFotcVhqNmRxQmxSVGwyaHh4eFFNSnJCWTRreWlycDNKcm1XRjZuZUxtLU81MTZ4bEFJSDZVdy1WMTlDLTRHQXRua2E0bmVqcmVDbFFFcEdoZm1Vc2xFSGhCX19mU0w3TDZmeVNZbDlWNG1vMDlIRHcySzBKTjAzb0ljREVjSw?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2182,12 +2191,12 @@
           "source": "GoogleNews"
         },
         {
-          "title": "IAEA Director General's Introductory Statement to the Board of Governors",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSEwzMzYwQjVRakYxQnZmM0ppam5zLUdOSlZnMzMxeXk4b25DYnZGb3Zfa0lEd3A2ZFNCUWx0U0NmSFBIbXo3bWQyT0FJQlZYUkU3bVA3RTZ0UHY4NzM3OExDb2prXzlSZzltcUMxUFVSVURZMHJkbDY5MmRSYW95T2ZXbXh2M2tORG9fMmdNcVVSZ1FEbm5RbGx4TF9DM29INl9nMzhkYUFXaDg4dGMtcG1SMWwxTDdVQmhlMklSY3NEUmNMOEl2Vkxn?oc=5",
+          "title": "IAEA to Host Symposium on International Safeguards, 9 to 12 November",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMW5KV09KOXNkTGV6NWVMbDFEZXZpZ3ZIejI1azVPY3ZtaDBwVHk1RUNqdkw4Z1UwOVhZc1BEbUZrUzdJZkltYXhTeXlHNjJiYUN6bG1MQkxLZ1FPa0E4Q3kzM2sxeUVSZWJ2SXZCbG1zbnJxdFpVbHhTVjdRM1pfTmtfR1JzcGs0R1VzVUZtMDQtakdiS0pzaVc3WU04c1VnZjItTllmYnVTNVBHdHFmbnZMT2o?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
-          "seendate": "20261118T080000Z",
+          "seendate": "20261105T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2201,29 +2210,11 @@
         },
         {
           "title": "Safeguards: Our Shared Responsibility",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcHJaRC1rOXRjdnR6U09veVhTbVhVNnJ5d1BJUDJrNER1MTVRNmZiSmxjcklob3pXZEdocVZGNS1ITzNXOUhGejREdzBGc3UyeVdSWG9lc1lDMElFT0pERjFUNmVYSERqVFZ3NGZoT0FmMWlxN3FPa29GTWF2UF9PZGdha1ViSWUta0k5Z013?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWNkFHVUM1anVJQjk4X0N3ZGJ1YkZwUE9FYXVHR1RyaTVWUkJDYWU0cThhMDJ4Wmk0SkNPZEZ4bnRMWjFmVTB4eC00SQ?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
           "seendate": "20261109T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA to Host Symposium on International Safeguards, 9 to 12 November",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMW5KV09KOXNkTGV6NWVMbDFEZXZpZ3ZIejI1azVPY3ZtaDBwVHk1RUNqdkw4Z1UwOVhZc1BEbUZrUzdJZkltYXhTeXlHNjJiYUN6bG1MQkxLZ1FPa0E4Q3kzM2sxeUVSZWJ2SXZCbG1zbnJxdFpVbHhTVjdRM1pfTmtfR1JzcGs0R1VzVUZtMDQtakdiS0pzaVc3WU04c1VnZjItTllmYnVTNVBHdHFmbnZMT2o?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261105T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA Safeguards Symposium 2026: Programme Now Available",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY3BmUk0tWnFsVVREWE1IQnlUZDJFeHZ5Um83RF9YU1JaTU93MU96bFdvdlRkbWRXUWhSOFdPdmgwYWhBQUxFY2Y1aTNYRXBfa1cxMXRweFJZay1VVVAxZ0l4c0tNYlFQR001QXYzamZaQUlhN3RPaTgtTHFxeTNtVEhyeW91QTdmckkyUjBOTXJjVW1J?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261030T070000Z",
           "source": "GoogleNews"
         },
         {
@@ -2344,24 +2335,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "Implementation of the NPT safeguards agreement between the Agency and the Democratic People's Republic of Korea",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83WTd4b1VnaUUtLVUtdTVNZlhudnpDZTd0eXJ1NVNCVVNtanJ2akVONnZBR0tINW5zaEdqbnRETVBPb0hUMFZvYw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260916T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Social Media Toolkit | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ta3FlWTRKdEIxS2FsTjhxcDlxV1VUSHQtdlVmaG9KT2ZEZDJxYzNmMEhpSzlVQl9ibmMxdlEzZEFJeEtzeVF5Y3h2aURRaHVmSThzaFlQbGxCRWhsNDAwYm1KQUs2Zw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261112T080000Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "Nuclear safety, security and safeguards in Ukraine",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GUDNjcnpmOXJmLWVySnZtVjI3djlFS3hBZHZJLWV0TTUwWVFwUUVrcU5PVjliSDdxWkl6MFRjOGhsbW1XeDFmZzNR?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2443,12 +2416,12 @@
           "source": "GoogleNews"
         },
         {
-          "title": "(SEP/02) Experimental Verification of Integrated Pressure Suppression Systems in Fusion Reactors at In-Vessel Loss-of-Coolant Events",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lbV9rbE1HTUExOUhWODIyRi0zVHRZaUxBVC1wVE93VmFFaGVjODU4X3phQTVoZ0Q3eTAyREh4UzMzYy1fZkdkMW5NZWRYUXBRN1dCVi1hTElzWVZhMEVTS1dUeXZjQUdjNHl6UnFwNEU3OTc3LVhnQWM3ZjI?oc=5",
+          "title": "IAEA Safeguards Symposium 2026: Programme Now Available",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY3BmUk0tWnFsVVREWE1IQnlUZDJFeHZ5Um83RF9YU1JaTU93MU96bFdvdlRkbWRXUWhSOFdPdmgwYWhBQUxFY2Y1aTNYRXBfa1cxMXRweFJZay1VVVAxZ0l4c0tNYlFQR001QXYzamZaQUlhN3RPaTgtTHFxeTNtVEhyeW91QTdmckkyUjBOTXJjVW1J?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
-          "seendate": "20260903T070000Z",
+          "seendate": "20261030T070000Z",
           "source": "GoogleNews"
         },
         {
@@ -2773,6 +2746,60 @@
           "language": "",
           "tone": 0,
           "seendate": "20260903T011515Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "70th IAEA General Conference",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14Zjl1Unh5dnZveDJ6alZFWklORlpidVFINElxZkRXQ2s3dUNvWi1jOU1QQ1BfeV9fRTF2NkVLVnVjOTNZdTlSenFFNlBmS2tyYmVIeXVnZ1hqZlB3ODR6aFNhWmlOUUxUYzJMSDI1eThycGc?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260918T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "STATEMENT",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11ai1PTTE1VXo0RGpINVM1blFiSWZxVVFOV3pQSzNwc2NvanZUdnE2VnpkaEVjVWFPZjJMeGswOGRlakgxRlIyN3hTcXp1SUxUU1d4UDByWnZ6WXRnU3lvbFZyN0xDWDhqN1l3ZHJFME01c19l?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260915T163101Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "The Syrian Arab Republic Signs a Country Programme Framework (CPF) for 2026–2031",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdVdodVMyaGlROXplekhvY2hkNy1HNG9yOFRsNGhienZqNWI3SDF3aGp2ejZGVG05bnBMNW1Ba28xNnZ0M1FoSWdnM3hUZ3pZcWF0Ulc2bm14RTJ5QkFNQnd1WmxWUUVBLTBOWng5V2VSMGJ1S2pVME81dFNVVTRkdDRFMWloTF9MTVExc3RZR0dIVEk4ZEhvTFZ3Z2NUUkkwUVBHREN0Y3pjMXRhdlNqdUdJSW8?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260916T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Relevant specifically for the LMP in China (hosted by Harbin Engineering University and China Atomic Energy Authority): - Artifi",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11U1BqWmpPaTZZY1RrM1ZqOEMxOV80OEotNlhlZGR5UEJCMGxsZkZwSE90Q2UzLVAwWjRiNGVxQnVod3lubmdlVHJ2YjlfLWVuYm8zYTFYMm16V3J5X05pVU9iN2FFR1ZaNGF4UXpxa2ZrVnlhNVZ5MXFR?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261126T232848Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Project Listing - CRP",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Pd2tXYmtVb2M5TFdUVEtzMGloOWtIcUVadmtidUhnS192dEpBMDdnQkdtQTVIUi1kYldJdjJLRUlUZnQxVnkydmhNYXp3QVZMbkVTbWhkMlZsTjQ3Zkp0VGI4blhPaVVUS1YxTjNpdw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20251122T215710Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Tritium Level Far Below Japan’s Operational Limit in 23rd Batch of ALPS Treated Water, IAEA Confirms",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQkVSMDNSRGZsbTFWNDZOYmU3bE4wTTl0clNhZS1mN2N1NTZLVngyX19PWXFaMVpNOXM5Sk9ZYzZ5MVFjaUtfRkpSZF9NLU9KcmFZMzVnM2FYajVwd2ZuSnVVNy1heWhxWUZkbHNJQ0t0WTE5Y2tkdHQxMng0SEtMTWdiX0t3WFBBdzV4THlMb3Vxd19ONDAxTE5QVkVXU0ZzUkhqTUExRV82VUJPX1ZKZE4xNXgwMnZ0cTFkODVzLVJ1cFdDeWJubzZKbFBOM0x4dFdsZ2NPUFV5aG8?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260831T070000Z",
           "source": "GoogleNews"
         }
       ],
@@ -10486,19 +10513,35 @@
           "source": "USGS"
         },
         {
+          "id": "ci41582624",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1795955626650,
+          "magnitude": 1.54,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "15 km SW of Olancha, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582624",
+          "lon": -118.10683,
+          "lat": 36.17733,
+          "depth_km": 6.23,
+          "source": "USGS"
+        },
+        {
           "id": "ci41582096",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1795918957420,
+          "time": 1795918957440,
           "magnitude": 1.55,
           "magnitude_type": "ml",
           "event_type": "earthquake",
           "place": "22 km NNE of Barstow, CA",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582096",
-          "lon": -116.964,
-          "lat": 35.09267,
-          "depth_km": 0.48,
+          "lon": -116.965,
+          "lat": 35.09317,
+          "depth_km": 0.76,
           "source": "USGS"
         },
         {
