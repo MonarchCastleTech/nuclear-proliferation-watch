@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-02T03:37:53.357756+00:00",
+    "generated": "2026-12-03T08:18:28.060127+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-02T03:37:53.352325+00:00",
+    "issued_at": "2026-12-03T08:18:28.054292+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.4,
@@ -28,10 +28,10 @@
         "available": true,
         "score": 0.0,
         "current_14d_weight": 0.0,
-        "current_14d_titles": 7,
+        "current_14d_titles": 8,
         "baseline_periods": 8,
-        "baseline_median": 2.5,
-        "anomaly_z": -0.84,
+        "baseline_median": 3.5,
+        "anomaly_z": -2.95,
         "evidence": [],
         "retained": false
       },
@@ -46,8 +46,8 @@
         "removed_count": 0,
         "added": [],
         "removed": [],
-        "publish_date": "2026-11-20",
-        "sha256": "89b2a6d6d825d3a0a5033c9d523ef8a5e05a0b766ccff1ad934aea7436da49b9",
+        "publish_date": "2026-12-01",
+        "sha256": "f97466c0c602c0924a403d139887fd76aa636c352ad9863f45e5823e47ad8a08",
         "retained": false
       },
       {
@@ -81,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1796,
+        "events_considered": 1799,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-09-28T05:54:21.535233+00:00",
-        "score": 11.4,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 20.8,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 20.7,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-09-28T14:30:52.913368+00:00",
         "score": 11.4,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 2.2,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-03T08:18:28.054292+00:00",
+        "score": 0.4,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 2.2,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 74,
+      "iaea_titles": 52,
       "npwmd_entries": 1205,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "74",
+      "value": "52",
       "delta": "official indexed pages"
     },
     {
@@ -2146,6 +2146,51 @@
     "iaea_titles": {
       "signals": [
         {
+          "title": "IAEA and International Laboratories Confirm Marine Monitoring Data Reported by Japan under Additional Measures",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYWtFTzgtdGQyZEY1WmhvOUJXUVJaazhBZTNiR19RZlN5cE1ncjVDUW91UnpUWXZUMGNXdkgxVXpfWkZHR0tRNHJqN3VnVlNKSU9KV092Z1RpRTYyUDRldURaNVpqRHlDLVh5UXlSMi1xOVYzbUl3b0dmeVB4OThPOWFEV1g2cENnUkhLeHIwVFIzNFVoMXpVVGxBNGlVYzhic2dRT0ZsTHJldXdxd3ZSaDMyUjdlTzUxS1BWRG1oMS05cXR4VGwtR0JUUFpKVm95NEFzVUtXeXBIc2xwQnFVVXMzS0ZGTUJzYUN3?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261201T073941Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA ATLAS Initiative Holds First Steering Committee Meeting amid Strong International Participation",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU2s4RGZYa3FZWVdLUUtMZkEzMmMxNTJDVjZyRUd2UWpsM0lUY1djaDU5RzdUT24waThVelF4cGtRZENsU05LR1JUV19HOUd1eUdkU0NrQ0ZTcjhMbGVFSDBaZEQ3Q1YzaFpNanVSWXBxTWZUaC1BSEFwSHVUQzlGN19raDR2UFJWTFZKTi1uR0Y3MjhlM0h6Sm0yZUF1dnAwbTBxYkhnbGZIbU5wdl9LandncVpEMzNxYUxVMU1ER0RXa0xaTEpOdmhSdVU4NVJTUTJwSW8yOElrRkdIaWVz?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261201T093909Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA Symposium to Explore Latest Advances in Nuclear Energy Research and Development",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGVfWUtQTUg1YU5YTWZXd0FfRnl5V0NCQ1JwWHhQWUJHY1U2MldrN3BteVNGRGJ2emVCQS10eHpMSXNZeUl5aUw4LUF4Wk54ZWhZWHpKYXp1eU90V1E2TGhrUThLR3FRUm01Z1F4NVJJM0F1NU9fU3NtcnkxTW1tZ3ViM0VrM1N6YmlUOXN0M3EzS0lXV045VnY4dXk2ZTlDOW84dmZsN1c3WUljamFkdEYtY0huNkg0NFBQZA?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261130T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTUo2Z2JzcGZzNGtDZFJLb2dFWS01TVV0NXlOYl9nUURjb1RUTVhQWlVVeDZtUlljT2w3N3c5NzRVRXBfUUpEQ3B2UThFNXkxUHIxcDV0YzZ5ZmgtOGJjOTlPRlFhQUgyWGdkVzVLNXd4R2tqMTNKY2pOLUlYT0dLMHhzeFpBNkt0dUttOVJOOU83ZGxSbHlkRA?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261202T123000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA Follow-up Mission Reviews Finland’s Nuclear and Radiation Safety Framework and Radioactive Waste Management",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdzh3Z3Ytb2swUEtnQ0ExenNvQWtKRkZEQUxEZy1KZzlOdVNhRjctUTJ3SUpPZzhiWGhwbVBzVldDbWVKNnZRVjNyenFYLTZUaVBudmpvdVhJQXFRU1d0eGVGcmZKZ0JFZDRjTWJ5bkR6RTNKWjNxX0c2Nkxrd19uVmVQN2dwQVJvQmpUSlQ1bHdVZUh4TWxoWDlYWGdMUmNVanlrdjd3ZF9vYTFsQUc4NDIybkJpQUJ0MGJoNUFQSVI3SVhpVVdaVVdtOWcwVF93eG5LeXJCSmJoVzMxaEprdUtkcjh6eEZ2Tlc2cEh3?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261130T160547Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "Update 377 – IAEA Director General Statement on Situation in Ukraine",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWx4WTZkVld2UnBHQ3FPVlFaSjJiTzVqRXM0RjJkOWxnYlM3dU9ucTFuQm5pa3FhaFRvM1hYSTNTSi10aU8tZXk0c0JBNHQ2TTFtQ2RubF9QZzczOGpTdDBWOWhxOFJSSkVwb0Z4VHcwR0hDbVA2M25sVTNqYmxsZkpqS2xhVlNHQUpxamRVeXNVQXVnQnJDaXNzZ0FDNmdkVnFzbE5COUVyOXVtZnV3Rw?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2161,6 +2206,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20261126T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "News",
+          "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1peHczZzFqc0xPRGR6N1NlaFVwVXpFWF9CZ2JQaUNUQUI3dmxJeERMVmZTTkdIZjhNRTNoMA?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20160825T205731Z",
           "source": "GoogleNews"
         },
         {
@@ -2254,12 +2308,30 @@
           "source": "GoogleNews"
         },
         {
+          "title": "Nuclear Safety, Security and Safeguards in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9McmxWZHNWUE1UZUFFenhyOXg0ZlFadWFyMEJ1S0NBZUhidnpBaWw4Rlh4dTJ3T3dyS05HMk1EY0JRTHpRNmc?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260911T070000Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "Implementation of the NPT Safeguards Agreement and relevant provisions of the United Nations Security Council resolutions in the",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ycHNHQkFQbFNWWGpWZVJJX2FfcFVyRUlwRk5KYVliOVdfenM3MDNqZHFUQWdjMGNBdkJlWHpqMGo1dnpLNlJUZmtVMFo0Z3RNYldWWjVxVDJZSEsyMWdJRzNyUFZPZw?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
           "seendate": "20260901T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Application of IAEA safeguards in the Middle East",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE45QWtpajZpM1hFVkVVSXZJandqYkhCVmtXMjRTcVpaMmN2aXVpdVVzb0xEX2drdkZUeUdhY1ZYRHJfd05GSXJkMEpB?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260916T070000Z",
           "source": "GoogleNews"
         },
         {
@@ -2452,15 +2524,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "News",
-          "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1peHczZzFqc0xPRGR6N1NlaFVwVXpFWF9CZ2JQaUNUQUI3dmxJeERMVmZTTkdIZjhNRTNoMA?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20160825T205731Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "Nuclear Safety, Security and Safeguards in Ukraine",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFWDZ0ZzQ0Zlpha1hqWWJsTkxhUTdiMG1hYmdIZXFxaHh6V1FPSHNPOGRHdWduZ3dHS3FVYXF5V0hKT3g1QU9EQzRfXzlsRXhlNTVKS3d6QVctRldzM0NRWjVNRWxNWTBuZE1vSEVCU29JNUE?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2515,15 +2578,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "Nuclear safety and security | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EWnh2dkZYTWRsT1hBU0hpdmRaR0RYVnB2YjJNazdnb2M4YXdnbjEwMjUxeDh0RkJwcVZaNER1anlDUWNvV0IxSGJfcmlzUi1nQUF0c0dzTG9nSDRacURpQ29YMlA?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20160826T162011Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "70th IAEA General Conference",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GMk81SlhMQ2VKRTV6WU9NeWRGNVQ3NmlUTTdabUZHdkx5WV9wLUE0R2lrZWxlcGhJMkwwOURjQVZoMUpDLVZVbS1fR3NQcEc0b0drS01fYnhzMmp6dXFfZEo3TWs3MERDcWt4Sm9ySUhJclMxUEZDZWMxR2Y?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2557,258 +2611,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20260918T183947Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "International Ministerial Conference on Nuclear Power - Provisional Programme | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnZQVUlTS0loZlJOenFISElOWnJaWF9nM0hfeW02akNuOHRKY2dGUDFRcjJ6bEpKSzFnMTFKSUREbVdfdWdYUmtXZ3NieElkSTlvbkhiZHVYMURlcGotYWlIOG83dDhvWWpzNnFRT0pIeFBmZ2RoeUdRcDNRYTFrWU5RTXQ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261029T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "INFCIRC/1439 - Communication from the Permanent Mission of the Islamic Republic of Iran to the Agency",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEZUdVeXQ3eGw0SFZSUzNINjRTckwzQUxrUzlmOEdJVWdidG4zeUpRd3pGdzE0WWhIZldUYmZTeWJFNVNacl9kOGNrRmxMa0h3dnNxWUY3SWhqQUdTMTdhOGUweFJyd1JHWFpPZzNqdmswQQ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261111T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Rafael Mariano Grossi | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55OXJZWUVIRFBqSFJtNXRubUVQWEg0TXNZdG9CdzZWUTBFcUx1MkVOMUEyeXlCMXRDS0dFSXFfMjRrdGZoSEpDaDdhc18yOWpOTzhCY2UyMmQ3T0U?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260313T194636Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Services Series",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kcDRHQUJLbjVjLU5OZkdsR0hwS1JoSW1ZTkdSRFpVeks0RTctTEI0VldYS1V0MllwampPMHlxVzl0SHNCazZVUmZyNDZZMmFTd1k1elBqOVJocngxc2lRdXU5ZWNfeV8wT0p0aW91T3I?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260930T233625Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Upcoming events",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GM0RxM3g3MlF3SUlEb1NpdnJqdlFtdG9aUmxBdEVaVnZyY2FUc0FpS3JtbG90NzhpQ1pqM2hUT0E2MEtB?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261024T211028Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "TECDOC Series",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MWlRWSUFEc0JRczRwOTNSdUtOMlFrc05ZT2pIZFFhaktmdkFnRnJpYWc5NWJDVy1KV1FUZ25ZY2djdXVxNEU1bE9XdzZranI5dmxPckNkVkRMVjJfSVNwSU53ZEJxS3JPOEtfQ3hXVQ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261007T094510Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "INFCIRC/1416 - Communication from the Permanent Mission of the Islamic Republic of Iran to the Agency",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rVXhmcTNoS0w1VnRGdHVIalh4M0RtODFUVFBUNHRKYzRYYTVPcXNfM0Zqb2t5UWRIbWViblNLVDBUN082SC1NQTEtLU9nVE0yTV9WVS1EaUpJdFVXZXI1ZWJaS3hSOEJKUUFfaUNvT21Xdw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260908T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Joint Statement - ATLAS Ministerial Launch Event | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRmdYck85QzhxUEJqZVVPdmlJNzJyelVVZm5WdzRRSVMyUnhaN0swdkF1V0JVVXFDY2Y5S0lDOTNVRTJ1MXgydE5XQUlyTUlNRjV3Vy1nMDBOcVdPR1Fmc084dlF4YjdZODVRZUJwYU5FOFpxQUdaNTFwMTYwOEpBSV9aM2M3M21KZUZpMmpob2FEeVpWcVE?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260826T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Past Events Listing",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9XbEtCT3Ixekd5eHBSd1FWUU9fcS1Ma3dtMWNhM3JDTTRSZDRzUzg3SzhjbnR6MkpQRHFlZXptS0ZNTDRnUFE?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20181122T115540Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "What You Need to Know about the IAEA General Conference",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMDZVNUN0dndNRFE4Ri1lRGtJNVlKMXAwNlFCNDdHTzh4cXl0WUhDSUgyc2RNcTdKZzU3ODFicnNJUkJwTDQ3cEdkWHRJMGpzX0YxNGtJNS0zbkE1cHdUUm9jRkNrNVdyOEw1cFhUcEF6OGN0eFJnVlVYa054M2ZfSERQbm44a1JyZ2FjSE1OYk1nRU9sbkE?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260910T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA Launches ATLAS as Countries Explore Nuclear Power for Shipping and Offshore Energy",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMkFxQ0tKejgtSkszMlpJSjQwRnFHUGpUUUk5d1YtQnpjMWFHOTk0eHQ1dWJ1LW1LcG4yb0wwYUtVM3VjTWdfQVFUcXpkUXRubUJOUGtjU05haW4wcnhBSXJKc1dqb2FVWkJJdmpfZTdsaDF1TjhKaEd3ZmU2dl9iVUpseFFlemtWRG85cm1DQzFjRnU2R05wSV8yY1RmNmRLa053RkdpUWRRdDJudDdLdjVwSnBaOWItX0lqWExzOHFzbTVuN1NyRG5ZVGE?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260826T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Timor-Leste, Democratic Republic of",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lNW1jMXBhSS1rTjVLUDlVbUh5cjZMWFlkV19uREtKejQ4MDZJR2JuWkZnRndLUmx4eHcxRFRmRU5rYmNwMnR3Y2dnX1R3LTBMRzJyQ2h2VFJLT185NGsyUS1SNFYzTGszUTdjenhTeWZtMXNUZVE?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260921T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "General Statement Delegation of the Republic of Indonesia at the 70th General Conference of the International Atomic Energy A",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44VnMxamREYVdSbmdPaDFYTmtrdk9qcVRFeWhhSWdocTR4WEFjMDRRdjR2THhfM2tKUXRrQUFvLWFybnJOYzlfR1BlZS1wa051dERMYUdQdWdObWFublctSndQekpsZ1cwalV2NlgxQTdvTkpaYXl4Zw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260918T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "- Draft -",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLMFhITk1pcXdEb3FuUWpyVWZoMVNBdFBCNnE0VzdSTF9WdnNEME9ULUQ2QzloT09ETkZBWlRTWnc2ckFkZ1JkbHkxb0VmU0hVUUxZdWpqR1hkdlQ4c0hvcnNOVnp1cFpuSVJ3Z1V5SW5oQVUydTlz?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260918T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Videos",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lQm01SUNjLVdMQ1JZMzI5VE92eTBURjMxVUdtQldCUmNNVC1KRTNzNlZRd1Z2SUNuVDB1VUlFU2k0c3R3TTktZm9OOHY2cTZGUk1BZVpzdkhTV2U1?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260915T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Resolutions and Other Decisions of the General Conference | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oazMzcGoyWlZRYkY1cW1HRmJnRi0xZXBxcUk0RmpvbnBKajhZeTlBSEd0SUJLaVRwSmhGNVZVNDVJYlhmUzk0R0J2WEpKVnJy?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260826T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA General Conference Elects Argentine Ambassador as Conference President",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVlHamFFZFp5TlZxS3RQazJMQjF6WnpUQ3EyNXlBdUlOZFhXckdWV3Y1bHVVaHZneFV6NFZRQmV1V0l6WWxxaklnbGpjMFpncDVWd3NpdkRUSHoxdmhXZVpVY0JTZEM3ekVnWm5RSTF1aVdUUWM0NktnS2pyRjJBc0JsT3V2cDA2bmVmWXlxdXJDTk1nSG84WjhiaG8tRHR1VHJ1YUhkQTV1OGYzMjlkbw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260914T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA and Urenco Renew Partnership on Workforce Development, with Total Contributions Exceeding €1 Million",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRTdCWWlhSndUR0F0eWZ5cHVOS24tNEdvRFQ2cTZXYnBkcFJVZzRkQW1Va1lQVmVpWnV3RlVFclhXMEdFcFpEMHRta1RNVFNTelVKM2lZMVdxU3ItSHVJOUdsSEdQNGlQWGRZNFBzV1dOTU01N056eUliS3ZGMHJKRzczcWxBV1NtU2p2MFBybUJqaUV0c1NXTndLR0RqbmE3WTNtLVpaWU5mNkRkWWZlcmNOeng5a3YzYmlpZll3d05jcU83LWx3aGsyQlNnQTFlY0gwZno1VUJWcjA?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261201T050000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Update 376 – IAEA Director General Statement on Situation in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObjJ0T2Fwcm5XcWk2dlJieVN1Yl9nT19lQzVuS2FPOVFOTHNnVkFlMDQybFotcVhqNmRxQmxSVGwyaHh4eFFNSnJCWTRreWlycDNKcm1XRjZuZUxtLU81MTZ4bEFJSDZVdy1WMTlDLTRHQXRua2E0bmVqcmVDbFFFcEdoZm1Vc2xFSGhCX19mU0w3TDZmeVNZbDlWNG1vMDlIRHcySzBKTjAzb0ljREVjSw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261119T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Update 375 – IAEA Director General Statement on Situation in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2tzZ1dPVS1HZUdJTUxzdzhtOF9pSmc3a3Jia3BxNzdjYzhGTGh5d1YyMTlmYUt5UDZtWFE2eVZKYnVyNnJTZmlocUhvdks2eVlUUzJQRU9CZjJjZUN4VjhWWVlYX1BJaDhBMk9RbnF5cFFsWEVaNUx5ay1UdUhiMEJqZkh6MzFSR2FleTJQZ2ZkNXk1NTk1ZkFhakFvZjZUbTlxZEVLbVM0T1RfaWloZQ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261114T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "International Conference on Advancement in Radioactive Waste Management: Innovation for a Sustainable Future - News | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tWE5lS0p2Y3R2SnduRmNpUEVNblR1Vjk1RUF0dTI3X29mQTlaWkgxS3dXd3JOSGdCaHRFdklWUTJSUkZBS2c4UUlDc1RUWUps?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260829T141919Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA and Syria: Chronology of Key Events",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJb2w5TC1hdTV6VVdRZ3RwOHQ2TmpGT2VvbkNIcmlCQUVFaS0ta290Q2FQSUdaMWxOcXhYT1NpeGROYy1zWWVOVVlWTU1mZWJ4MmRQNkxsQjF1U2hnSXA5b0xuZ2czYjh0bFBqY0hUbkNLSWt2VWc?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20150125T160401Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "International Conference on Fuel Supply Chain for Sustainable Nuclear Power Development - News",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sd0YySk1UR2YxdTVyRi0wZU9qbmlHUDcxbVZ1N1N6RHVnQkZndjRadE9Ydnd6eGdUeUxQT01KNUk1aDE4T1p0cXhkUXluXzg?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20251018T220029Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "International Symposium on Standards, Applications and Quality Assurance in Medical Radiation Dosimetry (IDOS 2026) | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NaExYUHJHdDVQdnNRaUtkMkZCTzAwdVgtR0VBZ3ktX3A3ZDEybTBSdkxqQXNwc0tic1Q5dURuRUUtM2VnWkZJb2RXb08?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20250929T073247Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "International Ministerial Conference on Nuclear Power - News | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DM0RKa0lEeFlYamhFdU1adDZCSEYwMVhHdE9ONXF4WklQeVBBTkNfSTBVY3c3bGhzaDBEV2lmcW9BbXF3Rm1DQkNSSHBHSnBpR05BTE51T2Z0eEhKd0NwNmVWRFd6blc5NnZzcUx2OXByZEx4ZnBsY2VDV29mQQ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260318T051632Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "International Conference on Radiation Protection and Safety: Promoting Harmonization, Enabling Innovation - News",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GTDRwTEpaUHU2czFST0tlYXF5eWIyWlVMYzlCZXBiTVh3LV91ZXdLVmFzQ0FtOXZ6UFhtQ09XbE1PTHRJclBDS0Y4cThFcVRLWS1QcnpB?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260902T090846Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "International Symposium on Trends in Radiopharmaceuticals - News | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40LUpJX1BDcXh4RGo0ZHM3WWlLTHBJOXBTUnBITkVZT0JkQlZ4eld0U3ZhdXFtSGdyaDRIMzRjVFhmaHlMQ1U2eTdFLUlOanE0dHc?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260512T093618Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Technical Meeting on Nuclear Fuel Cycle Options for Current and Advanced Reactors",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zX0ItY1lqRDFXZnJHOGtDNWE2OU9DM1ZaVUZnSVJjRXBSWDY1MlBWVDV4ZXJSRjdsUkNwTm9qY0JmWnR5S2ZqdXBIdy1GZw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260903T011515Z",
           "source": "GoogleNews"
         }
       ],
@@ -10307,8 +10109,8 @@
         }
       ],
       "count": 1205,
-      "publish_date": "2026-11-20",
-      "sha256": "89b2a6d6d825d3a0a5033c9d523ef8a5e05a0b766ccff1ad934aea7436da49b9",
+      "publish_date": "2026-12-01",
+      "sha256": "f97466c0c602c0924a403d139887fd76aa636c352ad9863f45e5823e47ad8a08",
       "cached": false
     },
     "test_site_seismicity": {
@@ -10519,6 +10321,86 @@
           "lon": 88.1162,
           "lat": 42.5481,
           "depth_km": 10,
+          "source": "USGS"
+        },
+        {
+          "id": "ci41584560",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796247050190,
+          "magnitude": 1.52,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "9 km S of Olancha, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584560",
+          "lon": -118.02083,
+          "lat": 36.2035,
+          "depth_km": 2.46,
+          "source": "USGS"
+        },
+        {
+          "id": "ci41584448",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796232495140,
+          "magnitude": 2.23,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "17 km ENE of Fort Irwin, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584448",
+          "lon": -116.52,
+          "lat": 35.33033,
+          "depth_km": -0.21,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00927745",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796205817253,
+          "magnitude": 1.85,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "20 km SSW of Silver Peak, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927745",
+          "lon": -117.6847,
+          "lat": 37.5708,
+          "depth_km": 3.972,
+          "source": "USGS"
+        },
+        {
+          "id": "ci41584328",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796194013290,
+          "magnitude": 1.75,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "15 km SW of Olancha, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584328",
+          "lon": -118.11033,
+          "lat": 36.1775,
+          "depth_km": 2.81,
+          "source": "USGS"
+        },
+        {
+          "id": "ci41584296",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796186512770,
+          "magnitude": 1.53,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "15 km SW of Olancha, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584296",
+          "lon": -118.11317,
+          "lat": 36.17833,
+          "depth_km": 4.07,
           "source": "USGS"
         },
         {
@@ -38855,38 +38737,6 @@
           "lon": -117.033,
           "lat": 35.091,
           "depth_km": -0.3,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41131151",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1764711842100,
-          "magnitude": 2.39,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "21 km N of Barstow, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41131151",
-          "lon": -117.036166666667,
-          "lat": 35.0908333333333,
-          "depth_km": 0.95,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908006",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1764681885119,
-          "magnitude": 1.53,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "79 km ENE of Tonopah, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908006",
-          "lon": -116.476,
-          "lat": 38.4667,
-          "depth_km": 6.518,
           "source": "USGS"
         },
         {
