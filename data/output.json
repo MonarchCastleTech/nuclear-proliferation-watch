@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-05T20:56:03.476973+00:00",
+    "generated": "2026-12-06T08:13:23.816055+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-05T20:56:03.469764+00:00",
+    "issued_at": "2026-12-06T08:13:23.808883+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.4,
@@ -28,10 +28,10 @@
         "available": true,
         "score": 0.0,
         "current_14d_weight": 0.0,
-        "current_14d_titles": 12,
+        "current_14d_titles": 13,
         "baseline_periods": 8,
-        "baseline_median": 2.5,
-        "anomaly_z": -1.12,
+        "baseline_median": 2.0,
+        "anomaly_z": -0.75,
         "evidence": [],
         "retained": false
       },
@@ -81,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1786,
+        "events_considered": 1787,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-09-29T22:38:59.357958+00:00",
-        "score": 36.4,
-        "level": "WATCH",
-        "components": {
-          "iaea_safeguards_strain": 20.8,
-          "npwmd_designation_delta": 100.0,
-          "facility_security_incidents": 20.7,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-09-30T05:59:40.364257+00:00",
         "score": 5.2,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 2.2,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-06T08:13:23.808883+00:00",
+        "score": 0.4,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 2.2,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 45,
+      "iaea_titles": 44,
       "npwmd_entries": 1205,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "45",
+      "value": "44",
       "delta": "official indexed pages"
     },
     {
@@ -2191,12 +2191,12 @@
           "source": "GoogleNews"
         },
         {
-          "title": "IAEA and Urenco Renew Partnership on Workforce Development, with Total Contributions Exceeding €1 Million",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOUVEOHVTMEg4TjdwUEdSQnRndTNYOE01QVdmRjVFUFZyVVFGNE55TkFKZC1FTldld3Z0QzFFdWJNbFdfckNWai1GY2s4YWdTV3dpT3FVcnVvUnVTelUxalQyMmJDQ0JfQ0xKNTlpckFmT1lMSTBfZVlrQUhWWXhjTHd0eEFScnBRSEJGdmluNDUxb1Vnc05FME53b3djSlp2eUZsWmhfQlN2VEl5b1FaeDNtZU9RXzc5V1ltYzB0WmJET2FaLUh0Y2NkUUh6ZHAtNXFlSnNrcFBzUQ?oc=5",
+          "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTUo2Z2JzcGZzNGtDZFJLb2dFWS01TVV0NXlOYl9nUURjb1RUTVhQWlVVeDZtUlljT2w3N3c5NzRVRXBfUUpEQ3B2UThFNXkxUHIxcDV0YzZ5ZmgtOGJjOTlPRlFhQUgyWGdkVzVLNXd4R2tqMTNKY2pOLUlYT0dLMHhzeFpBNkt0dUttOVJOOU83ZGxSbHlkRA?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
-          "seendate": "20261201T050000Z",
+          "seendate": "20261202T123000Z",
           "source": "GoogleNews"
         },
         {
@@ -2218,6 +2218,15 @@
           "source": "GoogleNews"
         },
         {
+          "title": "IAEA and Urenco Renew Partnership on Workforce Development, with Total Contributions Exceeding €1 Million",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOUVEOHVTMEg4TjdwUEdSQnRndTNYOE01QVdmRjVFUFZyVVFGNE55TkFKZC1FTldld3Z0QzFFdWJNbFdfckNWai1GY2s4YWdTV3dpT3FVcnVvUnVTelUxalQyMmJDQ0JfQ0xKNTlpckFmT1lMSTBfZVlrQUhWWXhjTHd0eEFScnBRSEJGdmluNDUxb1Vnc05FME53b3djSlp2eUZsWmhfQlN2VEl5b1FaeDNtZU9RXzc5V1ltYzB0WmJET2FaLUh0Y2NkUUh6ZHAtNXFlSnNrcFBzUQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261201T050000Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "IAEA Symposium to Explore Latest Advances in Nuclear Energy Research and Development",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGVfWUtQTUg1YU5YTWZXd0FfRnl5V0NCQ1JwWHhQWUJHY1U2MldrN3BteVNGRGJ2emVCQS10eHpMSXNZeUl5aUw4LUF4Wk54ZWhZWHpKYXp1eU90V1E2TGhrUThLR3FRUm01Z1F4NVJJM0F1NU9fU3NtcnkxTW1tZ3ViM0VrM1N6YmlUOXN0M3EzS0lXV045VnY4dXk2ZTlDOW84dmZsN1c3WUljamFkdEYtY0huNkg0NFBQZA?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2236,15 +2245,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "Update 377 – IAEA Director General Statement on Situation in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWx4WTZkVld2UnBHQ3FPVlFaSjJiTzVqRXM0RjJkOWxnYlM3dU9ucTFuQm5pa3FhaFRvM1hYSTNTSi10aU8tZXk0c0JBNHQ2TTFtQ2RubF9QZzczOGpTdDBWOWhxOFJSSkVwb0Z4VHcwR0hDbVA2M25sVTNqYmxsZkpqS2xhVlNHQUpxamRVeXNVQXVnQnJDaXNzZ0FDNmdkVnFzbE5COUVyOXVtZnV3Rw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261126T080000Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "International Symposium on Nuclear Energy R&D: Advancements and Trends 2026 | IAEA",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tcmVFQ2hCQ21kc3kyMjBHbXJwd3IyM01UbTFRYnMzYktST0owQ2dYRV9MZzhCbTlaYWt6ajIxZjN2bDdVYlE3SDlGcHZaVGxPbEpDOTFTdXJNdlJS?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2254,12 +2254,12 @@
           "source": "GoogleNews"
         },
         {
-          "title": "IAEA to Host Symposium on International Safeguards, 9 to 12 November",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMW5KV09KOXNkTGV6NWVMbDFEZXZpZ3ZIejI1azVPY3ZtaDBwVHk1RUNqdkw4Z1UwOVhZc1BEbUZrUzdJZkltYXhTeXlHNjJiYUN6bG1MQkxLZ1FPa0E4Q3kzM2sxeUVSZWJ2SXZCbG1zbnJxdFpVbHhTVjdRM1pfTmtfR1JzcGs0R1VzVUZtMDQtakdiS0pzaVc3WU04c1VnZjItTllmYnVTNVBHdHFmbnZMT2o?oc=5",
+          "title": "Update 377 – IAEA Director General Statement on Situation in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWx4WTZkVld2UnBHQ3FPVlFaSjJiTzVqRXM0RjJkOWxnYlM3dU9ucTFuQm5pa3FhaFRvM1hYSTNTSi10aU8tZXk0c0JBNHQ2TTFtQ2RubF9QZzczOGpTdDBWOWhxOFJSSkVwb0Z4VHcwR0hDbVA2M25sVTNqYmxsZkpqS2xhVlNHQUpxamRVeXNVQXVnQnJDaXNzZ0FDNmdkVnFzbE5COUVyOXVtZnV3Rw?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
-          "seendate": "20261105T080000Z",
+          "seendate": "20261126T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2296,6 +2296,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20260818T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA to Host Symposium on International Safeguards, 9 to 12 November",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMW5KV09KOXNkTGV6NWVMbDFEZXZpZ3ZIejI1azVPY3ZtaDBwVHk1RUNqdkw4Z1UwOVhZc1BEbUZrUzdJZkltYXhTeXlHNjJiYUN6bG1MQkxLZ1FPa0E4Q3kzM2sxeUVSZWJ2SXZCbG1zbnJxdFpVbHhTVjdRM1pfTmtfR1JzcGs0R1VzVUZtMDQtakdiS0pzaVc3WU04c1VnZjItTllmYnVTNVBHdHFmbnZMT2o?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261105T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2498,7 +2507,7 @@
         },
         {
           "title": "Italy and Romania Establish New Member State Support Programmes to Strengthen IAEA Safeguards",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jZElBUGxrMWlGdU5YYXFKZVJPNms5V05pSmpMNWpXQjlvekxhblB0c2w4RFNuVVlTeHMzTDh2MFNZZUJCT0xKVE5rMA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObFR5dkV1RHJhc1lzZzVLUjlJMWIyWFNaeWJtVU83cmRCUVdTNDc0aFhRdTFsczJTQWg1SVFJQ1VfSHdRek9LRTZyU2lqRU92T3pBcFoxQldzRURFOVcwVU5zUkl4MGtkaXl6OWtxMVBPT2ZYVmkyV1c5Yk13eHhSQVoxbE9MYzcwbDFQbnZaYnZ4UnZWOWlxSENBbmd4QkJuaHMtUzlOTWxhVDFxWFFKZTdVRnlHMmFnR0pJMkpoTmtRV0dmeU1HZQ?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
@@ -2530,24 +2539,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20260904T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA Safeguards Symposium 2026: Programme Now Available",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY3BmUk0tWnFsVVREWE1IQnlUZDJFeHZ5Um83RF9YU1JaTU93MU96bFdvdlRkbWRXUWhSOFdPdmgwYWhBQUxFY2Y1aTNYRXBfa1cxMXRweFJZay1VVVAxZ0l4c0tNYlFQR001QXYzamZaQUlhN3RPaTgtTHFxeTNtVEhyeW91QTdmckkyUjBOTXJjVW1J?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261030T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Implementation of the NPT Safeguards Agreement and relevant provisions of United Nations Security Council resolutions in the Isl",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14akl2V3JfQWtUS0lRbl9rSml0WUxFS0NNaTQtZ19BQ3Q3Y0I4S3dKSkJHMkFZZnNKOTJSbnA5UFR6QnlyeFM0dkd1MWpFdm1ReWtIMTRRWmFFcGtNbVZOVy1nY1ZyczJfaXlnN1lBM0xCc2c?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260909T070000Z",
           "source": "GoogleNews"
         }
       ],
@@ -10261,6 +10252,70 @@
           "source": "USGS"
         },
         {
+          "id": "ci41586200",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796539535740,
+          "magnitude": 1.55,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "15 km SW of Olancha, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586200",
+          "lon": -118.10867,
+          "lat": 36.17883,
+          "depth_km": 6.04,
+          "source": "USGS"
+        },
+        {
+          "id": "ci41586176",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796539162250,
+          "magnitude": 1.5,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "15 km SW of Olancha, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586176",
+          "lon": -118.10783,
+          "lat": 36.176,
+          "depth_km": 4.93,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00927856",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796514945791,
+          "magnitude": 1.77,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "59 km S of Kingston, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927856",
+          "lon": -117.0616,
+          "lat": 38.6751,
+          "depth_km": 0,
+          "source": "USGS"
+        },
+        {
+          "id": "ci41586032",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796510520550,
+          "magnitude": 1.51,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "14 km SW of Olancha, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586032",
+          "lon": -118.10667,
+          "lat": 36.1805,
+          "depth_km": 8.02,
+          "source": "USGS"
+        },
+        {
           "id": "nc75473966",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
@@ -10953,15 +11008,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1795508110540,
-          "magnitude": 1.94,
+          "time": 1795508110450,
+          "magnitude": 1.63,
           "magnitude_type": "md",
           "event_type": "earthquake",
-          "place": "3 km W of Dixon Lane-Meadow Creek, CA",
+          "place": "3 km NNE of West Bishop, CA",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471542",
-          "lon": -118.447830200195,
-          "lat": 37.390998840332,
-          "depth_km": 10.7700004577637,
+          "lon": -118.447,
+          "lat": 37.3846666666667,
+          "depth_km": 11.2,
           "source": "USGS"
         },
         {
@@ -38418,54 +38473,6 @@
           "lon": -118.058166666667,
           "lat": 36.1733333333333,
           "depth_km": 3.33,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908392",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1764918346588,
-          "magnitude": 1.83,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "76 km ENE of Tonopah, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908392",
-          "lon": -116.4928,
-          "lat": 38.4392,
-          "depth_km": 9.3743,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908150",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1764916061538,
-          "magnitude": 2.05,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "76 km ENE of Tonopah, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908150",
-          "lon": -116.4988,
-          "lat": 38.4439,
-          "depth_km": 6.397,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908148",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1764915356950,
-          "magnitude": 1.8,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "76 km ENE of Tonopah, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908148",
-          "lon": -116.4945,
-          "lat": 38.4476,
-          "depth_km": 6.3984,
           "source": "USGS"
         },
         {
