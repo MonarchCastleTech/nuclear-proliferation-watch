@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-08T02:36:34.591241+00:00",
+    "generated": "2026-12-08T19:06:40.938217+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,10 +14,10 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-08T02:36:34.585528+00:00",
+    "issued_at": "2026-12-08T19:06:40.932493+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
-    "score": 1.4,
+    "score": 1.7,
     "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 100.0,
@@ -30,8 +30,8 @@
         "current_14d_weight": 0.0,
         "current_14d_titles": 8,
         "baseline_periods": 8,
-        "baseline_median": 1.5,
-        "anomaly_z": -0.67,
+        "baseline_median": 2.0,
+        "anomaly_z": -0.9,
         "evidence": [],
         "retained": false
       },
@@ -39,34 +39,39 @@
         "id": "npwmd_designation_delta",
         "label": "Official NPWMD designation delta",
         "available": true,
-        "score": 4.0,
+        "score": 0.0,
         "current_count": 1204,
-        "previous_count": 1205,
+        "previous_count": 1204,
         "added_count": 0,
-        "removed_count": 1,
+        "removed_count": 0,
         "added": [],
-        "removed": [
-          {
-            "id": "25355",
-            "name": "KHURAN",
-            "type": "vessel",
-            "program": "IRAN] [NPWMD] [IFSR"
-          }
-        ],
-        "publish_date": "2026-12-04",
-        "sha256": "af7b4957396562f575d5ad657b6260cc8bae13e1723a0239e93ccd020534f2b6",
+        "removed": [],
+        "publish_date": "2026-12-07",
+        "sha256": "0cc3a63a9bd13771188cbc638ee47f2df73166ec23ae8090143a0b65f33b8c5a",
         "retained": false
       },
       {
         "id": "facility_security_incidents",
         "label": "IAEA-reported facility security incidents",
         "available": true,
-        "score": 2.2,
-        "current_30d_weight": 0.8,
+        "score": 8.5,
+        "current_30d_weight": 2.4,
         "baseline_months": 11,
         "baseline_median": 1.6,
-        "anomaly_z": -0.34,
+        "anomaly_z": 0.34,
         "evidence": [
+          {
+            "title": "Exposure of a worker",
+            "url": "https://www-news.iaea.org/ErfView.aspx?mId=7b6f1991-b52c-442e-85ff-4c16f8062f7e",
+            "country": "Switzerland",
+            "event_date": "01 Oct 2026",
+            "ines": "2",
+            "reported_by": "Swiss Federal Nuclear Safety Inspectorate - ENSI",
+            "reported_date": "08 Dec 2026",
+            "description": "On 01.10.2026, a worker performed gamma radiography in a trench using a Ir-192 source with an activity of 1.3 TBq. At the end of an irradiation, the worker failed to retract the source and proceeded to move the collimator and the film. He remained at close vicinity of the source for around 40... Reported by Swiss Federal Nuclear Safety Inspectorate - ENSI of Switzerland on 08 Dec 2026. Last update on 08 Dec 2026",
+            "source": "IAEA NEWS",
+            "weight": 1.6
+          },
           {
             "title": "Theft of the Medical isotopes during transport",
             "url": "https://www-news.iaea.org/ErfView.aspx?mId=cd29abb4-2d07-4d89-9e97-0acaa6fb258d",
@@ -88,7 +93,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1804,
+        "events_considered": 1806,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -104,17 +109,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-01T06:34:24.115027+00:00",
-        "score": 7.5,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 9.7,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 20.7,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-01T13:56:04.474007+00:00",
         "score": 6.7,
@@ -2083,14 +2077,25 @@
           "facility_security_incidents": 2.2,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-08T19:06:40.932493+00:00",
+        "score": 1.7,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 8.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 32,
+      "iaea_titles": 42,
       "npwmd_entries": 1204,
-      "iaea_events": 23,
+      "iaea_events": 24,
       "test_sites": 8
     },
     "method": {
@@ -2130,12 +2135,12 @@
   "stats": [
     {
       "label": "Escalation Pressure",
-      "value": "1.4/100",
+      "value": "1.7/100",
       "delta": "BASELINE"
     },
     {
       "label": "IAEA Signals",
-      "value": "32",
+      "value": "42",
       "delta": "official indexed pages"
     },
     {
@@ -2162,15 +2167,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUkFVcUwyZTRrcFY3TWlyTEV1UVFkSG9CMEpHVDdtbHpFa3lsUndXanZLUXdfZUd3djlCSE5YUDFId21ZSXFxckg2bGxYaFctMkxtbC14NElVREVZM0N4eGxRMU1kVTNrSVRTUEQ1QThGWVZQN1YxSkVza19DTG1GNFVpSFhRMlNyR0swbU5hcjNRWW1naVVVMEFweGk3c0ZHb3RiWHhFTnZabHc4bk1ZS0tjUXloM3BUTXlLRnNOOXdTdGpjVVpUc053?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261204T080726Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "Economic Appraisal of Small Modular Reactor Projects: Methodologies and Applications",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVXBqREQ4OE8wdWVBalBtMlRpOEFLY2ZxMDQxYVdmTlZvb19oVXNSMldrb3ZIU0hSQzdaeU1NajJjczVzVldoTTVUbzFEMGptMnlDM0NDR1ROc1RBbXdhaFZTdEF3UDRlTTFuMVM3WFlYblU3a3ZEcUVIb1U5Tl9rV2dJUldDUkNfQ09jRG84eWx1Zk11em1lRkpoQjZndWhUNm04MGRENEhFWThvenZwNExsREVGTFJlWGJaQWpGUQ?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2180,12 +2176,30 @@
           "source": "GoogleNews"
         },
         {
+          "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUkFVcUwyZTRrcFY3TWlyTEV1UVFkSG9CMEpHVDdtbHpFa3lsUndXanZLUXdfZUd3djlCSE5YUDFId21ZSXFxckg2bGxYaFctMkxtbC14NElVREVZM0N4eGxRMU1kVTNrSVRTUEQ1QThGWVZQN1YxSkVza19DTG1GNFVpSFhRMlNyR0swbU5hcjNRWW1naVVVMEFweGk3c0ZHb3RiWHhFTnZabHc4bk1ZS0tjUXloM3BUTXlLRnNOOXdTdGpjVVpUc053?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261204T080726Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNzBuY0tzcGVIbXkzTGZBSnMzRmpPSWlXdkRWS05WUHhQNEszLTFSR1FURktfQ1JWMnQzcXRyMy15UGZlTWdVY0Vab0Q0NUMyM2RRaHNia09vZjZoLVpzb1FTMk1kdEs1QzlqRWp3UGlpRTJPWXpDQ1JWLUl0WW5JWnpNWE1acXJvb2pSd1g0bUVXeDRoekZDcHpha2hpV2FZZ3R4d0tyXzdIa2dvclBVSWtiWjdwVG5WRFp1ZDlXT2s5NDk2aFhKWVdmdEE0VU92Uml2Z3NXMnMtUElLRlVQZXJSUQ?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
           "seendate": "20261203T055518Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA Uses Nuclear Science to Assess Nepal’s Water Resources After Devastating Floods",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTmVUZWdVM3pPSC1LTFN2Y1EweThRcFpRSkg3QjJWTEZSN3VTVVZEdlBkT1ZsdVowUUx4UVh4bVZDdDhtZmFkVHFaS0owTmxZZFgyU2g2bEIzcnhRQ3FObUJXVkVFYnQtMnhqaS15WmxUcXBWQ2FnN01FUUlkd3BUNUdzc2ZZTTZnUHBHRms4SlhkZmZwM2lrMkZRMzV3eGgxRWtoNFh1OGpxQXpCMlVCTmpDcXFxVVFENlU3YmxFT1ZUSENlNlNVYg?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261202T093950Z",
           "source": "GoogleNews"
         },
         {
@@ -2213,15 +2227,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261201T093909Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "International Symposium on Nuclear Energy R&D: Advancements and Trends 2026 | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tcmVFQ2hCQ21kc3kyMjBHbXJwd3IyM01UbTFRYnMzYktST0owQ2dYRV9MZzhCbTlaYWt6ajIxZjN2bDdVYlE3SDlGcHZaVGxPbEpDOTFTdXJNdlJS?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261202T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2439,6 +2444,96 @@
           "tone": 0,
           "seendate": "20261027T070000Z",
           "source": "GoogleNews"
+        },
+        {
+          "title": "Symposium on International Safeguards: Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - News | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10V0d2b3Z4YThLQ2Z4S1lhMG9DU1o0cFpwOThJSGgtNFBnZzRIYzU0di1PaC1iWENVSXhZZXpoNkRpRGlleE03c0J3YTZtd1JS?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260224T070442Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "From Concept to Implementation: Safeguards by Design implementation strategies for effective and efficient safeguards",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYjNiSVFFVU9zMEFfWDBTVjlGZG5fTWI2MkJ3MW94U1YtRVJ3UG05RkRadjJpZW52VWt0SVVoS0RpMDlfRUxPd0wtQS0zQ0IzLUVfa3RuZFdjUy12Z2FoeEFJRmtxZlN3TXgxM1JZWkxxNmxBSEJXWDhQXzRBN21iSzZJaHQtVXA3UUdTeUZzWW81elFFeTdubDdQR1hlN3lyMDJ6YUNTNlFDQXZhZjlPWGlkU1NlVVpPclAtSmp4Z3BWdEI3d3pFQlo3S2FvS2JyMkVicW1YQ21VTVNIT3JvczZoN1YwR2JUUDh0eFNtN1FCM2lKd0RHb0Q0ZUtuZFU?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260820T083335Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Italy and Romania Establish New Member State Support Programmes to Strengthen IAEA Safeguards",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObFR5dkV1RHJhc1lzZzVLUjlJMWIyWFNaeWJtVU83cmRCUVdTNDc0aFhRdTFsczJTQWg1SVFJQ1VfSHdRek9LRTZyU2lqRU92T3pBcFoxQldzRURFOVcwVU5zUkl4MGtkaXl6OWtxMVBPT2ZYVmkyV1c5Yk13eHhSQVoxbE9MYzcwbDFQbnZaYnZ4UnZWOWlxSENBbmd4QkJuaHMtUzlOTWxhVDFxWFFKZTdVRnlHMmFnR0pJMkpoTmtRV0dmeU1HZQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261023T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Application of Safeguards in the Democratic People's Republic of Korea",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBnV1Fhc3JZZXUzdVRDcmZ0LU95SzhRY0JZSUhqREdCcVoyZWFWWW1Bby1EbmVSaWdURzdBbmVHSFZtdy03NVE?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260827T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Training Days | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mM0h6SEpFeWRoMEZtdHBqWk1UVTZUVmdia0Iza3pVWERzcXZGRTBmUWpyMFlySUtVb3ZQNGQtM3d4MFk4QUZIM0UyYw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260926T123208Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA Symposium on International Safeguards 2026: Call for Papers and Student Competition",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IU0lwcjViX1NfLVpWOGZWeHZ1YjRncVl5R2lhMl9QaDFiRS00NExHQ0ZpRjVzTmxDMXNHWUwySk9VSGRJOXhvbE1wNA?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260904T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA Safeguards Symposium 2026: Programme Now Available",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY3BmUk0tWnFsVVREWE1IQnlUZDJFeHZ5Um83RF9YU1JaTU93MU96bFdvdlRkbWRXUWhSOFdPdmgwYWhBQUxFY2Y1aTNYRXBfa1cxMXRweFJZay1VVVAxZ0l4c0tNYlFQR001QXYzamZaQUlhN3RPaTgtTHFxeTNtVEhyeW91QTdmckkyUjBOTXJjVW1J?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261030T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Agenda",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HMjRmZ282VjdaazFlRmtZUWdBZFpMOUZ3WGt6dU1sc2h3dUhBSzlMUG1yYlJxS0R6OEFHV0YyWFdUZFlYWllJOUN0SUstUWQxQjNuSEFFVkx5UThGZ0ZkeHllU2lfZw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260916T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "(SEP/02) Experimental Verification of Integrated Pressure Suppression Systems in Fusion Reactors at In-Vessel Loss-of-Coolant Events",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lbV9rbE1HTUExOUhWODIyRi0zVHRZaUxBVC1wVE93VmFFaGVjODU4X3phQTVoZ0Q3eTAyREh4UzMzYy1fZkdkMW5NZWRYUXBRN1dCVi1hTElzWVZhMEVTS1dUeXZjQUdjNHl6UnFwNEU3OTc3LVhnQWM3ZjI?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260903T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Implementation of the NPT Safeguards Agreement and relevant provisions of United Nations Security Council resolutions in the Isl",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14akl2V3JfQWtUS0lRbl9rSml0WUxFS0NNaTQtZ19BQ3Q3Y0I4S3dKSkJHMkFZZnNKOTJSbnA5UFR6QnlyeFM0dkd1MWpFdm1ReWtIMTRRWmFFcGtNbVZOVy1nY1ZyczJfaXlnN1lBM0xCc2c?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260909T070000Z",
+          "source": "GoogleNews"
         }
       ],
       "query": "site:iaea.org (safeguards OR enrichment OR inspectors OR undeclared OR verification OR proliferation) when:120d",
@@ -2446,6 +2541,17 @@
     },
     "iaea_events": {
       "events": [
+        {
+          "title": "Exposure of a worker",
+          "url": "https://www-news.iaea.org/ErfView.aspx?mId=7b6f1991-b52c-442e-85ff-4c16f8062f7e",
+          "country": "Switzerland",
+          "event_date": "01 Oct 2026",
+          "ines": "2",
+          "reported_by": "Swiss Federal Nuclear Safety Inspectorate - ENSI",
+          "reported_date": "08 Dec 2026",
+          "description": "On 01.10.2026, a worker performed gamma radiography in a trench using a Ir-192 source with an activity of 1.3 TBq. At the end of an irradiation, the worker failed to retract the source and proceeded to move the collimator and the film. He remained at close vicinity of the source for around 40... Reported by Swiss Federal Nuclear Safety Inspectorate - ENSI of Switzerland on 08 Dec 2026. Last update on 08 Dec 2026",
+          "source": "IAEA NEWS"
+        },
         {
           "title": "Theft of the Medical isotopes during transport",
           "url": "https://www-news.iaea.org/ErfView.aspx?mId=cd29abb4-2d07-4d89-9e97-0acaa6fb258d",
@@ -9930,8 +10036,8 @@
         }
       ],
       "count": 1204,
-      "publish_date": "2026-12-04",
-      "sha256": "af7b4957396562f575d5ad657b6260cc8bae13e1723a0239e93ccd020534f2b6",
+      "publish_date": "2026-12-07",
+      "sha256": "0cc3a63a9bd13771188cbc638ee47f2df73166ec23ae8090143a0b65f33b8c5a",
       "cached": false
     },
     "test_site_seismicity": {
@@ -10161,6 +10267,54 @@
           "source": "USGS"
         },
         {
+          "id": "ci41587264",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796754550840,
+          "magnitude": 1.6,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "15 km SW of Olancha, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41587264",
+          "lon": -118.107,
+          "lat": 36.17833,
+          "depth_km": 6.46,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00927952",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796717977055,
+          "magnitude": 1.57,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "30 km SE of Mina, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927952",
+          "lon": -117.8845,
+          "lat": 38.1799,
+          "depth_km": 9.5701,
+          "source": "USGS"
+        },
+        {
+          "id": "ci41587024",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796698510490,
+          "magnitude": 1.55,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "18 km E of Little Lake, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41587024",
+          "lon": -117.7015,
+          "lat": 35.93667,
+          "depth_km": 2.97,
+          "source": "USGS"
+        },
+        {
           "id": "nn00927935",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
@@ -10197,15 +10351,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1796667007990,
-          "magnitude": 1.67,
+          "time": 1796667008060,
+          "magnitude": 1.66,
           "magnitude_type": "ml",
           "event_type": "earthquake",
           "place": "14 km SW of Olancha, CA",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586856",
-          "lon": -118.09617,
-          "lat": 36.18167,
-          "depth_km": 10.73,
+          "lon": -118.10267,
+          "lat": 36.178,
+          "depth_km": 9.66,
           "source": "USGS"
         },
         {
@@ -10542,22 +10696,6 @@
           "lon": -117.84467,
           "lat": 36.0565,
           "depth_km": 2.56,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41586272",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1796550791520,
-          "magnitude": 1.92,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "32 km WSW of Independence, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586272",
-          "lon": -118.54683,
-          "lat": 36.73817,
-          "depth_km": 5.35,
           "source": "USGS"
         },
         {
@@ -38847,6 +38985,18 @@
     }
   },
   "events": [
+    {
+      "title": "Exposure of a worker",
+      "url": "https://www-news.iaea.org/ErfView.aspx?mId=7b6f1991-b52c-442e-85ff-4c16f8062f7e",
+      "country": "Switzerland",
+      "event_date": "01 Oct 2026",
+      "ines": "2",
+      "reported_by": "Swiss Federal Nuclear Safety Inspectorate - ENSI",
+      "reported_date": "08 Dec 2026",
+      "description": "On 01.10.2026, a worker performed gamma radiography in a trench using a Ir-192 source with an activity of 1.3 TBq. At the end of an irradiation, the worker failed to retract the source and proceeded to move the collimator and the film. He remained at close vicinity of the source for around 40... Reported by Swiss Federal Nuclear Safety Inspectorate - ENSI of Switzerland on 08 Dec 2026. Last update on 08 Dec 2026",
+      "source": "IAEA NEWS",
+      "weight": 1.6
+    },
     {
       "title": "Theft of the Medical isotopes during transport",
       "url": "https://www-news.iaea.org/ErfView.aspx?mId=cd29abb4-2d07-4d89-9e97-0acaa6fb258d",
