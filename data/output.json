@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-07T08:58:56.786901+00:00",
+    "generated": "2026-12-08T02:36:34.591241+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,10 +14,10 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-07T08:58:56.781149+00:00",
+    "issued_at": "2026-12-08T02:36:34.585528+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
-    "score": 0.4,
+    "score": 1.4,
     "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 100.0,
@@ -28,9 +28,9 @@
         "available": true,
         "score": 0.0,
         "current_14d_weight": 0.0,
-        "current_14d_titles": 12,
+        "current_14d_titles": 8,
         "baseline_periods": 8,
-        "baseline_median": 0.5,
+        "baseline_median": 1.5,
         "anomaly_z": -0.67,
         "evidence": [],
         "retained": false
@@ -39,15 +39,22 @@
         "id": "npwmd_designation_delta",
         "label": "Official NPWMD designation delta",
         "available": true,
-        "score": 0.0,
-        "current_count": 1205,
+        "score": 4.0,
+        "current_count": 1204,
         "previous_count": 1205,
         "added_count": 0,
-        "removed_count": 0,
+        "removed_count": 1,
         "added": [],
-        "removed": [],
-        "publish_date": "2026-12-01",
-        "sha256": "f97466c0c602c0924a403d139887fd76aa636c352ad9863f45e5823e47ad8a08",
+        "removed": [
+          {
+            "id": "25355",
+            "name": "KHURAN",
+            "type": "vessel",
+            "program": "IRAN] [NPWMD] [IFSR"
+          }
+        ],
+        "publish_date": "2026-12-04",
+        "sha256": "af7b4957396562f575d5ad657b6260cc8bae13e1723a0239e93ccd020534f2b6",
         "retained": false
       },
       {
@@ -81,7 +88,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1799,
+        "events_considered": 1804,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -97,17 +104,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-09-30T22:38:35.784844+00:00",
-        "score": 7.5,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 9.7,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 20.7,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-01T06:34:24.115027+00:00",
         "score": 7.5,
@@ -2076,13 +2072,24 @@
           "facility_security_incidents": 2.2,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-08T02:36:34.585528+00:00",
+        "score": 1.4,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 4.0,
+          "facility_security_incidents": 2.2,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 30,
-      "npwmd_entries": 1205,
+      "iaea_titles": 32,
+      "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
     },
@@ -2123,17 +2130,17 @@
   "stats": [
     {
       "label": "Escalation Pressure",
-      "value": "0.4/100",
+      "value": "1.4/100",
       "delta": "BASELINE"
     },
     {
       "label": "IAEA Signals",
-      "value": "30",
+      "value": "32",
       "delta": "official indexed pages"
     },
     {
       "label": "NPWMD Entries",
-      "value": "1205",
+      "value": "1204",
       "delta": "+0 since snapshot"
     },
     {
@@ -2182,24 +2189,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "IAEA Uses Nuclear Science to Assess Nepal’s Water Resources After Devastating Floods",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTmVUZWdVM3pPSC1LTFN2Y1EweThRcFpRSkg3QjJWTEZSN3VTVVZEdlBkT1ZsdVowUUx4UVh4bVZDdDhtZmFkVHFaS0owTmxZZFgyU2g2bEIzcnhRQ3FObUJXVkVFYnQtMnhqaS15WmxUcXBWQ2FnN01FUUlkd3BUNUdzc2ZZTTZnUHBHRms4SlhkZmZwM2lrMkZRMzV3eGgxRWtoNFh1OGpxQXpCMlVCTmpDcXFxVVFENlU3YmxFT1ZUSENlNlNVYg?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261202T093950Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "New IAEA Agreement with Copenhagen Atomics Aims to Strengthen Knowledge on Molten Salt Reactor Technology",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdzAxRENLa00wbHlBTmZNZWNvZGVJTXJ4N242WXgwWFJ4blFaUkJPZ0xzX2ZJcTl2Zk0zT2VtRDFaUm5mdzRBZHNLdmVYVmVtYld4UDNRX21QRXhiSGhJekV3b01qeVhVcFA3ZjNvNFE2Wkh4U0t0V2x4bmJWc09wUW5QLTBOb0Z2Qzh0TGhFVnN1dlM0RzJtbzF6SHFmcDB5RG1MOHJQdkVpVFJJT0JMVm8yMm9Qd2duYkpsQnIzUTZla2NFYlF1SlVpdGJqZ2ZaT0x0ajhVN3k?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261202T133624Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "From First Reactors to Established Fleets, Countries Build Public Engagement Skills at IAEA School",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRlh2OHRTU0prVTJPNHFFN0RMTDFQRV9Kd1VoY1I2WlYtVHIzVk5DNW1CSFhacjUxeDRLb1pzSC1XSGZuY0tTNzAwTGtVNkJqVmItNTladjk3cnhYa3hiaUlOdnFaU2xfUXdIWmF4OElodm8tMXRZRnFSYkRpaE4wTG9DalFfVGpybGxHR01YbENOZkZSWHZ0OWEtQ0NaUDM3c1FnZ1FxMExNbUF3SjQzaXpmZzFXQ1dFVExBYmFHRWpYa1RGTkZvc1hzOHFMWE5HaVE?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2227,30 +2216,12 @@
           "source": "GoogleNews"
         },
         {
-          "title": "IAEA Symposium to Explore Latest Advances in Nuclear Energy Research and Development",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGVfWUtQTUg1YU5YTWZXd0FfRnl5V0NCQ1JwWHhQWUJHY1U2MldrN3BteVNGRGJ2emVCQS10eHpMSXNZeUl5aUw4LUF4Wk54ZWhZWHpKYXp1eU90V1E2TGhrUThLR3FRUm01Z1F4NVJJM0F1NU9fU3NtcnkxTW1tZ3ViM0VrM1N6YmlUOXN0M3EzS0lXV045VnY4dXk2ZTlDOW84dmZsN1c3WUljamFkdEYtY0huNkg0NFBQZA?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261130T080000Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "International Symposium on Nuclear Energy R&D: Advancements and Trends 2026 | IAEA",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tcmVFQ2hCQ21kc3kyMjBHbXJwd3IyM01UbTFRYnMzYktST0owQ2dYRV9MZzhCbTlaYWt6ajIxZjN2bDdVYlE3SDlGcHZaVGxPbEpDOTFTdXJNdlJS?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
           "seendate": "20261202T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Update 377 – IAEA Director General Statement on Situation in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWx4WTZkVld2UnBHQ3FPVlFaSjJiTzVqRXM0RjJkOWxnYlM3dU9ucTFuQm5pa3FhaFRvM1hYSTNTSi10aU8tZXk0c0JBNHQ2TTFtQ2RubF9QZzczOGpTdDBWOWhxOFJSSkVwb0Z4VHcwR0hDbVA2M25sVTNqYmxsZkpqS2xhVlNHQUpxamRVeXNVQXVnQnJDaXNzZ0FDNmdkVnFzbE5COUVyOXVtZnV3Rw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261126T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2269,15 +2240,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261109T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Communication from the Permanent Mission of the Islamic Republic of Iran to the Agency",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsTDdiS3NSVWp4SFl5d2tQX1E3TFYtUURCUU43V0tqbmZaSUJjZXpyTmZxR0hWU1ItQlFQd3lIeVNfcEExM2ZINF9BLThqZmxsVG9Cd0ljOE9KRk9OVmk0RWNOaVpzcnJULUNkeDljR2ZlZw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261118T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2413,6 +2375,69 @@
           "language": "",
           "tone": 0,
           "seendate": "20260224T070505Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Implementation of the NPT Safeguards Agreement in the Syrian Arab Republic",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1aWxESXpNcFhwOVR2YXVOZTc5MUxDQXVsX0VaUjVPZWZFcUpWU0RKN1RiNHlEaWJpQ2ZnVHpXWkJybU5OUXJnWExmOHk3S1BMa3BONlJodlNwYTh2TzZNd1NLUFNpQQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260901T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "INPRO Methodology for Sustainability Assessments of Nuclear Energy Systems: Proliferation Resistance",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVUNVV3Y4ZFN3eHVTNmc3UFlrV19aemxaM3VPS2tBMGpmc21jYUhMMzgybzRSUDVvNlVEaUlBbEZkb3BydEFjOHhWUzFjWkIxMVdEVVhGU1B5VnVKS21raWlfY1VFUGk2VTk2UndxRk5ZSjJpNW1ZZ2VSR0xDdGxrenplNFZyRWYxaDRQenlGWDRRWkNQd1BIRm9NeDM5MFdBUGlZZW1KRlV2eUxXNXdhelI2QWMxdGpDYjl3U19hOWFSN1cyendKc2pNaFlQYmNkZkoydA?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260909T132133Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Implementation of the NPT safeguards agreement between the Agency and the Democratic People's Republic of Korea",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83WTd4b1VnaUUtLVUtdTVNZlhudnpDZTd0eXJ1NVNCVVNtanJ2akVONnZBR0tINW5zaEdqbnRETVBPb0hUMFZvYw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260916T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Social Media Toolkit | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ta3FlWTRKdEIxS2FsTjhxcDlxV1VUSHQtdlVmaG9KT2ZEZDJxYzNmMEhpSzlVQl9ibmMxdlEzZEFJeEtzeVF5Y3h2aURRaHVmSThzaFlQbGxCRWhsNDAwYm1KQUs2Zw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261112T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Nuclear safety, security and safeguards in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GUDNjcnpmOXJmLWVySnZtVjI3djlFS3hBZHZJLWV0TTUwWVFwUUVrcU5PVjliSDdxWkl6MFRjOGhsbW1XeDFmZzNR?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260916T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Symposium on International Safeguards: Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Programme | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzbDN1MWdXdGxjU3hIYjU3MVJLSW9YOTZYaUFxTzVkZm52cGcyUzEzUlBOaURkd2JuUzZCTVltSXpsekc4cHhTem9pYw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260224T143447Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Director General Statement to the United Nations Security Council | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFNFbWNGOXdIQmg2RTMtdWpGYlhicU1oalNQOEVMOTRFLXdjT05CTlJJaURoNzltWkphejlULVVhYktyUTdLNHJPbTI3S1pOd0RoZ0RmTDNzdlVYbFFJbXlHcDNaYVZqRVlBcWsyZ3hVWVp2WkxOUjIzUDJKMHBuYmNGeExpbm9rNURORm1qNVlOTWZJa2tQUm1lb3dOa096NnB6UzNCTUgzcDA?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261027T070000Z",
           "source": "GoogleNews"
         }
       ],
@@ -6018,12 +6043,6 @@
         {
           "id": "25354",
           "name": "HAMGAM",
-          "type": "vessel",
-          "program": "IRAN] [NPWMD] [IFSR"
-        },
-        {
-          "id": "25355",
-          "name": "KHURAN",
           "type": "vessel",
           "program": "IRAN] [NPWMD] [IFSR"
         },
@@ -9910,9 +9929,9 @@
           "program": "NPWMD] [IFSR"
         }
       ],
-      "count": 1205,
-      "publish_date": "2026-12-01",
-      "sha256": "f97466c0c602c0924a403d139887fd76aa636c352ad9863f45e5823e47ad8a08",
+      "count": 1204,
+      "publish_date": "2026-12-04",
+      "sha256": "af7b4957396562f575d5ad657b6260cc8bae13e1723a0239e93ccd020534f2b6",
       "cached": false
     },
     "test_site_seismicity": {
@@ -10142,6 +10161,150 @@
           "source": "USGS"
         },
         {
+          "id": "nn00927935",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796682418981,
+          "magnitude": 1.57,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "22 km NNW of Mina, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927935",
+          "lon": -118.1978,
+          "lat": 38.5797,
+          "depth_km": 8.9125,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00927916",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796670918851,
+          "magnitude": 2.82,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "22 km NNW of Mina, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927916",
+          "lon": -118.2024,
+          "lat": 38.5798,
+          "depth_km": 12.6392,
+          "source": "USGS"
+        },
+        {
+          "id": "ci41586856",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796667007990,
+          "magnitude": 1.67,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "14 km SW of Olancha, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586856",
+          "lon": -118.09617,
+          "lat": 36.18167,
+          "depth_km": 10.73,
+          "source": "USGS"
+        },
+        {
+          "id": "ci41586848",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796666315420,
+          "magnitude": 1.53,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "14 km SW of Olancha, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586848",
+          "lon": -118.10467,
+          "lat": 36.17917,
+          "depth_km": 8.7,
+          "source": "USGS"
+        },
+        {
+          "id": "nc75474951",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796659291180,
+          "magnitude": 1.87,
+          "magnitude_type": "md",
+          "event_type": "earthquake",
+          "place": "5 km SE of Bishop, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474951",
+          "lon": -118.34733581543,
+          "lat": 37.3395004272461,
+          "depth_km": 8.28999996185303,
+          "source": "USGS"
+        },
+        {
+          "id": "nc75474881",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796647843400,
+          "magnitude": 1.86,
+          "magnitude_type": "md",
+          "event_type": "earthquake",
+          "place": "3 km NW of Toms Place, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474881",
+          "lon": -118.704498291016,
+          "lat": 37.578498840332,
+          "depth_km": 7.1399998664856,
+          "source": "USGS"
+        },
+        {
+          "id": "nc75474866",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796644869340,
+          "magnitude": 1.54,
+          "magnitude_type": "md",
+          "event_type": "earthquake",
+          "place": "18 km SW of Toms Place, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474866",
+          "lon": -118.844169616699,
+          "lat": 37.4638328552246,
+          "depth_km": -0.479999989271164,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00927910",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796640104609,
+          "magnitude": 2.23,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "76 km NE of Tonopah, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927910",
+          "lon": -116.5081,
+          "lat": 38.4582,
+          "depth_km": 2.858,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00927909",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796637444301,
+          "magnitude": 1.52,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "76 km NE of Tonopah, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927909",
+          "lon": -116.5021,
+          "lat": 38.4553,
+          "depth_km": 7.0138,
+          "source": "USGS"
+        },
+        {
           "id": "nn00927907",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
@@ -10178,15 +10341,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1796626503684,
-          "magnitude": 1.92,
+          "time": 1796626506100,
+          "magnitude": 1.54,
           "magnitude_type": "ml",
           "event_type": "earthquake",
-          "place": "95 km SE of Kingston, Nevada",
+          "place": "76 km ENE of Tonopah, Nevada",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927900",
-          "lon": -116.329,
-          "lat": 38.5772,
-          "depth_km": 0.2648,
+          "lon": -116.5,
+          "lat": 38.4473,
+          "depth_km": 8.6787,
           "source": "USGS"
         },
         {
@@ -10194,15 +10357,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1796626247984,
-          "magnitude": 2.04,
+          "time": 1796626248797,
+          "magnitude": 1.56,
           "magnitude_type": "ml",
           "event_type": "earthquake",
           "place": "76 km ENE of Tonopah, Nevada",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927898",
-          "lon": -116.5019,
-          "lat": 38.4526,
-          "depth_km": 0.0287,
+          "lon": -116.5037,
+          "lat": 38.4519,
+          "depth_km": 6.6628,
           "source": "USGS"
         },
         {
@@ -10210,15 +10373,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1796624038342,
-          "magnitude": 1.75,
+          "time": 1796624036912,
+          "magnitude": 1.61,
           "magnitude_type": "ml",
           "event_type": "earthquake",
-          "place": "63 km NE of Tonopah, Nevada",
+          "place": "75 km ENE of Tonopah, Nevada",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927897",
-          "lon": -116.6583,
-          "lat": 38.4252,
-          "depth_km": 15.9735,
+          "lon": -116.5167,
+          "lat": 38.4429,
+          "depth_km": 6.1628,
           "source": "USGS"
         },
         {
@@ -10226,15 +10389,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1796622432624,
-          "magnitude": 2.18,
+          "time": 1796622431064,
+          "magnitude": 2.08,
           "magnitude_type": "ml",
           "event_type": "earthquake",
-          "place": "50 km NE of Tonopah, Nevada",
+          "place": "75 km ENE of Tonopah, Nevada",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927896",
-          "lon": -116.7718,
-          "lat": 38.3382,
-          "depth_km": 4.0992,
+          "lon": -116.5152,
+          "lat": 38.4457,
+          "depth_km": 6.8548,
           "source": "USGS"
         },
         {
@@ -10242,15 +10405,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1796609608081,
-          "magnitude": 1.81,
+          "time": 1796609607688,
+          "magnitude": 1.79,
           "magnitude_type": "ml",
           "event_type": "earthquake",
-          "place": "72 km NE of Tonopah, Nevada",
+          "place": "75 km NE of Tonopah, Nevada",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927891",
-          "lon": -116.5757,
-          "lat": 38.4735,
-          "depth_km": 3.6015,
+          "lon": -116.5155,
+          "lat": 38.4526,
+          "depth_km": 5.1869,
           "source": "USGS"
         },
         {
@@ -10258,15 +10421,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1796609267468,
-          "magnitude": 2.04,
+          "time": 1796609265798,
+          "magnitude": 1.89,
           "magnitude_type": "ml",
           "event_type": "earthquake",
-          "place": "54 km NE of Tonopah, Nevada",
+          "place": "75 km ENE of Tonopah, Nevada",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927889",
-          "lon": -116.7263,
-          "lat": 38.3537,
-          "depth_km": 3.9151,
+          "lon": -116.5031,
+          "lat": 38.4319,
+          "depth_km": 9.7157,
           "source": "USGS"
         },
         {
@@ -10274,15 +10437,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1796602112073,
+          "time": 1796602112065,
           "magnitude": 2.51,
           "magnitude_type": "ml",
           "event_type": "earthquake",
           "place": "76 km NE of Tonopah, Nevada",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927886",
-          "lon": -116.5064,
-          "lat": 38.455,
-          "depth_km": 9.6892,
+          "lon": -116.5063,
+          "lat": 38.4557,
+          "depth_km": 7.8985,
           "source": "USGS"
         },
         {
@@ -10334,22 +10497,6 @@
           "source": "USGS"
         },
         {
-          "id": "ci41586528",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1796599892570,
-          "magnitude": 2.22,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "36 km ENE of Coso Junction, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586528",
-          "lon": -117.5735,
-          "lat": 36.16317,
-          "depth_km": 26.31,
-          "source": "USGS"
-        },
-        {
           "id": "nn00927872",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
@@ -10370,15 +10517,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1796591533678,
-          "magnitude": 1.88,
+          "time": 1796591527309,
+          "magnitude": 1.92,
           "magnitude_type": "ml",
           "event_type": "earthquake",
-          "place": "65 km E of Tonopah, Nevada",
+          "place": "77 km NE of Tonopah, Nevada",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927869",
-          "lon": -116.4893,
-          "lat": 38.0877,
-          "depth_km": 2.1644,
+          "lon": -116.5015,
+          "lat": 38.4625,
+          "depth_km": 6.4855,
           "source": "USGS"
         },
         {
@@ -10453,28 +10600,12 @@
           "time": 1796514945791,
           "magnitude": 1.77,
           "magnitude_type": "ml",
-          "event_type": "earthquake",
+          "event_type": "explosion",
           "place": "59 km S of Kingston, Nevada",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927856",
           "lon": -117.0616,
           "lat": 38.6751,
           "depth_km": 0,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41586032",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1796510520550,
-          "magnitude": 1.51,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "14 km SW of Olancha, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586032",
-          "lon": -118.10667,
-          "lat": 36.1805,
-          "depth_km": 8.02,
           "source": "USGS"
         },
         {
@@ -11035,22 +11166,6 @@
           "lon": -116.5093,
           "lat": 38.4346,
           "depth_km": 0.0418,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00927428",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1795595742316,
-          "magnitude": 1.73,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "11 km NE of Big Pine, California",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927428",
-          "lon": -118.2157,
-          "lat": 37.2461,
-          "depth_km": 12.3384,
           "source": "USGS"
         },
         {
@@ -38523,22 +38638,6 @@
           "lon": -117.1721,
           "lat": 38.548,
           "depth_km": 15.9669,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908216",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1765096116375,
-          "magnitude": 1.58,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "77 km SE of Kingston, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908216",
-          "lon": -116.4552,
-          "lat": 38.7035,
-          "depth_km": 5.5628,
           "source": "USGS"
         },
         {
