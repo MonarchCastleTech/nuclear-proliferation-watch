@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-09T12:00:24.276168+00:00",
+    "generated": "2026-12-10T03:41:45.707701+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,10 +14,10 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-09T12:00:24.269554+00:00",
+    "issued_at": "2026-12-10T03:41:45.700128+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
-    "score": 1.7,
+    "score": 0.9,
     "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 100.0,
@@ -28,7 +28,7 @@
         "available": true,
         "score": 0.0,
         "current_14d_weight": 0.0,
-        "current_14d_titles": 8,
+        "current_14d_titles": 7,
         "baseline_periods": 8,
         "baseline_median": 2.0,
         "anomaly_z": -1.04,
@@ -46,19 +46,19 @@
         "removed_count": 0,
         "added": [],
         "removed": [],
-        "publish_date": "2026-12-07",
-        "sha256": "0cc3a63a9bd13771188cbc638ee47f2df73166ec23ae8090143a0b65f33b8c5a",
+        "publish_date": "2026-12-08",
+        "sha256": "318431aca44ef537b82f5269aa87585f26532648d59a3fa21e5169756b29c066",
         "retained": false
       },
       {
         "id": "facility_security_incidents",
         "label": "IAEA-reported facility security incidents",
         "available": true,
-        "score": 8.5,
-        "current_30d_weight": 2.4,
+        "score": 4.5,
+        "current_30d_weight": 1.6,
         "baseline_months": 11,
         "baseline_median": 1.6,
-        "anomaly_z": 0.34,
+        "anomaly_z": 0.0,
         "evidence": [
           {
             "title": "Exposure of a worker",
@@ -71,18 +71,6 @@
             "description": "On 01.10.2026, a worker performed gamma radiography in a trench using a Ir-192 source with an activity of 1.3 TBq. At the end of an irradiation, the worker failed to retract the source and proceeded to move the collimator and the film. He remained at close vicinity of the source for around 40... Reported by Swiss Federal Nuclear Safety Inspectorate - ENSI of Switzerland on 08 Dec 2026. Last update on 08 Dec 2026",
             "source": "IAEA NEWS",
             "weight": 1.6
-          },
-          {
-            "title": "Theft of the Medical isotopes during transport",
-            "url": "https://www-news.iaea.org/ErfView.aspx?mId=cd29abb4-2d07-4d89-9e97-0acaa6fb258d",
-            "country": "Mexico",
-            "event_date": "07 Nov 2026",
-            "ines": "1",
-            "reported_by": "Comision Nacional de Seguridad Nuclear y Salvaguardias",
-            "reported_date": "10 Nov 2026",
-            "description": "On November the 7th, 2026, at approximately 00:46 (UTC-6), the National Commission for Nuclear Safety and Safeguards (CNSNS) received a notification from the National Institute of Nuclear Research (ININ) telling of the theft of medical radioisotopes. The incident occurred during the early hours of... Reported by Comision Nacional de Seguridad Nuclear y Salvaguardias of Mexico on 10 Nov 2026. Last update on 10 Nov 2026",
-            "source": "IAEA NEWS",
-            "weight": 0.8
           }
         ],
         "retained": false
@@ -93,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1807,
+        "events_considered": 1810,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -109,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-01T22:55:15.759086+00:00",
-        "score": 11.4,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 20.8,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 20.7,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-02T06:16:57.488087+00:00",
         "score": 8.2,
@@ -2088,12 +2065,23 @@
           "facility_security_incidents": 8.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-10T03:41:45.700128+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 51,
+      "iaea_titles": 52,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2135,12 +2123,12 @@
   "stats": [
     {
       "label": "Escalation Pressure",
-      "value": "1.7/100",
+      "value": "0.9/100",
       "delta": "BASELINE"
     },
     {
       "label": "IAEA Signals",
-      "value": "51",
+      "value": "52",
       "delta": "official indexed pages"
     },
     {
@@ -2185,6 +2173,15 @@
           "source": "GoogleNews"
         },
         {
+          "title": "IAEA ATLAS Initiative Holds First Steering Committee Meeting amid Strong International Participation",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOREEzWExFMWw1TUVVSTZpN254bVhra1YyLUI3ckpmMzF1WFEzTE5wN2lHS3VWT1VJY1hqckZRX0RySmZOVkJaVVJZSFVsUlhSZDJtLUgyR2hlZUhFYXFKdktZLVJZWEk3X3FKRG9WbEFjOG1WX0xFU0o3R0tqS2R3WldfZjZ4dWNGNVlyVEtDWVMzaS1GZ1pLcXhkX1drcDBLQXQ5RTRTTjNhOE5XNVBsWWwyMkpsUnJ4OTJpdl8yb0ZrNzJEZDc0WXlOVnFlOFp3a1NqYm9EQXZ1U3JLZ2c?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261201T093909Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNzBuY0tzcGVIbXkzTGZBSnMzRmpPSWlXdkRWS05WUHhQNEszLTFSR1FURktfQ1JWMnQzcXRyMy15UGZlTWdVY0Vab0Q0NUMyM2RRaHNia09vZjZoLVpzb1FTMk1kdEs1QzlqRWp3UGlpRTJPWXpDQ1JWLUl0WW5JWnpNWE1acXJvb2pSd1g0bUVXeDRoekZDcHpha2hpV2FZZ3R4d0tyXzdIa2dvclBVSWtiWjdwVG5WRFp1ZDlXT2s5NDk2aFhKWVdmdEE0VU92Uml2Z3NXMnMtUElLRlVQZXJSUQ?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2203,15 +2200,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "IAEA ATLAS Initiative Holds First Steering Committee Meeting amid Strong International Participation",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOREEzWExFMWw1TUVVSTZpN254bVhra1YyLUI3ckpmMzF1WFEzTE5wN2lHS3VWT1VJY1hqckZRX0RySmZOVkJaVVJZSFVsUlhSZDJtLUgyR2hlZUhFYXFKdktZLVJZWEk3X3FKRG9WbEFjOG1WX0xFU0o3R0tqS2R3WldfZjZ4dWNGNVlyVEtDWVMzaS1GZ1pLcXhkX1drcDBLQXQ5RTRTTjNhOE5XNVBsWWwyMkpsUnJ4OTJpdl8yb0ZrNzJEZDc0WXlOVnFlOFp3a1NqYm9EQXZ1U3JLZ2c?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261201T093909Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "From First Reactors to Established Fleets, Countries Build Public Engagement Skills at IAEA School",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRlh2OHRTU0prVTJPNHFFN0RMTDFQRV9Kd1VoY1I2WlYtVHIzVk5DNW1CSFhacjUxeDRLb1pzSC1XSGZuY0tTNzAwTGtVNkJqVmItNTladjk3cnhYa3hiaUlOdnFaU2xfUXdIWmF4OElodm8tMXRZRnFSYkRpaE4wTG9DalFfVGpybGxHR01YbENOZkZSWHZ0OWEtQ0NaUDM3c1FnZ1FxMExNbUF3SjQzaXpmZzFXQ1dFVExBYmFHRWpYa1RGTkZvc1hzOHFMWE5HaVE?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2221,26 +2209,8 @@
           "source": "GoogleNews"
         },
         {
-          "title": "Women in Nuclear: China Hosts IAEA Lise Meitner Programme",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTUo2Z2JzcGZzNGtDZFJLb2dFWS01TVV0NXlOYl9nUURjb1RUTVhQWlVVeDZtUlljT2w3N3c5NzRVRXBfUUpEQ3B2UThFNXkxUHIxcDV0YzZ5ZmgtOGJjOTlPRlFhQUgyWGdkVzVLNXd4R2tqMTNKY2pOLUlYT0dLMHhzeFpBNkt0dUttOVJOOU83ZGxSbHlkRA?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261202T123000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Nuclear Safeguards in a Changing World – 15th Symposium on International Safeguards Opens in Vienna",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWF1NUxqbVg4UWwzTWZvQVVBYkJSVDl1SDFDTHNvVXRJZlhUZWJPZ1NZdGJIWU44ekRzSjU1dnh5N3JHdVhEVUVDaVpXMC03N2dSOW51VEVNckpadHpfTHNwbFllQloyZjRzXzJFc1lmXzN0OWYzLVNfUmtia0NxcXo4VmRXT3Y1czc5SjNQOTVpd1NRQU5SOEY5NG1KTGF3RkpTQkJSMnZYMjlYVW5WZEhZak5pM2tZM1pkZk5kSFhHUXhRdFFVaGdSaHNfQQ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261109T080000Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "Safeguards: Our Shared Responsibility",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcHJaRC1rOXRjdnR6U09veVhTbVhVNnJ5d1BJUDJrNER1MTVRNmZiSmxjcklob3pXZEdocVZGNS1ITzNXOUhGejREdzBGc3UyeVdSWG9lc1lDMElFT0pERjFUNmVYSERqVFZ3NGZoT0FmMWlxN3FPa29GTWF2UF9PZGdha1ViSWUta0k5Z013?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1Y2lDRUxFZkxPRDU1dHg2cVdaR3R1LWxfWnVvNUY1SnVORGpESTNhLWNiSS1hdUdxd3NmbmV0MUJmRmxRZEZvNDB4SQ?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
@@ -2299,6 +2269,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20261112T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Nuclear Safeguards in a Changing World – 15th Symposium on International Safeguards Opens in Vienna",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWF1NUxqbVg4UWwzTWZvQVVBYkJSVDl1SDFDTHNvVXRJZlhUZWJPZ1NZdGJIWU44ekRzSjU1dnh5N3JHdVhEVUVDaVpXMC03N2dSOW51VEVNckpadHpfTHNwbFllQloyZjRzXzJFc1lmXzN0OWYzLVNfUmtia0NxcXo4VmRXT3Y1czc5SjNQOTVpd1NRQU5SOEY5NG1KTGF3RkpTQkJSMnZYMjlYVW5WZEhZak5pM2tZM1pkZk5kSFhHUXhRdFFVaGdSaHNfQQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261109T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2608,12 +2587,30 @@
           "source": "GoogleNews"
         },
         {
-          "title": "INFCIRC/1439 - Communication from the Permanent Mission of the Islamic Republic of Iran to the Agency",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEZUdVeXQ3eGw0SFZSUzNINjRTckwzQUxrUzlmOEdJVWdidG4zeUpRd3pGdzE0WWhIZldUYmZTeWJFNVNacl9kOGNrRmxMa0h3dnNxWUY3SWhqQUdTMTdhOGUweFJyd1JHWFpPZzNqdmswQQ?oc=5",
+          "title": "Rafael Mariano Grossi | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55OXJZWUVIRFBqSFJtNXRubUVQWEg0TXNZdG9CdzZWUTBFcUx1MkVOMUEyeXlCMXRDS0dFSXFfMjRrdGZoSEpDaDdhc18yOWpOTzhCY2UyMmQ3T0U?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
-          "seendate": "20261111T080000Z",
+          "seendate": "20260313T194636Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Upcoming events",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GM0RxM3g3MlF3SUlEb1NpdnJqdlFtdG9aUmxBdEVaVnZyY2FUc0FpS3JtbG90NzhpQ1pqM2hUT0E2MEtB?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261024T211028Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "INFCIRC/1416 - Communication from the Permanent Mission of the Islamic Republic of Iran to the Agency",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rVXhmcTNoS0w1VnRGdHVIalh4M0RtODFUVFBUNHRKYzRYYTVPcXNfM0Zqb2t5UWRIbWViblNLVDBUN082SC1NQTEtLU9nVE0yTV9WVS1EaUpJdFVXZXI1ZWJaS3hSOEJKUUFfaUNvT21Xdw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260908T070000Z",
           "source": "GoogleNews"
         }
       ],
@@ -10106,8 +10103,8 @@
         }
       ],
       "count": 1204,
-      "publish_date": "2026-12-07",
-      "sha256": "0cc3a63a9bd13771188cbc638ee47f2df73166ec23ae8090143a0b65f33b8c5a",
+      "publish_date": "2026-12-08",
+      "sha256": "318431aca44ef537b82f5269aa87585f26532648d59a3fa21e5169756b29c066",
       "cached": false
     },
     "test_site_seismicity": {
@@ -10337,6 +10334,102 @@
           "source": "USGS"
         },
         {
+          "id": "ci41588008",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796871583650,
+          "magnitude": 1.74,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "22 km SSW of Little Lake, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41588008",
+          "lon": -118.0285,
+          "lat": 35.76367,
+          "depth_km": 6.28,
+          "source": "USGS"
+        },
+        {
+          "id": "nc75476121",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796862207400,
+          "magnitude": 2.21,
+          "magnitude_type": "md",
+          "event_type": "earthquake",
+          "place": "23 km SW of Round Valley, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476121",
+          "lon": -118.79133605957,
+          "lat": 37.280834197998,
+          "depth_km": 23.3600006103516,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928021",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796851483380,
+          "magnitude": 2.31,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "32 km N of Benton, California",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928021",
+          "lon": -118.4704,
+          "lat": 38.1132,
+          "depth_km": 7.1289,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928010",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796835713518,
+          "magnitude": 1.53,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "32 km S of Sandy Valley, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928010",
+          "lon": -115.647,
+          "lat": 35.5255,
+          "depth_km": 9.2821,
+          "source": "USGS"
+        },
+        {
+          "id": "nc75475886",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796821724220,
+          "magnitude": 1.96,
+          "magnitude_type": "md",
+          "event_type": "earthquake",
+          "place": "13 km SW of Toms Place, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475886",
+          "lon": -118.762832641602,
+          "lat": 37.4668350219727,
+          "depth_km": 10.4499998092651,
+          "source": "USGS"
+        },
+        {
+          "id": "uu80167381",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796820137090,
+          "magnitude": 2.44,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "5 km ENE of Central, Utah",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167381",
+          "lon": -113.566666666667,
+          "lat": 37.4373333333333,
+          "depth_km": -1.04,
+          "source": "USGS"
+        },
+        {
           "id": "ci41587648",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
@@ -10357,15 +10450,31 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1796806913707,
-          "magnitude": 2.06,
+          "time": 1796806914108,
+          "magnitude": 1.68,
           "magnitude_type": "ml",
           "event_type": "earthquake",
-          "place": "79 km NE of Tonopah, Nevada",
+          "place": "74 km ENE of Tonopah, Nevada",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927996",
-          "lon": -116.4909,
-          "lat": 38.483,
-          "depth_km": 3.3587,
+          "lon": -116.5192,
+          "lat": 38.4327,
+          "depth_km": 5.4704,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00927992",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1796789960909,
+          "magnitude": 1.86,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "23 km NNW of Mina, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927992",
+          "lon": -118.2027,
+          "lat": 38.5856,
+          "depth_km": 11.7755,
           "source": "USGS"
         },
         {
@@ -11262,22 +11371,6 @@
           "lon": -117.67,
           "lat": 35.8295,
           "depth_km": 6.15,
-          "source": "USGS"
-        },
-        {
-          "id": "nc75469891",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1795761491490,
-          "magnitude": 1.82,
-          "magnitude_type": "md",
-          "event_type": "earthquake",
-          "place": "2 km W of Bishop, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75469891",
-          "lon": -118.413330078125,
-          "lat": 37.367000579834,
-          "depth_km": 0.569999992847443,
           "source": "USGS"
         },
         {
@@ -38817,54 +38910,6 @@
           "source": "USGS"
         },
         {
-          "id": "nn00908350",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1765312620104,
-          "magnitude": 1.81,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "40 km NW of Indian Springs, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908350",
-          "lon": -115.9436,
-          "lat": 36.8567,
-          "depth_km": 10.3233,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41136119",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1765306431700,
-          "magnitude": 1.86,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "16 km NNE of Barstow, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41136119",
-          "lon": -116.987,
-          "lat": 35.0351666666667,
-          "depth_km": 2.02,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908321",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1765239922427,
-          "magnitude": 1.87,
-          "magnitude_type": "ml",
-          "event_type": "explosion",
-          "place": "53 km N of Tonopah, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908321",
-          "lon": -117.1721,
-          "lat": 38.548,
-          "depth_km": 15.9669,
-          "source": "USGS"
-        },
-        {
           "id": "us6000ud3q",
           "site": "Chagai",
           "site_lat": 28.9,
@@ -39082,18 +39127,6 @@
       "description": "On 01.10.2026, a worker performed gamma radiography in a trench using a Ir-192 source with an activity of 1.3 TBq. At the end of an irradiation, the worker failed to retract the source and proceeded to move the collimator and the film. He remained at close vicinity of the source for around 40... Reported by Swiss Federal Nuclear Safety Inspectorate - ENSI of Switzerland on 08 Dec 2026. Last update on 08 Dec 2026",
       "source": "IAEA NEWS",
       "weight": 1.6
-    },
-    {
-      "title": "Theft of the Medical isotopes during transport",
-      "url": "https://www-news.iaea.org/ErfView.aspx?mId=cd29abb4-2d07-4d89-9e97-0acaa6fb258d",
-      "country": "Mexico",
-      "event_date": "07 Nov 2026",
-      "ines": "1",
-      "reported_by": "Comision Nacional de Seguridad Nuclear y Salvaguardias",
-      "reported_date": "10 Nov 2026",
-      "description": "On November the 7th, 2026, at approximately 00:46 (UTC-6), the National Commission for Nuclear Safety and Safeguards (CNSNS) received a notification from the National Institute of Nuclear Research (ININ) telling of the theft of medical radioisotopes. The incident occurred during the early hours of... Reported by Comision Nacional de Seguridad Nuclear y Salvaguardias of Mexico on 10 Nov 2026. Last update on 10 Nov 2026",
-      "source": "IAEA NEWS",
-      "weight": 0.8
     }
   ]
 }
