@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-12T09:56:06.389950+00:00",
+    "generated": "2026-12-13T04:55:33.805710+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-12T09:56:06.383883+00:00",
+    "issued_at": "2026-12-13T04:55:33.799462+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.9,
@@ -30,8 +30,8 @@
         "current_14d_weight": 0.0,
         "current_14d_titles": 5,
         "baseline_periods": 8,
-        "baseline_median": 2.3,
-        "anomaly_z": -0.91,
+        "baseline_median": 1.5,
+        "anomaly_z": -0.67,
         "evidence": [],
         "retained": false
       },
@@ -81,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1814,
+        "events_considered": 1813,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-03T05:46:19.907566+00:00",
-        "score": 2.1,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 3.5,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-03T12:03:18.408296+00:00",
         "score": 2.1,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-13T04:55:33.799462+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 62,
+      "iaea_titles": 63,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "62",
+      "value": "63",
       "delta": "official indexed pages"
     },
     {
@@ -2155,6 +2155,15 @@
           "source": "GoogleNews"
         },
         {
+          "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEdFTjNqWVJiZWlqUVhJRXcwYTB1ZGRkclBGaXhsbnhxTF9Ecm81NGV6UkdHbXlHdTdxeDM4SXd2d0UybWoyOEJzUXR3dU1KZHRYVzNEQklNSkVBSDNySmFFZGRNZ0VHdDc3STNLNTg4S3g2bHNldGVqUTFXVE14bXJmMGxaZDYtVEJibG43RWlqejllUEdpZTQ0RndaSXlHOUtwUmZBVQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261210T135953Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "Call for Abstracts: International Conference on Radiation Protection and Safety",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWDVtZVdvUEhXeDE3VHpfNHBkcGE3NldDc04zcS1mNUptQ0VNZ2d0eEIyM083YW42WDAweVA3VnFVTGZmSExySTJub25kS3Q1eUxsSF9aXzVGR2JDd19xUEVTX2VLajFpcFlMTTZzRGFYNUNMbEd2dnRaVEJ5c0ZSeTliQlFiNk1PSDMtN2xJb3B4V2FKYk0xX3N4SVZzQlNPaWE4c2JkR1NUYTJjOG12dDBhaXY?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2165,7 +2174,7 @@
         },
         {
           "title": "Partnership for Nuclear Security: IAEA and EU Train Experts",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbklfRUpKY3Zab3RRTDRmV1RzX1A2N0VxWUNLd0RzQ3Y2bjEyb3ZUbm1uRTBUM3hmUW1zbmJxUkxVNUU5YXNQYmk1ZzhxVGQtTXZGM2lJaTByaGp3XzZObHhadTQ2Uzk4bmRKajUwMFV1Zk5MYVdNUzZVTUtnWWZWZG1PZ2g2ekJwUkh6c21nYlNndzlOdmtvZXJyVQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2N1Qzl3Xzl4bDNlTjVhVmdQNWJVMlR6MGpONXBEcEh0cU1pRXhZa1FrSDRENFZLc3pGZGdRVlRVMHNVUk5OQUU2eDktVl9hOE5MVEtXTE1JLUVWZnp6NXVFWkJmS1BRdUZ1QmZBNnF5OFV6WHRDN1R2VUU3NEtKXzF1bk1fVElMMDFvbGJvanhBcnp1cWRlYXJR?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
@@ -2179,24 +2188,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261205T065721Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA Completes International Physical Protection Advisory Service Mission in Thailand",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUkFVcUwyZTRrcFY3TWlyTEV1UVFkSG9CMEpHVDdtbHpFa3lsUndXanZLUXdfZUd3djlCSE5YUDFId21ZSXFxckg2bGxYaFctMkxtbC14NElVREVZM0N4eGxRMU1kVTNrSVRTUEQ1QThGWVZQN1YxSkVza19DTG1GNFVpSFhRMlNyR0swbU5hcjNRWW1naVVVMEFweGk3c0ZHb3RiWHhFTnZabHc4bk1ZS0tjUXloM3BUTXlLRnNOOXdTdGpjVVpUc053?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261204T080726Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "From First Reactors to Established Fleets, Countries Build Public Engagement Skills at IAEA School",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRlh2OHRTU0prVTJPNHFFN0RMTDFQRV9Kd1VoY1I2WlYtVHIzVk5DNW1CSFhacjUxeDRLb1pzSC1XSGZuY0tTNzAwTGtVNkJqVmItNTladjk3cnhYa3hiaUlOdnFaU2xfUXdIWmF4OElodm8tMXRZRnFSYkRpaE4wTG9DalFfVGpybGxHR01YbENOZkZSWHZ0OWEtQ0NaUDM3c1FnZ1FxMExNbUF3SjQzaXpmZzFXQ1dFVExBYmFHRWpYa1RGTkZvc1hzOHFMWE5HaVE?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261201T083810Z",
           "source": "GoogleNews"
         },
         {
@@ -2335,15 +2326,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "INPRO Methodology for Sustainability Assessments of Nuclear Energy Systems: Proliferation Resistance",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVUNVV3Y4ZFN3eHVTNmc3UFlrV19aemxaM3VPS2tBMGpmc21jYUhMMzgybzRSUDVvNlVEaUlBbEZkb3BydEFjOHhWUzFjWkIxMVdEVVhGU1B5VnVKS21raWlfY1VFUGk2VTk2UndxRk5ZSjJpNW1ZZ2VSR0xDdGxrenplNFZyRWYxaDRQenlGWDRRWkNQd1BIRm9NeDM5MFdBUGlZZW1KRlV2eUxXNXdhelI2QWMxdGpDYjl3U19hOWFSN1cyendKc2pNaFlQYmNkZkoydA?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260909T132133Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "Safeguards: Our Shared Responsibility",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcHJaRC1rOXRjdnR6U09veVhTbVhVNnJ5d1BJUDJrNER1MTVRNmZiSmxjcklob3pXZEdocVZGNS1ITzNXOUhGejREdzBGc3UyeVdSWG9lc1lDMElFT0pERjFUNmVYSERqVFZ3NGZoT0FmMWlxN3FPa29GTWF2UF9PZGdha1ViSWUta0k5Z013?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2458,6 +2440,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20260820T152019Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "(SEP/02) Experimental Verification of Integrated Pressure Suppression Systems in Fusion Reactors at In-Vessel Loss-of-Coolant Events",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lbV9rbE1HTUExOUhWODIyRi0zVHRZaUxBVC1wVE93VmFFaGVjODU4X3phQTVoZ0Q3eTAyREh4UzMzYy1fZkdkMW5NZWRYUXBRN1dCVi1hTElzWVZhMEVTS1dUeXZjQUdjNHl6UnFwNEU3OTc3LVhnQWM3ZjI?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260903T070000Z",
           "source": "GoogleNews"
         },
         {
@@ -2701,6 +2692,24 @@
           "language": "",
           "tone": 0,
           "seendate": "20260826T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA General Conference Elects Argentine Ambassador as Conference President",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVlHamFFZFp5TlZxS3RQazJMQjF6WnpUQ3EyNXlBdUlOZFhXckdWV3Y1bHVVaHZneFV6NFZRQmV1V0l6WWxxaklnbGpjMFpncDVWd3NpdkRUSHoxdmhXZVpVY0JTZEM3ekVnWm5RSTF1aVdUUWM0NktnS2pyRjJBc0JsT3V2cDA2bmVmWXlxdXJDTk1nSG84WjhiaG8tRHR1VHJ1YUhkQTV1OGYzMjlkbw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260914T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA and Urenco Renew Partnership on Workforce Development, with Total Contributions Exceeding €1 Million",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOUVEOHVTMEg4TjdwUEdSQnRndTNYOE01QVdmRjVFUFZyVVFGNE55TkFKZC1FTldld3Z0QzFFdWJNbFdfckNWai1GY2s4YWdTV3dpT3FVcnVvUnVTelUxalQyMmJDQ0JfQ0xKNTlpckFmT1lMSTBfZVlrQUhWWXhjTHd0eEFScnBRSEJGdmluNDUxb1Vnc05FME53b3djSlp2eUZsWmhfQlN2VEl5b1FaeDNtZU9RXzc5V1ltYzB0WmJET2FaLUh0Y2NkUUh6ZHAtNXFlSnNrcFBzUQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261201T050000Z",
           "source": "GoogleNews"
         }
       ],
@@ -10408,19 +10417,67 @@
           "source": "USGS"
         },
         {
-          "id": "us6000ruia",
-          "site": "Lop Nur",
-          "site_lat": 41.69,
-          "site_lon": 88.42,
-          "time": 1765508697603,
-          "magnitude": 4.5,
-          "magnitude_type": "mb",
+          "id": "nn00928163",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797106826361,
+          "magnitude": 2.02,
+          "magnitude_type": "ml",
           "event_type": "earthquake",
-          "place": "97 km WSW of Turpan, China",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ruia",
-          "lon": 88.1162,
-          "lat": 42.5481,
-          "depth_km": 10,
+          "place": "63 km ESE of Gabbs, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928163",
+          "lon": -117.2455,
+          "lat": 38.652,
+          "depth_km": 5.6374,
+          "source": "USGS"
+        },
+        {
+          "id": "nc75477436",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797105009640,
+          "magnitude": 1.91,
+          "magnitude_type": "md",
+          "event_type": "earthquake",
+          "place": "40 km E of Lee Vining, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477436",
+          "lon": -118.65983581543,
+          "lat": 37.9318351745605,
+          "depth_km": 13.7799997329712,
+          "source": "USGS"
+        },
+        {
+          "id": "ci41589240",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797084121060,
+          "magnitude": 1.57,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "20 km ESE of Little Lake, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589240",
+          "lon": -117.69433,
+          "lat": 35.87667,
+          "depth_km": 3.71,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928157",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797069316212,
+          "magnitude": 1.79,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "59 km WNW of Beatty, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928157",
+          "lon": -117.4002,
+          "lat": 37.067,
+          "depth_km": 6.811,
           "source": "USGS"
         },
         {
@@ -38984,83 +39041,19 @@
           "source": "USGS"
         },
         {
-          "id": "nn00908453",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1765514376718,
-          "magnitude": 1.85,
-          "magnitude_type": "ml",
+          "id": "us7000u5vh",
+          "site": "Chagai",
+          "site_lat": 28.9,
+          "site_lon": 64.95,
+          "time": 1797089375461,
+          "magnitude": 4,
+          "magnitude_type": "mb",
           "event_type": "earthquake",
-          "place": "77 km ENE of Tonopah, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908453",
-          "lon": -116.4911,
-          "lat": 38.4535,
-          "depth_km": 8.2055,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908448",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1765513869955,
-          "magnitude": 3.11,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "78 km NE of Tonopah, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908448",
-          "lon": -116.4924,
-          "lat": 38.4647,
-          "depth_km": 7.1145,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908445",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1765513620062,
-          "magnitude": 1.64,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "77 km NE of Tonopah, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908445",
-          "lon": -116.4989,
-          "lat": 38.4639,
-          "depth_km": 5.3808,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908438",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1765512886395,
-          "magnitude": 2.22,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "76 km NE of Tonopah, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908438",
-          "lon": -116.5069,
-          "lat": 38.4524,
-          "depth_km": 7.2824,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41350080",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1765510082930,
-          "magnitude": 1.66,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "16 km SSW of Searles Valley, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41350080",
-          "lon": -117.445666666667,
-          "lat": 35.6285,
-          "depth_km": 8.85,
+          "place": "77 km NNW of Bela, Pakistan",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vh",
+          "lon": 66.055,
+          "lat": 26.89,
+          "depth_km": 36.842,
           "source": "USGS"
         },
         {
