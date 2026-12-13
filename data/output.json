@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-13T04:55:33.805710+00:00",
+    "generated": "2026-12-13T22:18:51.480672+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-13T04:55:33.799462+00:00",
+    "issued_at": "2026-12-13T22:18:51.474673+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.9,
@@ -28,7 +28,7 @@
         "available": true,
         "score": 0.0,
         "current_14d_weight": 0.0,
-        "current_14d_titles": 5,
+        "current_14d_titles": 6,
         "baseline_periods": 8,
         "baseline_median": 1.5,
         "anomaly_z": -0.67,
@@ -81,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1813,
+        "events_considered": 1816,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-03T12:03:18.408296+00:00",
-        "score": 2.1,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 3.5,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-03T16:45:23.876711+00:00",
         "score": 4.3,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-13T22:18:51.474673+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 63,
+      "iaea_titles": 67,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "63",
+      "value": "67",
       "delta": "official indexed pages"
     },
     {
@@ -2187,7 +2187,7 @@
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
-          "seendate": "20261205T065721Z",
+          "seendate": "20261205T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2578,6 +2578,15 @@
           "source": "GoogleNews"
         },
         {
+          "title": "Services Series",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kcDRHQUJLbjVjLU5OZkdsR0hwS1JoSW1ZTkdSRFpVeks0RTctTEI0VldYS1V0MllwampPMHlxVzl0SHNCazZVUmZyNDZZMmFTd1k1elBqOVJocngxc2lRdXU5ZWNfeV8wT0p0aW91T3I?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260930T233625Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "Upcoming events",
           "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GM0RxM3g3MlF3SUlEb1NpdnJqdlFtdG9aUmxBdEVaVnZyY2FUc0FpS3JtbG90NzhpQ1pqM2hUT0E2MEtB?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2593,15 +2602,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20260908T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "INFCIRC/1439 - Communication from the Permanent Mission of the Islamic Republic of Iran to the Agency",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEZUdVeXQ3eGw0SFZSUzNINjRTckwzQUxrUzlmOEdJVWdidG4zeUpRd3pGdzE0WWhIZldUYmZTeWJFNVNacl9kOGNrRmxMa0h3dnNxWUY3SWhqQUdTMTdhOGUweFJyd1JHWFpPZzNqdmswQQ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261111T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2659,6 +2659,15 @@
           "source": "GoogleNews"
         },
         {
+          "title": "INFCIRC/1439 - Communication from the Permanent Mission of the Islamic Republic of Iran to the Agency",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEZUdVeXQ3eGw0SFZSUzNINjRTckwzQUxrUzlmOEdJVWdidG4zeUpRd3pGdzE0WWhIZldUYmZTeWJFNVNacl9kOGNrRmxMa0h3dnNxWUY3SWhqQUdTMTdhOGUweFJyd1JHWFpPZzNqdmswQQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261111T080000Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "Timor-Leste, Democratic Republic of",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lNW1jMXBhSS1rTjVLUDlVbUh5cjZMWFlkV19uREtKejQ4MDZJR2JuWkZnRndLUmx4eHcxRFRmRU5rYmNwMnR3Y2dnX1R3LTBMRzJyQ2h2VFJLT185NGsyUS1SNFYzTGszUTdjenhTeWZtMXNUZVE?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2710,6 +2719,33 @@
           "language": "",
           "tone": 0,
           "seendate": "20261201T050000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "International Conference on Advancement in Radioactive Waste Management: Innovation for a Sustainable Future - News | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tWE5lS0p2Y3R2SnduRmNpUEVNblR1Vjk1RUF0dTI3X29mQTlaWkgxS3dXd3JOSGdCaHRFdklWUTJSUkZBS2c4UUlDc1RUWUps?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260829T141919Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVmd2UzlpWUl2Q2lxRGRmS1ZTVTZBSER3M0FXcmJjU2lPazVocUdtTE96NTVWa2RhX1JIV0ZmNFR1ZmlBdFA2ckJPM1R0dGlrWV9qajFiNnpyY2p6a0theUc3SlB4Uzg5clRpNHdMa2tyQUhDV2xGTHhic3BvajhubU9fMmxMbEl5ZWc1WGwyaUd2UnZrYW5lNEZhOUxVNW5YdEN4NDFDWHJhWXZXZEFDYl8tOS1kYVNUcThQRWVHaUFsSGNBSEE0M252UllYcDRrbEpvMXVrRnZ0NGM2V2lkWWUwMUdRQkZodzExLVdPLUQ0ZTJvLXhDOXRuM2xYUQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261211T155000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "International Symposium on Nuclear Energy R&D: Advancements and Trends 2026 - News | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3cVpfV2laNDFZQmp1MW1VWjd1amRwOTVJc2J5aE4xS3J4MEtHTFJkNDA5ZHlQYXZ1MHVCcXQ4RmVvb2F6bGJ4ek1RVS1iOE14NkNtUk13U2dVT05VV0hKS0hsYw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260602T213438Z",
           "source": "GoogleNews"
         }
       ],
@@ -10417,6 +10453,54 @@
           "source": "USGS"
         },
         {
+          "id": "nn00928179",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797192056199,
+          "magnitude": 1.56,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "19 km SW of Tecopa, California",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928179",
+          "lon": -116.3912,
+          "lat": 35.7361,
+          "depth_km": 3.5747,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928175",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797162497607,
+          "magnitude": 1.83,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "44 km ESE of Alamo, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928175",
+          "lon": -114.6925,
+          "lat": 37.2417,
+          "depth_km": 15.9527,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928174",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797145575967,
+          "magnitude": 1.78,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "44 km ESE of Alamo, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928174",
+          "lon": -114.689,
+          "lat": 37.225,
+          "depth_km": 15.9774,
+          "source": "USGS"
+        },
+        {
           "id": "nn00928163",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
@@ -10453,15 +10537,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1797084121060,
+          "time": 1797084121040,
           "magnitude": 1.57,
           "magnitude_type": "ml",
           "event_type": "earthquake",
           "place": "20 km ESE of Little Lake, CA",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589240",
-          "lon": -117.69433,
-          "lat": 35.87667,
-          "depth_km": 3.71,
+          "lon": -117.69233,
+          "lat": 35.87833,
+          "depth_km": 4.39,
           "source": "USGS"
         },
         {
