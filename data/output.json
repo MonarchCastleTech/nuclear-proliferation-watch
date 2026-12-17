@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-17T13:48:37.203712+00:00",
+    "generated": "2026-12-17T22:31:20.912739+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-17T13:48:37.196420+00:00",
+    "issued_at": "2026-12-17T22:31:20.907260+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.9,
@@ -28,9 +28,9 @@
         "available": true,
         "score": 0.0,
         "current_14d_weight": 0.0,
-        "current_14d_titles": 6,
+        "current_14d_titles": 4,
         "baseline_periods": 8,
-        "baseline_median": 1.5,
+        "baseline_median": 1.0,
         "anomaly_z": -0.67,
         "evidence": [],
         "retained": false
@@ -46,8 +46,8 @@
         "removed_count": 0,
         "added": [],
         "removed": [],
-        "publish_date": "2026-12-15",
-        "sha256": "0595ca7099c0ed40de4539bdec46e0f1aa4bb4f9f1a30b0caf5528b325a2bc23",
+        "publish_date": "2026-12-17",
+        "sha256": "efa69e961214e7b12526e4a4c9b6b67ca133d50316f67d784e058eb193492b93",
         "retained": false
       },
       {
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-05T15:18:15.068667+00:00",
-        "score": 2.0,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 3.1,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-06T00:21:43.472753+00:00",
         "score": 2.0,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-17T22:31:20.907260+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 35,
+      "iaea_titles": 28,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "35",
+      "value": "28",
       "delta": "official indexed pages"
     },
     {
@@ -2152,24 +2152,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261214T170051Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVmd2UzlpWUl2Q2lxRGRmS1ZTVTZBSER3M0FXcmJjU2lPazVocUdtTE96NTVWa2RhX1JIV0ZmNFR1ZmlBdFA2ckJPM1R0dGlrWV9qajFiNnpyY2p6a0theUc3SlB4Uzg5clRpNHdMa2tyQUhDV2xGTHhic3BvajhubU9fMmxMbEl5ZWc1WGwyaUd2UnZrYW5lNEZhOUxVNW5YdEN4NDFDWHJhWXZXZEFDYl8tOS1kYVNUcThQRWVHaUFsSGNBSEE0M252UllYcDRrbEpvMXVrRnZ0NGM2V2lkWWUwMUdRQkZodzExLVdPLUQ0ZTJvLXhDOXRuM2xYUQ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261211T155000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUndQZ0ZzaERlaGllTENxa1FGUmFZZEJ2aVB2eG5mNEdZQzR3a1Qyc0RHNGlQbGV3WExFZ21UR3FxTldpa0h5bVdMMWVCNFdPOXB4VEZRMHBBRmk2XzZ0YnkyTUszMC1pbGswWFE2VzJsUHNPZ1pYQjBRdlBPazA1SEN4MUNFeU9WUFV6UjRGQkVhZmpUNnJLZUREeFVwc2NWQnN2SVAydElQdV9uSDlhekw1c0JuUGo5ZzFNUkdTNG1fN0pScnl0NGRmNEVONERQQzhMQWxjSDVPN014?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261211T153000Z",
           "source": "GoogleNews"
         },
         {
@@ -2206,15 +2188,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261118T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA Visitor Centre Launches Pilot Programme for High Schools",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcFlYb0JBSzQyMWV5YzJXYkRwdFlqemhFbGtfVXhjaFZHLXlvRS1BY2dPQTRacFlHNlVXYTYxT241bWxNZHN5X3hDalEwaUR6U0d6TXI1RjVlNmFHVXlTbnRyREdEaWJ5eGNFUVJjeEZieXVYbGVPeDRBbzNITUdGaFd5ZHBqcy1MVlRIOGFkaFBybXlsYW9BUi1WOUFJZw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261126T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2398,7 +2371,7 @@
           "source": "GoogleNews"
         },
         {
-          "title": "Director General Statement to the United Nations Security Council | IAEA",
+          "title": "Director General Statement to the United Nations Security Council",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFNFbWNGOXdIQmg2RTMtdWpGYlhicU1oalNQOEVMOTRFLXdjT05CTlJJaURoNzltWkphejlULVVhYktyUTdLNHJPbTI3S1pOd0RoZ0RmTDNzdlVYbFFJbXlHcDNaYVZqRVlBcWsyZ3hVWVp2WkxOUjIzUDJKMHBuYmNGeExpbm9rNURORm1qNVlOTWZJa2tQUm1lb3dOa096NnB6UzNCTUgzcDA?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
@@ -2422,42 +2395,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20260820T083335Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Italy and Romania Establish New Member State Support Programmes to Strengthen IAEA Safeguards",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jZElBUGxrMWlGdU5YYXFKZVJPNms5V05pSmpMNWpXQjlvekxhblB0c2w4RFNuVVlTeHMzTDh2MFNZZUJCT0xKVE5rMA?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261023T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Application of Safeguards in the Democratic People's Republic of Korea",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBnV1Fhc3JZZXUzdVRDcmZ0LU95SzhRY0JZSUhqREdCcVoyZWFWWW1Bby1EbmVSaWdURzdBbmVHSFZtdy03NVE?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260827T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Training Days | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mM0h6SEpFeWRoMEZtdHBqWk1UVTZUVmdia0Iza3pVWERzcXZGRTBmUWpyMFlySUtVb3ZQNGQtM3d4MFk4QUZIM0UyYw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261112T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA Safeguards Symposium 2026: Programme Now Available",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY3BmUk0tWnFsVVREWE1IQnlUZDJFeHZ5Um83RF9YU1JaTU93MU96bFdvdlRkbWRXUWhSOFdPdmgwYWhBQUxFY2Y1aTNYRXBfa1cxMXRweFJZay1VVVAxZ0l4c0tNYlFQR001QXYzamZaQUlhN3RPaTgtTHFxeTNtVEhyeW91QTdmckkyUjBOTXJjVW1J?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261030T070000Z",
           "source": "GoogleNews"
         }
       ],
@@ -9950,8 +9887,8 @@
         }
       ],
       "count": 1204,
-      "publish_date": "2026-12-15",
-      "sha256": "0595ca7099c0ed40de4539bdec46e0f1aa4bb4f9f1a30b0caf5528b325a2bc23",
+      "publish_date": "2026-12-17",
+      "sha256": "efa69e961214e7b12526e4a4c9b6b67ca133d50316f67d784e058eb193492b93",
       "cached": false
     },
     "test_site_seismicity": {
@@ -10149,19 +10086,35 @@
           "source": "USGS"
         },
         {
-          "id": "nn00928329",
+          "id": "nn00928337",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1797502242208,
-          "magnitude": 1.59,
+          "time": 1797545624045,
+          "magnitude": 1.73,
           "magnitude_type": "ml",
           "event_type": "earthquake",
-          "place": "13 km WNW of Darwin, California",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928329",
-          "lon": -117.7302,
-          "lat": 36.3155,
-          "depth_km": 6.3584,
+          "place": "83 km NNW of Rachel, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928337",
+          "lon": -116.2348,
+          "lat": 38.2872,
+          "depth_km": 4.9564,
+          "source": "USGS"
+        },
+        {
+          "id": "uu80167911",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797523160380,
+          "magnitude": 2.03,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "29 km SE of Beaverdam, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167911",
+          "lon": -114.203,
+          "lat": 37.498,
+          "depth_km": 6.35,
           "source": "USGS"
         },
         {
@@ -10946,22 +10899,6 @@
           "lon": -118.10267,
           "lat": 36.178,
           "depth_km": 9.66,
-          "source": "USGS"
-        },
-        {
-          "id": "nc75474951",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1796659291180,
-          "magnitude": 1.87,
-          "magnitude_type": "md",
-          "event_type": "earthquake",
-          "place": "5 km SE of Bishop, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474951",
-          "lon": -118.34733581543,
-          "lat": 37.3395004272461,
-          "depth_km": 8.28999996185303,
           "source": "USGS"
         },
         {
