@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-18T13:25:33.007629+00:00",
+    "generated": "2026-12-18T22:27:33.091888+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-18T13:25:33.001815+00:00",
+    "issued_at": "2026-12-18T22:27:33.084801+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.9,
@@ -47,7 +47,7 @@
         "added": [],
         "removed": [],
         "publish_date": "2026-12-17",
-        "sha256": "efa69e961214e7b12526e4a4c9b6b67ca133d50316f67d784e058eb193492b93",
+        "sha256": "067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8",
         "retained": false
       },
       {
@@ -81,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1815,
+        "events_considered": 1819,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-06T18:37:45.557850+00:00",
-        "score": 3.5,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 7.3,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-06T22:48:20.647073+00:00",
         "score": 7.6,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-18T22:27:33.084801+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 26,
+      "iaea_titles": 27,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "26",
+      "value": "27",
       "delta": "official indexed pages"
     },
     {
@@ -2146,6 +2146,15 @@
     "iaea_titles": {
       "signals": [
         {
+          "title": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdEhrSThqVnlwTzZMalphMHE0MGV4aEgyUE1lZlVEdXluZzUtV1l1bkxiN3NoNEdfTnZtMmIwSFZXR2ZKTVRaNkFTdHl6dEhJQ3p2VGJrUmFmSXBLVVZRN19fZUV0amRLeUZHUkp2LTR6M3JQbF9JYjFJYWw2a2J6ZnhnaERTbFRoMnNyQXVOVjh3eVRhY1V1V0Y4aGl5dnk5Z1dUUTNLczhNeUpWTU16SA?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261218T095715Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "IAEA Partnership with First Lady Melania Trump Initiative to Advance Nuclear Technology Education for Peaceful Purposes",
           "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcDVMaWlnTlYxZ2NmQUpBaHlxaFY2cnNGd0duX0xMZi1vQUNoTUp1M2VzMUV6TUdyQV85dm9VR1RXTVVRZGJDLW1uTXhWVDUxQ0lxbl82QUk2eXF1RHIxOVYybnFuNmlWSkRGLWNrdXZHQzd2WjdCY1ByQTA4cXRtcl8teGdjalkza2tlN1k0S0luTUlaRFVEN1lWVHpTYXBTRDVFbTJBeXR3ZVRwTTRuR3dsN2F0alU2anBNZmViWFRJWGc3d19QTWZIb0J6UG90SDNyWTc4TEZjcFVEUVY1QVF0RWNSZlNiUlNuRmtBbkhTS2tkSmtz?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2160,16 +2169,7 @@
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
-          "seendate": "20261210T165910Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Partnership for Nuclear Security: IAEA and EU Train Experts",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2N1Qzl3Xzl4bDNlTjVhVmdQNWJVMlR6MGpONXBEcEh0cU1pRXhZa1FrSDRENFZLc3pGZGdRVlRVMHNVUk5OQUU2eDktVl9hOE5MVEtXTE1JLUVWZnp6NXVFWkJmS1BRdUZ1QmZBNnF5OFV6WHRDN1R2VUU3NEtKXzF1bk1fVElMMDFvbGJvanhBcnp1cWRlYXJR?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261210T153428Z",
+          "seendate": "20261210T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2269,6 +2269,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20261109T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Technical Meeting on Bulk Analysis of Environmental Samples for Safeguards.",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMYl8xS2Rxal9DcUFleHlRbUpONW1GdExubWpDVEJMQzZpTEI1ZjFjeXliYmZKazFfTXhSY1ViT3ZRTjJRTmZobjdlSmFZQQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20251003T161439Z",
           "source": "GoogleNews"
         },
         {
@@ -9870,7 +9879,7 @@
       ],
       "count": 1204,
       "publish_date": "2026-12-17",
-      "sha256": "efa69e961214e7b12526e4a4c9b6b67ca133d50316f67d784e058eb193492b93",
+      "sha256": "067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8",
       "cached": false
     },
     "test_site_seismicity": {
@@ -10065,6 +10074,70 @@
           "lon": 85.6945,
           "lat": 42.3799,
           "depth_km": 10,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928393",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797627455090,
+          "magnitude": 3.16,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "35 km SE of Mina, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928393",
+          "lon": -117.8117,
+          "lat": 38.1779,
+          "depth_km": 9.2165,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928387",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797622736735,
+          "magnitude": 1.81,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "2 km ENE of North Las Vegas, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928387",
+          "lon": -115.0954,
+          "lat": 36.2027,
+          "depth_km": 9.5902,
+          "source": "USGS"
+        },
+        {
+          "id": "uu80167961",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797600625430,
+          "magnitude": 1.74,
+          "magnitude_type": "md",
+          "event_type": "earthquake",
+          "place": "12 km N of Beryl Junction, Utah",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167961",
+          "lon": -113.6655,
+          "lat": 37.8201666666667,
+          "depth_km": 0.07,
+          "source": "USGS"
+        },
+        {
+          "id": "uu80167946",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797580315030,
+          "magnitude": 1.65,
+          "magnitude_type": "md",
+          "event_type": "earthquake",
+          "place": "11 km W of Veyo, Utah",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167946",
+          "lon": -113.821666666667,
+          "lat": 37.349,
+          "depth_km": 1.17,
           "source": "USGS"
         },
         {
