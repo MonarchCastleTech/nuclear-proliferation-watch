@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-17T22:31:20.912739+00:00",
+    "generated": "2026-12-18T05:56:25.098989+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-17T22:31:20.907260+00:00",
+    "issued_at": "2026-12-18T05:56:25.094706+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.9,
@@ -30,7 +30,7 @@
         "current_14d_weight": 0.0,
         "current_14d_titles": 4,
         "baseline_periods": 8,
-        "baseline_median": 1.0,
+        "baseline_median": 0.5,
         "anomaly_z": -0.67,
         "evidence": [],
         "retained": false
@@ -81,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1820,
+        "events_considered": 1815,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-06T00:21:43.472753+00:00",
-        "score": 2.0,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 3.1,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-06T06:52:47.647192+00:00",
         "score": 2.0,
@@ -2076,6 +2065,17 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-18T05:56:25.094706+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
@@ -2188,6 +2188,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20261118T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA Visitor Centre Launches Pilot Programme for High Schools",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcFlYb0JBSzQyMWV5YzJXYkRwdFlqemhFbGtfVXhjaFZHLXlvRS1BY2dPQTRacFlHNlVXYTYxT241bWxNZHN5X3hDalEwaUR6U0d6TXI1RjVlNmFHVXlTbnRyREdEaWJ5eGNFUVJjeEZieXVYbGVPeDRBbzNITUdGaFd5ZHBqcy1MVlRIOGFkaFBybXlsYW9BUi1WOUFJZw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261126T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2308,6 +2317,15 @@
           "source": "GoogleNews"
         },
         {
+          "title": "Naval nuclear propulsion: Australia",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LYzBDQ21mZ2k1MlBvN2ctUFBBR2FESWVSYzNpLTk3ZEJQNUhmSFdsUnp2eWNOWnZlMzdYZmh5Ul96alZLN1FGZnRPR0lQVWIwVmtMY3JGT3F4b0tCeXExSWd4bmNVRmRyaDZuMlh2SWxYTmJmczdB?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261109T080000Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "Symposium on International Safeguards: Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Exhibitions | IAEA",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kYVRONUdfR09yNUZtMUVuWWludE5BM0FLRndwQnRzVTh5dFJlS1VvOTNQcjlTVXVIRi0xa0FhVDduUmpSVUoyX1RleWZlcEVWLU4tSTNBYkNIZw?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2377,24 +2395,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261027T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Symposium on International Safeguards: Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - News | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10V0d2b3Z4YThLQ2Z4S1lhMG9DU1o0cFpwOThJSGgtNFBnZzRIYzU0di1PaC1iWENVSXhZZXpoNkRpRGlleE03c0J3YTZtd1JS?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260224T070442Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "From Concept to Implementation: Safeguards by Design implementation strategies for effective and efficient safeguards",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYjNiSVFFVU9zMEFfWDBTVjlGZG5fTWI2MkJ3MW94U1YtRVJ3UG05RkRadjJpZW52VWt0SVVoS0RpMDlfRUxPd0wtQS0zQ0IzLUVfa3RuZFdjUy12Z2FoeEFJRmtxZlN3TXgxM1JZWkxxNmxBSEJXWDhQXzRBN21iSzZJaHQtVXA3UUdTeUZzWW81elFFeTdubDdQR1hlN3lyMDJ6YUNTNlFDQXZhZjlPWGlkU1NlVVpPclAtSmp4Z3BWdEI3d3pFQlo3S2FvS2JyMkVicW1YQ21VTVNIT3JvczZoN1YwR2JUUDh0eFNtN1FCM2lKd0RHb0Q0ZUtuZFU?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260820T083335Z",
           "source": "GoogleNews"
         }
       ],
@@ -10083,6 +10083,38 @@
           "lon": 85.6945,
           "lat": 42.3799,
           "depth_km": 10,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928351",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797550742940,
+          "magnitude": 2.17,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "67 km ENE of Tonopah, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928351",
+          "lon": -116.5377,
+          "lat": 38.339,
+          "depth_km": 4.008,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928347",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797548932085,
+          "magnitude": 2.24,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "18 km NNW of Indian Springs, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928347",
+          "lon": -115.7518,
+          "lat": 36.7232,
+          "depth_km": 3.8604,
           "source": "USGS"
         },
         {
@@ -38723,118 +38755,6 @@
           "lon": -116.986333333333,
           "lat": 35.0331666666667,
           "depth_km": 2.47,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908672",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766015792462,
-          "magnitude": 2.82,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "30 km ESE of Alamo, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908672",
-          "lon": -114.8325,
-          "lat": 37.3103,
-          "depth_km": 0,
-          "source": "USGS"
-        },
-        {
-          "id": "uu80005873",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766003925050,
-          "magnitude": 2.19,
-          "magnitude_type": "md",
-          "event_type": "earthquake",
-          "place": "3 km WSW of Mesquite, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80005873",
-          "lon": -114.098666666667,
-          "lat": 36.7928333333333,
-          "depth_km": 8.58,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908645",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1765986753659,
-          "magnitude": 2.3,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "50 km N of Hiko, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908645",
-          "lon": -115.2951,
-          "lat": 38.047,
-          "depth_km": 5.6138,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908644",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1765981874835,
-          "magnitude": 1.76,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "36 km SW of Alamo, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908644",
-          "lon": -115.5028,
-          "lat": 37.172,
-          "depth_km": 0,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41353384",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1765965675580,
-          "magnitude": 3.07,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "21 km E of Little Lake, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41353384",
-          "lon": -117.676833333333,
-          "lat": 35.9003333333333,
-          "depth_km": 1.98,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41353360",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1765961877350,
-          "magnitude": 1.62,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "14 km W of Johannesburg, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41353360",
-          "lon": -117.789833333333,
-          "lat": 35.3613333333333,
-          "depth_km": 5.93,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41353304",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1765951640790,
-          "magnitude": 1.62,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "15 km NNE of Barstow, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41353304",
-          "lon": -116.989,
-          "lat": 35.033,
-          "depth_km": 2.16,
           "source": "USGS"
         },
         {
