@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-18T05:56:25.098989+00:00",
+    "generated": "2026-12-18T13:25:33.007629+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-18T05:56:25.094706+00:00",
+    "issued_at": "2026-12-18T13:25:33.001815+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.9,
@@ -30,7 +30,7 @@
         "current_14d_weight": 0.0,
         "current_14d_titles": 4,
         "baseline_periods": 8,
-        "baseline_median": 0.5,
+        "baseline_median": 1.0,
         "anomaly_z": -0.67,
         "evidence": [],
         "retained": false
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-06T06:52:47.647192+00:00",
-        "score": 2.0,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 3.1,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-06T18:37:45.557850+00:00",
         "score": 3.5,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-18T13:25:33.001815+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 28,
+      "iaea_titles": 26,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "28",
+      "value": "26",
       "delta": "official indexed pages"
     },
     {
@@ -2164,21 +2164,21 @@
           "source": "GoogleNews"
         },
         {
-          "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEdFTjNqWVJiZWlqUVhJRXcwYTB1ZGRkclBGaXhsbnhxTF9Ecm81NGV6UkdHbXlHdTdxeDM4SXd2d0UybWoyOEJzUXR3dU1KZHRYVzNEQklNSkVBSDNySmFFZGRNZ0VHdDc3STNLNTg4S3g2bHNldGVqUTFXVE14bXJmMGxaZDYtVEJibG43RWlqejllUEdpZTQ0RndaSXlHOUtwUmZBVQ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261210T135953Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "Partnership for Nuclear Security: IAEA and EU Train Experts",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2N1Qzl3Xzl4bDNlTjVhVmdQNWJVMlR6MGpONXBEcEh0cU1pRXhZa1FrSDRENFZLc3pGZGdRVlRVMHNVUk5OQUU2eDktVl9hOE5MVEtXTE1JLUVWZnp6NXVFWkJmS1BRdUZ1QmZBNnF5OFV6WHRDN1R2VUU3NEtKXzF1bk1fVElMMDFvbGJvanhBcnp1cWRlYXJR?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
           "seendate": "20261210T153428Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEdFTjNqWVJiZWlqUVhJRXcwYTB1ZGRkclBGaXhsbnhxTF9Ecm81NGV6UkdHbXlHdTdxeDM4SXd2d0UybWoyOEJzUXR3dU1KZHRYVzNEQklNSkVBSDNySmFFZGRNZ0VHdDc3STNLNTg4S3g2bHNldGVqUTFXVE14bXJmMGxaZDYtVEJibG43RWlqejllUEdpZTQ0RndaSXlHOUtwUmZBVQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261210T135953Z",
           "source": "GoogleNews"
         },
         {
@@ -2197,6 +2197,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20261126T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Naval nuclear propulsion: Australia",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LVWdxbXQ4eG1DLUFrc0ExR25aWHc4dzZyaTEzcm8zNTZMNEo5eG84S3pJcHhnVURTbEd1blZVMjFCTDhXSGVranpYbDRNNm45M1lfQWRuVGV3dGU0UXNMbDdkM2IyVmxwTDdXX3Zxc2xxR1hvTnVV?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261109T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2317,15 +2326,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "Naval nuclear propulsion: Australia",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LYzBDQ21mZ2k1MlBvN2ctUFBBR2FESWVSYzNpLTk3ZEJQNUhmSFdsUnp2eWNOWnZlMzdYZmh5Ul96alZLN1FGZnRPR0lQVWIwVmtMY3JGT3F4b0tCeXExSWd4bmNVRmRyaDZuMlh2SWxYTmJmczdB?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261109T080000Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "Symposium on International Safeguards: Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Exhibitions | IAEA",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kYVRONUdfR09yNUZtMUVuWWludE5BM0FLRndwQnRzVTh5dFJlS1VvOTNQcjlTVXVIRi0xa0FhVDduUmpSVUoyX1RleWZlcEVWLU4tSTNBYkNIZw?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2377,24 +2377,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261109T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Symposium on International Safeguards: Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Programme | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzbDN1MWdXdGxjU3hIYjU3MVJLSW9YOTZYaUFxTzVkZm52cGcyUzEzUlBOaURkd2JuUzZCTVltSXpsekc4cHhTem9pYw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260224T143447Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Director General Statement to the United Nations Security Council",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFNFbWNGOXdIQmg2RTMtdWpGYlhicU1oalNQOEVMOTRFLXdjT05CTlJJaURoNzltWkphejlULVVhYktyUTdLNHJPbTI3S1pOd0RoZ0RmTDNzdlVYbFFJbXlHcDNaYVZqRVlBcWsyZ3hVWVp2WkxOUjIzUDJKMHBuYmNGeExpbm9rNURORm1qNVlOTWZJa2tQUm1lb3dOa096NnB6UzNCTUgzcDA?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261027T070000Z",
           "source": "GoogleNews"
         }
       ],
