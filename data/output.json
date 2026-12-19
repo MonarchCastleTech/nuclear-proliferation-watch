@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-19T12:47:46.789953+00:00",
+    "generated": "2026-12-19T21:42:32.702644+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-19T12:47:46.783950+00:00",
+    "issued_at": "2026-12-19T21:42:32.696053+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.9,
@@ -28,10 +28,10 @@
         "available": true,
         "score": 0.0,
         "current_14d_weight": 0.0,
-        "current_14d_titles": 5,
+        "current_14d_titles": 4,
         "baseline_periods": 8,
         "baseline_median": 1.0,
-        "anomaly_z": -0.67,
+        "anomaly_z": -1.35,
         "evidence": [],
         "retained": false
       },
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-07T13:57:36.411373+00:00",
-        "score": 4.4,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 9.9,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-07T23:19:38.274714+00:00",
         "score": 4.4,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-19T21:42:32.696053+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 26,
+      "iaea_titles": 23,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "26",
+      "value": "23",
       "delta": "official indexed pages"
     },
     {
@@ -2179,15 +2179,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261210T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEdFTjNqWVJiZWlqUVhJRXcwYTB1ZGRkclBGaXhsbnhxTF9Ecm81NGV6UkdHbXlHdTdxeDM4SXd2d0UybWoyOEJzUXR3dU1KZHRYVzNEQklNSkVBSDNySmFFZGRNZ0VHdDc3STNLNTg4S3g2bHNldGVqUTFXVE14bXJmMGxaZDYtVEJibG43RWlqejllUEdpZTQ0RndaSXlHOUtwUmZBVQ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261210T135953Z",
           "source": "GoogleNews"
         },
         {
@@ -2359,24 +2350,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20260901T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Implementation of the NPT safeguards agreement between the Agency and the Democratic People's Republic of Korea",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83WTd4b1VnaUUtLVUtdTVNZlhudnpDZTd0eXJ1NVNCVVNtanJ2akVONnZBR0tINW5zaEdqbnRETVBPb0hUMFZvYw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260916T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Social Media Toolkit | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ta3FlWTRKdEIxS2FsTjhxcDlxV1VUSHQtdlVmaG9KT2ZEZDJxYzNmMEhpSzlVQl9ibmMxdlEzZEFJeEtzeVF5Y3h2aURRaHVmSThzaFlQbGxCRWhsNDAwYm1KQUs2Zw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261112T080000Z",
           "source": "GoogleNews"
         }
       ],
