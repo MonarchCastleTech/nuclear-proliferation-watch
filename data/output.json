@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-18T22:27:33.091888+00:00",
+    "generated": "2026-12-19T05:45:09.272629+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-18T22:27:33.084801+00:00",
+    "issued_at": "2026-12-19T05:45:09.267278+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.9,
@@ -81,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1819,
+        "events_considered": 1818,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-06T22:48:20.647073+00:00",
-        "score": 7.6,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 19.2,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-07T06:30:56.464797+00:00",
         "score": 7.6,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-19T05:45:09.267278+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 27,
+      "iaea_titles": 25,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "27",
+      "value": "25",
       "delta": "official indexed pages"
     },
     {
@@ -2368,24 +2368,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261112T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Nuclear safety, security and safeguards in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GUDNjcnpmOXJmLWVySnZtVjI3djlFS3hBZHZJLWV0TTUwWVFwUUVrcU5PVjliSDdxWkl6MFRjOGhsbW1XeDFmZzNR?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260916T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Safeguards: Our Shared Responsibility",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcHJaRC1rOXRjdnR6U09veVhTbVhVNnJ5d1BJUDJrNER1MTVRNmZiSmxjcklob3pXZEdocVZGNS1ITzNXOUhGejREdzBGc3UyeVdSWG9lc1lDMElFT0pERjFUNmVYSERqVFZ3NGZoT0FmMWlxN3FPa29GTWF2UF9PZGdha1ViSWUta0k5Z013?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261109T080000Z",
           "source": "GoogleNews"
         }
       ],
@@ -10077,6 +10059,54 @@
           "source": "USGS"
         },
         {
+          "id": "ci41592032",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797644160140,
+          "magnitude": 1.85,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "19 km ESE of Little Lake, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592032",
+          "lon": -117.703,
+          "lat": 35.90233,
+          "depth_km": 3.98,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928403",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797639775073,
+          "magnitude": 1.53,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "16 km NE of Nellis Air Force Base, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928403",
+          "lon": -114.9057,
+          "lat": 36.3341,
+          "depth_km": 4.1654,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928397",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797633505538,
+          "magnitude": 1.6,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "1 km NNW of Winchester, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928397",
+          "lon": -115.1225,
+          "lat": 36.144,
+          "depth_km": 7.8269,
+          "source": "USGS"
+        },
+        {
           "id": "nn00928393",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
@@ -10786,14 +10816,14 @@
           "site_lat": 37.12,
           "site_lon": -116.05,
           "time": 1796821724220,
-          "magnitude": 1.96,
+          "magnitude": 1.86,
           "magnitude_type": "md",
           "event_type": "earthquake",
           "place": "13 km SW of Toms Place, CA",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475886",
-          "lon": -118.762832641602,
-          "lat": 37.4668350219727,
-          "depth_km": 10.4499998092651,
+          "lon": -118.764166666667,
+          "lat": 37.4665,
+          "depth_km": 10.27,
           "source": "USGS"
         },
         {
@@ -38746,70 +38776,6 @@
           "lon": -117.796,
           "lat": 35.3655,
           "depth_km": 5.84,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41142111",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766071710410,
-          "magnitude": 2.15,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "47 km ENE of Trona, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41142111",
-          "lon": -116.8685,
-          "lat": 35.862,
-          "depth_km": 4.62,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41142103",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766070822100,
-          "magnitude": 3.55738126614852,
-          "magnitude_type": "mw",
-          "event_type": "earthquake",
-          "place": "48 km ENE of Trona, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41142103",
-          "lon": -116.867666666667,
-          "lat": 35.8665,
-          "depth_km": 6.04,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41141807",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766019407180,
-          "magnitude": 1.76,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "25 km SSE of Trona, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41141807",
-          "lon": -117.319,
-          "lat": 35.5458333333333,
-          "depth_km": 9.04,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41141783",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766017366490,
-          "magnitude": 2.02,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "15 km NNE of Barstow, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41141783",
-          "lon": -116.986333333333,
-          "lat": 35.0331666666667,
-          "depth_km": 2.47,
           "source": "USGS"
         },
         {
