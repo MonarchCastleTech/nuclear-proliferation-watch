@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-19T05:45:09.272629+00:00",
+    "generated": "2026-12-19T12:47:46.789953+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-19T05:45:09.267278+00:00",
+    "issued_at": "2026-12-19T12:47:46.783950+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.9,
@@ -28,7 +28,7 @@
         "available": true,
         "score": 0.0,
         "current_14d_weight": 0.0,
-        "current_14d_titles": 4,
+        "current_14d_titles": 5,
         "baseline_periods": 8,
         "baseline_median": 1.0,
         "anomaly_z": -0.67,
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-07T06:30:56.464797+00:00",
-        "score": 7.6,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 19.2,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-07T13:57:36.411373+00:00",
         "score": 4.4,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-19T12:47:46.783950+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 25,
+      "iaea_titles": 26,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "25",
+      "value": "26",
       "delta": "official indexed pages"
     },
     {
@@ -2152,6 +2152,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20261218T095715Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA Supports Introduction of Improved Wheat Varieties in Egypt",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObmtCeklTMk1DLWw2Wk14THE1OGdoWWVXZ1FjdnB5QlF6T29sbUVzV0xtbHo3d2Y1V09aTDFuMWRlZnVvd3FwOExfRnZ3Qm9hTS0tSFNZU2xvd1NzbkFRMkluaVotMHc3ZTgxYWxNTzY4QjVsWjQ1bDY2aFF5S0ZqRWlMR0JySWpsVWdZZ0NJTlRJbE5qOVFvaDJkcnJLSS0t?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261217T125222Z",
           "source": "GoogleNews"
         },
         {
@@ -2179,15 +2188,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261210T135953Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Communication from the Permanent Mission of the Islamic Republic of Iran to the Agency",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsTDdiS3NSVWp4SFl5d2tQX1E3TFYtUURCUU43V0tqbmZaSUJjZXpyTmZxR0hWU1ItQlFQd3lIeVNfcEExM2ZINF9BLThqZmxsVG9Cd0ljOE9KRk9OVmk0RWNOaVpzcnJULUNkeDljR2ZlZw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261118T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2296,6 +2296,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20260916T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Communication from the Permanent Mission of the Islamic Republic of Iran to the Agency",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsTDdiS3NSVWp4SFl5d2tQX1E3TFYtUURCUU43V0tqbmZaSUJjZXpyTmZxR0hWU1ItQlFQd3lIeVNfcEExM2ZINF9BLThqZmxsVG9Cd0ljOE9KRk9OVmk0RWNOaVpzcnJULUNkeDljR2ZlZw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261118T080000Z",
           "source": "GoogleNews"
         },
         {
