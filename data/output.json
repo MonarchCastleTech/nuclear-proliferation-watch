@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-20T05:41:01.028820+00:00",
+    "generated": "2026-12-20T12:53:47.272880+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-20T05:41:01.023353+00:00",
+    "issued_at": "2026-12-20T12:53:47.268732+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.9,
@@ -28,7 +28,7 @@
         "available": true,
         "score": 0.0,
         "current_14d_weight": 0.0,
-        "current_14d_titles": 4,
+        "current_14d_titles": 3,
         "baseline_periods": 8,
         "baseline_median": 1.0,
         "anomaly_z": -1.35,
@@ -81,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1811,
+        "events_considered": 1813,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-08T06:40:28.899579+00:00",
-        "score": 4.4,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 9.9,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-08T14:03:30.283083+00:00",
         "score": 4.4,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-20T12:53:47.268732+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 23,
+      "iaea_titles": 22,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "23",
+      "value": "22",
       "delta": "official indexed pages"
     },
     {
@@ -2152,15 +2152,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261218T095715Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA Supports Introduction of Improved Wheat Varieties in Egypt",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObmtCeklTMk1DLWw2Wk14THE1OGdoWWVXZ1FjdnB5QlF6T29sbUVzV0xtbHo3d2Y1V09aTDFuMWRlZnVvd3FwOExfRnZ3Qm9hTS0tSFNZU2xvd1NzbkFRMkluaVotMHc3ZTgxYWxNTzY4QjVsWjQ1bDY2aFF5S0ZqRWlMR0JySWpsVWdZZ0NJTlRJbE5qOVFvaDJkcnJLSS0t?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261217T125222Z",
           "source": "GoogleNews"
         },
         {
@@ -10038,6 +10029,38 @@
           "lon": 85.6945,
           "lat": 42.3799,
           "depth_km": 10,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928436",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797754965282,
+          "magnitude": 1.73,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "26 km W of Rachel, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928436",
+          "lon": -116.0467,
+          "lat": 37.6221,
+          "depth_km": 0.7539,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928433",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797749382220,
+          "magnitude": 2.01,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "61 km NNE of Keeler, California",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928433",
+          "lon": -117.5364,
+          "lat": 36.9655,
+          "depth_km": 4.7263,
           "source": "USGS"
         },
         {
