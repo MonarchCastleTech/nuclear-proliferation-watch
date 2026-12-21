@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-21T06:22:25.501053+00:00",
+    "generated": "2026-12-21T16:16:33.345986+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-21T06:22:25.494068+00:00",
+    "issued_at": "2026-12-21T16:16:33.341671+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.9,
@@ -30,8 +30,8 @@
         "current_14d_weight": 0.0,
         "current_14d_titles": 3,
         "baseline_periods": 8,
-        "baseline_median": 1.0,
-        "anomaly_z": -1.35,
+        "baseline_median": 0.5,
+        "anomaly_z": -0.67,
         "evidence": [],
         "retained": false
       },
@@ -81,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1808,
+        "events_considered": 1809,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-09T06:46:18.263764+00:00",
-        "score": 4.4,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 9.9,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-09T18:31:37.209732+00:00",
         "score": 4.4,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-21T16:16:33.341671+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 23,
+      "iaea_titles": 26,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "23",
+      "value": "26",
       "delta": "official indexed pages"
     },
     {
@@ -2164,15 +2164,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMG0waHFZelVWZzlXQnRIemhBNWR1d2ZnOUo3ajV1azBYR2RxTXI4b29Yc2h1eUpYZU5oaEpXdFpKeFlacDJ2aUtFMVp2bzZXVm8wQUNPQ0YtUHJlNjJIX2F6R1ZnNUJjWTBaZlRzdWpxMUh4QlFtbWpJUGxyVktaLVBHSHpLSF9aV3lmSW81b0tOVVdreVVsUzMtZF9kbTk0b1hobExwWUxjNUF4ejQ3cQ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261210T080000Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "IAEA Visitor Centre Launches Pilot Programme for High Schools",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcFlYb0JBSzQyMWV5YzJXYkRwdFlqemhFbGtfVXhjaFZHLXlvRS1BY2dPQTRacFlHNlVXYTYxT241bWxNZHN5X3hDalEwaUR6U0d6TXI1RjVlNmFHVXlTbnRyREdEaWJ5eGNFUVJjeEZieXVYbGVPeDRBbzNITUdGaFd5ZHBqcy1MVlRIOGFkaFBybXlsYW9BUi1WOUFJZw?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2200,6 +2191,15 @@
           "source": "GoogleNews"
         },
         {
+          "title": "IAEA ATLAS Initiative Holds First Steering Committee Meeting amid Strong International Participation",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOREEzWExFMWw1TUVVSTZpN254bVhra1YyLUI3ckpmMzF1WFEzTE5wN2lHS3VWT1VJY1hqckZRX0RySmZOVkJaVVJZSFVsUlhSZDJtLUgyR2hlZUhFYXFKdktZLVJZWEk3X3FKRG9WbEFjOG1WX0xFU0o3R0tqS2R3WldfZjZ4dWNGNVlyVEtDWVMzaS1GZ1pLcXhkX1drcDBLQXQ5RTRTTjNhOE5XNVBsWWwyMkpsUnJ4OTJpdl8yb0ZrNzJEZDc0WXlOVnFlOFp3a1NqYm9EQXZ1U3JLZ2c?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261201T080000Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "IAEA to Host Symposium on International Safeguards, 9 to 12 November",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMW5KV09KOXNkTGV6NWVMbDFEZXZpZ3ZIejI1azVPY3ZtaDBwVHk1RUNqdkw4Z1UwOVhZc1BEbUZrUzdJZkltYXhTeXlHNjJiYUN6bG1MQkxLZ1FPa0E4Q3kzM2sxeUVSZWJ2SXZCbG1zbnJxdFpVbHhTVjdRM1pfTmtfR1JzcGs0R1VzVUZtMDQtakdiS0pzaVc3WU04c1VnZjItTllmYnVTNVBHdHFmbnZMT2o?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2215,6 +2215,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20261013T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMG0waHFZelVWZzlXQnRIemhBNWR1d2ZnOUo3ajV1azBYR2RxTXI4b29Yc2h1eUpYZU5oaEpXdFpKeFlacDJ2aUtFMVp2bzZXVm8wQUNPQ0YtUHJlNjJIX2F6R1ZnNUJjWTBaZlRzdWpxMUh4QlFtbWpJUGxyVktaLVBHSHpLSF9aV3lmSW81b0tOVVdreVVsUzMtZF9kbTk0b1hobExwWUxjNUF4ejQ3cQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261210T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2290,6 +2299,15 @@
           "source": "GoogleNews"
         },
         {
+          "title": "IAEA Director General's Introductory Statement to the Board of Governors",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbW9JcGhHaGhiMTQ0X2lDWXBtclkxaU9fSTRZSmxwQWN5NnMycTdZQlM3NHcxN0JGT1RvUnVKRkdSWFhzQk5oTEtPbWttSDlvRFgyZWtiV3VHRGZQWmR6TmhjT0dxMHR0QXktUXVZSlJodzZMb3NhTnJRd0xBTm5kOHQ3S1BDTkNWdFpvZGpkX2Jpd3hUZ3A2SFdXZFMwRXpmR1ZYdTcyYmloRGFzWWxlZVhjekczdmJ6RUdGMjFEZDhSVjFpUnlKYnNn?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260907T070000Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "Implementation of the NPT Safeguards Agreement in the Syrian Arab Republic",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tZVlxQVdiNXk4cUlrdHVwWmZnMm0xM3BFSnVVVzZZR2Z1V0xDZ0hpZXpnaEc4V1dkVDVGVG9qajBFdHNLUndUMHBSV054eDhyblg5YVBPYmp4RzZjcXRlQk9NS0JMZw?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2323,6 +2341,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20261027T021157Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Naval nuclear propulsion: Brazil",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44cWRMb2xveGtIOW13TzJndm1MTXBka0p3anUzSmcydVgwTVkwTHZjT3RadHVjc25GVXo2V01wNUhQQjhydHpQWk8wUGd2R0phMExwTGJCU0lvblJGS2hHM0RNamdwUk9zcndkQVYtU3pfaXpoWUhV?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261109T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -10041,6 +10068,22 @@
           "source": "USGS"
         },
         {
+          "id": "nn00928441",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797842549514,
+          "magnitude": 1.84,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "48 km WSW of Rachel, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928441",
+          "lon": -116.2737,
+          "lat": 37.5397,
+          "depth_km": 0.0256,
+          "source": "USGS"
+        },
+        {
           "id": "nn00928436",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
@@ -10782,14 +10825,14 @@
           "site_lat": 37.12,
           "site_lon": -116.05,
           "time": 1796862207400,
-          "magnitude": 2.21,
+          "magnitude": 1.83,
           "magnitude_type": "md",
           "event_type": "earthquake",
           "place": "23 km SW of Round Valley, CA",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476121",
-          "lon": -118.79133605957,
-          "lat": 37.280834197998,
-          "depth_km": 23.3600006103516,
+          "lon": -118.793,
+          "lat": 37.282,
+          "depth_km": 23.75,
           "source": "USGS"
         },
         {
