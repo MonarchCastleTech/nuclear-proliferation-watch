@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-20T21:56:31.285329+00:00",
+    "generated": "2026-12-21T06:22:25.501053+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-20T21:56:31.278327+00:00",
+    "issued_at": "2026-12-21T06:22:25.494068+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.9,
@@ -81,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1813,
+        "events_considered": 1808,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-08T23:34:06.664835+00:00",
-        "score": 4.4,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 9.9,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-09T06:46:18.263764+00:00",
         "score": 4.4,
@@ -2068,6 +2057,17 @@
       },
       {
         "timestamp": "2026-12-20T21:56:31.278327+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
+      },
+      {
+        "timestamp": "2026-12-21T06:22:25.494068+00:00",
         "score": 0.9,
         "level": "BASELINE",
         "components": {
@@ -38598,86 +38598,6 @@
           "lon": -117.597666666667,
           "lat": 35.78,
           "depth_km": 7.03,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41143799",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766242289970,
-          "magnitude": 1.58,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "47 km ENE of Trona, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41143799",
-          "lon": -116.871,
-          "lat": 35.8595,
-          "depth_km": 4.02,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908801",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766236617600,
-          "magnitude": 2.37,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "19 km WNW of Silver Peak, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908801",
-          "lon": -117.8387,
-          "lat": 37.8162,
-          "depth_km": 6.1401,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41143655",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766226846840,
-          "magnitude": 2.47,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "24 km SE of Big Pine, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41143655",
-          "lon": -118.0675,
-          "lat": 37.0443333333333,
-          "depth_km": 2.11,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908788",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766208102923,
-          "magnitude": 1.89,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "49 km NE of Tonopah, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908788",
-          "lon": -116.7695,
-          "lat": 38.319,
-          "depth_km": 15.9587,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908786",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766208075187,
-          "magnitude": 1.73,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "78 km NE of Tonopah, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908786",
-          "lon": -116.4954,
-          "lat": 38.4723,
-          "depth_km": 8.1967,
           "source": "USGS"
         },
         {
