@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-22T14:39:13.942733+00:00",
+    "generated": "2026-12-22T23:34:05.056333+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,10 +14,10 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-22T14:39:13.938255+00:00",
+    "issued_at": "2026-12-22T23:34:05.050783+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
-    "score": 1.8,
+    "score": 7.6,
     "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 100.0,
@@ -26,13 +26,19 @@
         "id": "iaea_safeguards_strain",
         "label": "IAEA safeguards and access strain",
         "available": true,
-        "score": 2.6,
-        "current_14d_weight": 1.0,
-        "current_14d_titles": 4,
+        "score": 19.2,
+        "current_14d_weight": 2.0,
+        "current_14d_titles": 6,
         "baseline_periods": 8,
-        "baseline_median": 1.0,
-        "anomaly_z": 0.0,
+        "baseline_median": 0.5,
+        "anomaly_z": 2.02,
         "evidence": [
+          {
+            "title": "XA0200010 NUCLEAR DISARMAMENT AND ONGOING MONITORING AND VERIFICATION IN IRAQ J. BAUTE International Atomic Energy Agency, Vienn",
+            "url": null,
+            "date": "2026-12-21",
+            "weight": 1.0
+          },
           {
             "title": "XA9949341 IAEA-SM-351/20 IAEA Symposium on International Safeguards (SM-351) A Model Safeguards Approach for a Geological Reposi",
             "url": null,
@@ -88,7 +94,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1808,
+        "events_considered": 1810,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -104,17 +110,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-10T06:24:16.571560+00:00",
-        "score": 4.4,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 9.9,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-10T13:04:21.470534+00:00",
         "score": 7.6,
@@ -2083,12 +2078,23 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-22T23:34:05.050783+00:00",
+        "score": 7.6,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 19.2,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 27,
+      "iaea_titles": 26,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2130,12 +2136,12 @@
   "stats": [
     {
       "label": "Escalation Pressure",
-      "value": "1.8/100",
+      "value": "7.6/100",
       "delta": "BASELINE"
     },
     {
       "label": "IAEA Signals",
-      "value": "27",
+      "value": "26",
       "delta": "official indexed pages"
     },
     {
@@ -2171,6 +2177,15 @@
           "source": "GoogleNews"
         },
         {
+          "title": "The Scientists Learning to Read a Changing Ocean",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb01DWi1hVXR1S0haVlpGWFhLUE5xVjRyYTNYWEFuSEZtUnNoSjJxZVFnWXFad2FCUnYyak9iWHlNUllMVzJfc3hyMUROSEF1NGxTdXFEQkdpZkxibzA4LU1tQXhQX1JnNW1GYjBFUkh1R2thdGdCYklGRExkbUV4amFzWHhnX1N5dTkyek93?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261216T121247Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "IAEA Partnership with First Lady Melania Trump Initiative to Advance Nuclear Technology Education for Peaceful Purposes",
           "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcDVMaWlnTlYxZ2NmQUpBaHlxaFY2cnNGd0duX0xMZi1vQUNoTUp1M2VzMUV6TUdyQV85dm9VR1RXTVVRZGJDLW1uTXhWVDUxQ0lxbl82QUk2eXF1RHIxOVYybnFuNmlWSkRGLWNrdXZHQzd2WjdCY1ByQTA4cXRtcl8teGdjalkza2tlN1k0S0luTUlaRFVEN1lWVHpTYXBTRDVFbTJBeXR3ZVRwTTRuR3dsN2F0alU2anBNZmViWFRJWGc3d19QTWZIb0J6UG90SDNyWTc4TEZjcFVEUVY1QVF0RWNSZlNiUlNuRmtBbkhTS2tkSmtz?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2198,12 +2213,12 @@
           "source": "GoogleNews"
         },
         {
-          "title": "INFCIRC/1444 - Joint Statement by the People’s Republic of China, the Islamic Republic of Iran, and the Russian Federation on",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tUkdiUWRUaG4ybTlzM0t4cWZyWGVwR1pmbjV6dGFyZTZNZzBIWC1yM1JWb1YxMXlhd1ktS3o1NlhkdTZubmZmV0lVZUJGMDJlYjlMQmw4RllQeEMyWTAwbUszQ0lqaTRNZ0JxSHYtdTdPdw?oc=5",
+          "title": "XA0200010 NUCLEAR DISARMAMENT AND ONGOING MONITORING AND VERIFICATION IN IRAQ J. BAUTE International Atomic Energy Agency, Vienn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pampxeTJ0Z0JWRDNHM2lFam5PcklZcXRDam95R2YyYXJsVUhmaTU3TUIxTEE4ZlNhbVRpWm1WZmNaNkUtbWtHSnhBSG9HUEdvS015cEMzUlJGQl9pU0ltM0d0dTZrSExNVG51Ylhva3pwckR2YUxxRV81bw?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
-          "seendate": "20261119T080000Z",
+          "seendate": "20261221T144903Z",
           "source": "GoogleNews"
         },
         {
@@ -2371,24 +2386,6 @@
         {
           "title": "Implementation of the NPT safeguards agreement between the Agency and the Democratic People's Republic of Korea",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83WTd4b1VnaUUtLVUtdTVNZlhudnpDZTd0eXJ1NVNCVVNtanJ2akVONnZBR0tINW5zaEdqbnRETVBPb0hUMFZvYw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260916T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Social Media Toolkit | IAEA",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ta3FlWTRKdEIxS2FsTjhxcDlxV1VUSHQtdlVmaG9KT2ZEZDJxYzNmMEhpSzlVQl9ibmMxdlEzZEFJeEtzeVF5Y3h2aURRaHVmSThzaFlQbGxCRWhsNDAwYm1KQUs2Zw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261112T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Nuclear safety, security and safeguards in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GUDNjcnpmOXJmLWVySnZtVjI3djlFS3hBZHZJLWV0TTUwWVFwUUVrcU5PVjliSDdxWkl6MFRjOGhsbW1XeDFmZzNR?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
@@ -10084,6 +10081,38 @@
           "source": "USGS"
         },
         {
+          "id": "ci41379239",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797981823120,
+          "magnitude": 1.67,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "15 km NE of Little Lake, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379239",
+          "lon": -117.77817,
+          "lat": 36.022,
+          "depth_km": 0.94,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928476",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797956174879,
+          "magnitude": 1.79,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "55 km NNE of Keeler, California",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928476",
+          "lon": -117.5727,
+          "lat": 36.9282,
+          "depth_km": 1.0917,
+          "source": "USGS"
+        },
+        {
           "id": "nn00928469",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
@@ -10600,15 +10629,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1797105009640,
-          "magnitude": 1.91,
+          "time": 1797105009760,
+          "magnitude": 1.77,
           "magnitude_type": "md",
           "event_type": "earthquake",
-          "place": "40 km E of Lee Vining, CA",
+          "place": "41 km N of Toms Place, CA",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477436",
-          "lon": -118.65983581543,
-          "lat": 37.9318351745605,
-          "depth_km": 13.7799997329712,
+          "lon": -118.652333333333,
+          "lat": 37.9286666666667,
+          "depth_km": 10.18,
           "source": "USGS"
         },
         {
@@ -38866,6 +38895,12 @@
     }
   },
   "events": [
+    {
+      "title": "XA0200010 NUCLEAR DISARMAMENT AND ONGOING MONITORING AND VERIFICATION IN IRAQ J. BAUTE International Atomic Energy Agency, Vienn",
+      "url": null,
+      "date": "2026-12-21",
+      "weight": 1.0
+    },
     {
       "title": "XA9949341 IAEA-SM-351/20 IAEA Symposium on International Safeguards (SM-351) A Model Safeguards Approach for a Geological Reposi",
       "url": null,
