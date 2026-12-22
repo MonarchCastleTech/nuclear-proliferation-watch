@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-22T01:01:40.800189+00:00",
+    "generated": "2026-12-22T14:39:13.942733+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,10 +14,10 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-22T01:01:40.795923+00:00",
+    "issued_at": "2026-12-22T14:39:13.938255+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
-    "score": 0.9,
+    "score": 1.8,
     "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 100.0,
@@ -26,13 +26,20 @@
         "id": "iaea_safeguards_strain",
         "label": "IAEA safeguards and access strain",
         "available": true,
-        "score": 0.0,
-        "current_14d_weight": 0.0,
-        "current_14d_titles": 3,
+        "score": 2.6,
+        "current_14d_weight": 1.0,
+        "current_14d_titles": 4,
         "baseline_periods": 8,
-        "baseline_median": 0.5,
-        "anomaly_z": -0.67,
-        "evidence": [],
+        "baseline_median": 1.0,
+        "anomaly_z": 0.0,
+        "evidence": [
+          {
+            "title": "XA9949341 IAEA-SM-351/20 IAEA Symposium on International Safeguards (SM-351) A Model Safeguards Approach for a Geological Reposi",
+            "url": null,
+            "date": "2026-12-22",
+            "weight": 1.0
+          }
+        ],
         "retained": false
       },
       {
@@ -97,17 +104,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-09T22:54:39.449731+00:00",
-        "score": 4.4,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 9.9,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-10T06:24:16.571560+00:00",
         "score": 4.4,
@@ -2076,12 +2072,23 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-22T14:39:13.938255+00:00",
+        "score": 1.8,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 2.6,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 23,
+      "iaea_titles": 27,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2123,12 +2130,12 @@
   "stats": [
     {
       "label": "Escalation Pressure",
-      "value": "0.9/100",
+      "value": "1.8/100",
       "delta": "BASELINE"
     },
     {
       "label": "IAEA Signals",
-      "value": "23",
+      "value": "27",
       "delta": "official indexed pages"
     },
     {
@@ -2281,6 +2288,15 @@
           "source": "GoogleNews"
         },
         {
+          "title": "XA9949341 IAEA-SM-351/20 IAEA Symposium on International Safeguards (SM-351) A Model Safeguards Approach for a Geological Reposi",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qT3FrcVdhc2hCZXIyR0tDNDJXazE2MlVVVkJ6cW4wUzlyVmU0dnN1MGpMd214SDlCUUwybDlzR2FJVVgtRGg2eHdzbGVSb1Z1OFVUYVlfVmU4ZW1hSVowSFQ2RTZLVXljbFg4eA?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261222T085856Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "Communication from the Permanent Mission of the Islamic Republic of Iran to the Agency",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsTDdiS3NSVWp4SFl5d2tQX1E3TFYtUURCUU43V0tqbmZaSUJjZXpyTmZxR0hWU1ItQlFQd3lIeVNfcEExM2ZINF9BLThqZmxsVG9Cd0ljOE9KRk9OVmk0RWNOaVpzcnJULUNkeDljR2ZlZw?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2350,6 +2366,33 @@
           "language": "",
           "tone": 0,
           "seendate": "20260901T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Implementation of the NPT safeguards agreement between the Agency and the Democratic People's Republic of Korea",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83WTd4b1VnaUUtLVUtdTVNZlhudnpDZTd0eXJ1NVNCVVNtanJ2akVONnZBR0tINW5zaEdqbnRETVBPb0hUMFZvYw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260916T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Social Media Toolkit | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ta3FlWTRKdEIxS2FsTjhxcDlxV1VUSHQtdlVmaG9KT2ZEZDJxYzNmMEhpSzlVQl9ibmMxdlEzZEFJeEtzeVF5Y3h2aURRaHVmSThzaFlQbGxCRWhsNDAwYm1KQUs2Zw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261112T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Nuclear safety, security and safeguards in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GUDNjcnpmOXJmLWVySnZtVjI3djlFS3hBZHZJLWV0TTUwWVFwUUVrcU5PVjliSDdxWkl6MFRjOGhsbW1XeDFmZzNR?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260916T070000Z",
           "source": "GoogleNews"
         }
       ],
@@ -10041,6 +10084,22 @@
           "source": "USGS"
         },
         {
+          "id": "nn00928469",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797931057944,
+          "magnitude": 1.73,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "50 km SSE of Silver Peak, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928469",
+          "lon": -117.5174,
+          "lat": 37.3104,
+          "depth_km": 2.2685,
+          "source": "USGS"
+        },
+        {
           "id": "nc75481646",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
@@ -10134,22 +10193,6 @@
           "lon": -117.703,
           "lat": 35.90233,
           "depth_km": 3.98,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00928397",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1797633505538,
-          "magnitude": 1.6,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "1 km NNW of Winchester, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928397",
-          "lon": -115.1225,
-          "lat": 36.144,
-          "depth_km": 7.8269,
           "source": "USGS"
         },
         {
@@ -38823,6 +38866,12 @@
     }
   },
   "events": [
+    {
+      "title": "XA9949341 IAEA-SM-351/20 IAEA Symposium on International Safeguards (SM-351) A Model Safeguards Approach for a Geological Reposi",
+      "url": null,
+      "date": "2026-12-22",
+      "weight": 1.0
+    },
     {
       "title": "Exposure of a worker",
       "url": "https://www-news.iaea.org/ErfView.aspx?mId=7b6f1991-b52c-442e-85ff-4c16f8062f7e",
