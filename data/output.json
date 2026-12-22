@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-21T16:16:33.345986+00:00",
+    "generated": "2026-12-22T01:01:40.800189+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-21T16:16:33.341671+00:00",
+    "issued_at": "2026-12-22T01:01:40.795923+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 0.9,
@@ -81,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1809,
+        "events_considered": 1808,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-09T18:31:37.209732+00:00",
-        "score": 4.4,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 9.9,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-09T22:54:39.449731+00:00",
         "score": 4.4,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-22T01:01:40.795923+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 26,
+      "iaea_titles": 23,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2128,7 +2128,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "26",
+      "value": "23",
       "delta": "official indexed pages"
     },
     {
@@ -2152,6 +2152,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20261218T095715Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA Supports Introduction of Improved Wheat Varieties in Egypt",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObmtCeklTMk1DLWw2Wk14THE1OGdoWWVXZ1FjdnB5QlF6T29sbUVzV0xtbHo3d2Y1V09aTDFuMWRlZnVvd3FwOExfRnZ3Qm9hTS0tSFNZU2xvd1NzbkFRMkluaVotMHc3ZTgxYWxNTzY4QjVsWjQ1bDY2aFF5S0ZqRWlMR0JySWpsVWdZZ0NJTlRJbE5qOVFvaDJkcnJLSS0t?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261217T125222Z",
           "source": "GoogleNews"
         },
         {
@@ -2191,15 +2200,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "IAEA ATLAS Initiative Holds First Steering Committee Meeting amid Strong International Participation",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOREEzWExFMWw1TUVVSTZpN254bVhra1YyLUI3ckpmMzF1WFEzTE5wN2lHS3VWT1VJY1hqckZRX0RySmZOVkJaVVJZSFVsUlhSZDJtLUgyR2hlZUhFYXFKdktZLVJZWEk3X3FKRG9WbEFjOG1WX0xFU0o3R0tqS2R3WldfZjZ4dWNGNVlyVEtDWVMzaS1GZ1pLcXhkX1drcDBLQXQ5RTRTTjNhOE5XNVBsWWwyMkpsUnJ4OTJpdl8yb0ZrNzJEZDc0WXlOVnFlOFp3a1NqYm9EQXZ1U3JLZ2c?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261201T080000Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "IAEA to Host Symposium on International Safeguards, 9 to 12 November",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMW5KV09KOXNkTGV6NWVMbDFEZXZpZ3ZIejI1azVPY3ZtaDBwVHk1RUNqdkw4Z1UwOVhZc1BEbUZrUzdJZkltYXhTeXlHNjJiYUN6bG1MQkxLZ1FPa0E4Q3kzM2sxeUVSZWJ2SXZCbG1zbnJxdFpVbHhTVjdRM1pfTmtfR1JzcGs0R1VzVUZtMDQtakdiS0pzaVc3WU04c1VnZjItTllmYnVTNVBHdHFmbnZMT2o?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2215,15 +2215,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261013T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMG0waHFZelVWZzlXQnRIemhBNWR1d2ZnOUo3ajV1azBYR2RxTXI4b29Yc2h1eUpYZU5oaEpXdFpKeFlacDJ2aUtFMVp2bzZXVm8wQUNPQ0YtUHJlNjJIX2F6R1ZnNUJjWTBaZlRzdWpxMUh4QlFtbWpJUGxyVktaLVBHSHpLSF9aV3lmSW81b0tOVVdreVVsUzMtZF9kbTk0b1hobExwWUxjNUF4ejQ3cQ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261210T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2299,15 +2290,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "IAEA Director General's Introductory Statement to the Board of Governors",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbW9JcGhHaGhiMTQ0X2lDWXBtclkxaU9fSTRZSmxwQWN5NnMycTdZQlM3NHcxN0JGT1RvUnVKRkdSWFhzQk5oTEtPbWttSDlvRFgyZWtiV3VHRGZQWmR6TmhjT0dxMHR0QXktUXVZSlJodzZMb3NhTnJRd0xBTm5kOHQ3S1BDTkNWdFpvZGpkX2Jpd3hUZ3A2SFdXZFMwRXpmR1ZYdTcyYmloRGFzWWxlZVhjekczdmJ6RUdGMjFEZDhSVjFpUnlKYnNn?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20260907T070000Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "Implementation of the NPT Safeguards Agreement in the Syrian Arab Republic",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tZVlxQVdiNXk4cUlrdHVwWmZnMm0xM3BFSnVVVzZZR2Z1V0xDZ0hpZXpnaEc4V1dkVDVGVG9qajBFdHNLUndUMHBSV054eDhyblg5YVBPYmp4RzZjcXRlQk9NS0JMZw?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2341,15 +2323,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261027T021157Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Naval nuclear propulsion: Brazil",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44cWRMb2xveGtIOW13TzJndm1MTXBka0p3anUzSmcydVgwTVkwTHZjT3RadHVjc25GVXo2V01wNUhQQjhydHpQWk8wUGd2R0phMExwTGJCU0lvblJGS2hHM0RNamdwUk9zcndkQVYtU3pfaXpoWUhV?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261109T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -10068,19 +10041,51 @@
           "source": "USGS"
         },
         {
+          "id": "nc75481646",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797877901870,
+          "magnitude": 1.87,
+          "magnitude_type": "md",
+          "event_type": "earthquake",
+          "place": "12 km W of Round Valley, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481646",
+          "lon": -118.734169006348,
+          "lat": 37.4136657714844,
+          "depth_km": 12.9499998092651,
+          "source": "USGS"
+        },
+        {
+          "id": "nc75481611",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1797869996610,
+          "magnitude": 1.74,
+          "magnitude_type": "md",
+          "event_type": "earthquake",
+          "place": "16 km SW of Toms Place, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481611",
+          "lon": -118.803001403809,
+          "lat": 37.4581680297852,
+          "depth_km": 0.620000004768372,
+          "source": "USGS"
+        },
+        {
           "id": "nn00928441",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1797842549514,
-          "magnitude": 1.84,
+          "time": 1797842551147,
+          "magnitude": 1.72,
           "magnitude_type": "ml",
           "event_type": "earthquake",
           "place": "48 km WSW of Rachel, Nevada",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928441",
-          "lon": -116.2737,
-          "lat": 37.5397,
-          "depth_km": 0.0256,
+          "lon": -116.2691,
+          "lat": 37.5109,
+          "depth_km": 9.0296,
           "source": "USGS"
         },
         {
@@ -10088,15 +10093,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1797754965282,
-          "magnitude": 1.73,
+          "time": 1797754952001,
+          "magnitude": 2.03,
           "magnitude_type": "ml",
           "event_type": "earthquake",
-          "place": "26 km W of Rachel, Nevada",
+          "place": "70 km N of Hiko, Nevada",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928436",
-          "lon": -116.0467,
-          "lat": 37.6221,
-          "depth_km": 0.7539,
+          "lon": -115.2559,
+          "lat": 38.2334,
+          "depth_km": 8.9997,
           "source": "USGS"
         },
         {
@@ -10104,15 +10109,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1797749382220,
-          "magnitude": 2.01,
+          "time": 1797749382425,
+          "magnitude": 1.71,
           "magnitude_type": "ml",
           "event_type": "earthquake",
-          "place": "61 km NNE of Keeler, California",
+          "place": "59 km NNE of Keeler, California",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928433",
-          "lon": -117.5364,
-          "lat": 36.9655,
-          "depth_km": 4.7263,
+          "lon": -117.5418,
+          "lat": 36.9523,
+          "depth_km": 2.3034,
           "source": "USGS"
         },
         {
@@ -10129,22 +10134,6 @@
           "lon": -117.703,
           "lat": 35.90233,
           "depth_km": 3.98,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00928403",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1797639775073,
-          "magnitude": 1.53,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "16 km NE of Nellis Air Force Base, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928403",
-          "lon": -114.9057,
-          "lat": 36.3341,
-          "depth_km": 4.1654,
           "source": "USGS"
         },
         {
@@ -10168,31 +10157,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1797627455090,
-          "magnitude": 3.16,
+          "time": 1797627455023,
+          "magnitude": 3.19,
           "magnitude_type": "ml",
           "event_type": "earthquake",
-          "place": "35 km SE of Mina, Nevada",
+          "place": "34 km SE of Mina, Nevada",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928393",
-          "lon": -117.8117,
-          "lat": 38.1779,
-          "depth_km": 9.2165,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00928387",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1797622736735,
-          "magnitude": 1.81,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "2 km ENE of North Las Vegas, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928387",
-          "lon": -115.0954,
-          "lat": 36.2027,
-          "depth_km": 9.5902,
+          "lon": -117.8191,
+          "lat": 38.175,
+          "depth_km": 8.0479,
           "source": "USGS"
         },
         {
@@ -38625,22 +38598,6 @@
           "lon": -116.4944,
           "lat": 38.4674,
           "depth_km": 7.3684,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41144839",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766357929200,
-          "magnitude": 1.84,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "18 km W of Searles Valley, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41144839",
-          "lon": -117.597666666667,
-          "lat": 35.78,
-          "depth_km": 7.03,
           "source": "USGS"
         },
         {
