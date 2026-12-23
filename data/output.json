@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-23T06:34:29.765534+00:00",
+    "generated": "2026-12-23T14:23:26.364122+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,10 +14,10 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-23T06:34:29.758483+00:00",
+    "issued_at": "2026-12-23T14:23:26.358608+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
-    "score": 4.4,
+    "score": 0.9,
     "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 100.0,
@@ -26,26 +26,13 @@
         "id": "iaea_safeguards_strain",
         "label": "IAEA safeguards and access strain",
         "available": true,
-        "score": 9.9,
-        "current_14d_weight": 2.0,
-        "current_14d_titles": 5,
+        "score": 0.0,
+        "current_14d_weight": 0.0,
+        "current_14d_titles": 4,
         "baseline_periods": 8,
         "baseline_median": 1.0,
-        "anomaly_z": 0.67,
-        "evidence": [
-          {
-            "title": "XA0200010 NUCLEAR DISARMAMENT AND ONGOING MONITORING AND VERIFICATION IN IRAQ J. BAUTE International Atomic Energy Agency, Vienn",
-            "url": null,
-            "date": "2026-12-21",
-            "weight": 1.0
-          },
-          {
-            "title": "XA9949341 IAEA-SM-351/20 IAEA Symposium on International Safeguards (SM-351) A Model Safeguards Approach for a Geological Reposi",
-            "url": null,
-            "date": "2026-12-22",
-            "weight": 1.0
-          }
-        ],
+        "anomaly_z": -0.67,
+        "evidence": [],
         "retained": false
       },
       {
@@ -94,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1807,
+        "events_considered": 1808,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -110,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-10T22:00:29.247155+00:00",
-        "score": 3.5,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 7.3,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-11T06:29:46.519230+00:00",
         "score": 7.6,
@@ -2089,14 +2065,25 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-23T14:23:26.358608+00:00",
+        "score": 0.9,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 28,
+      "iaea_titles": 26,
       "npwmd_entries": 1204,
-      "iaea_events": 23,
+      "iaea_events": 22,
       "test_sites": 8
     },
     "method": {
@@ -2136,12 +2123,12 @@
   "stats": [
     {
       "label": "Escalation Pressure",
-      "value": "4.4/100",
+      "value": "0.9/100",
       "delta": "BASELINE"
     },
     {
       "label": "IAEA Signals",
-      "value": "28",
+      "value": "26",
       "delta": "official indexed pages"
     },
     {
@@ -2168,21 +2155,30 @@
           "source": "GoogleNews"
         },
         {
+          "title": "Licensing Process for Nuclear Installations",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZndEQWxLbHdJVmh6bkQ1MnlJcmhIU0liZUJ3emxyTkw3VGNnY05TQ1ZDTzUyOU1rMlZVMVhvUXNtdk5GNldJSDBIbElST0l1T0FFVGx3ajNBSk9FOEZYY3Axc0pQdUJWU05PcE91QzhNbVdYM2lSX2NXMHhwQ3MtMkpZd1E1V2V5UDFJ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261218T235632Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA Supports Introduction of Improved Wheat Varieties in Egypt",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObmtCeklTMk1DLWw2Wk14THE1OGdoWWVXZ1FjdnB5QlF6T29sbUVzV0xtbHo3d2Y1V09aTDFuMWRlZnVvd3FwOExfRnZ3Qm9hTS0tSFNZU2xvd1NzbkFRMkluaVotMHc3ZTgxYWxNTzY4QjVsWjQ1bDY2aFF5S0ZqRWlMR0JySWpsVWdZZ0NJTlRJbE5qOVFvaDJkcnJLSS0t?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261217T125222Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "The Scientists Learning to Read a Changing Ocean",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb01DWi1hVXR1S0haVlpGWFhLUE5xVjRyYTNYWEFuSEZtUnNoSjJxZVFnWXFad2FCUnYyak9iWHlNUllMVzJfc3hyMUROSEF1NGxTdXFEQkdpZkxibzA4LU1tQXhQX1JnNW1GYjBFUkh1R2thdGdCYklGRExkbUV4amFzWHhnX1N5dTkyek93?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
           "seendate": "20261216T121247Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA Partnership with First Lady Melania Trump Initiative to Advance Nuclear Technology Education for Peaceful Purposes",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcDVMaWlnTlYxZ2NmQUpBaHlxaFY2cnNGd0duX0xMZi1vQUNoTUp1M2VzMUV6TUdyQV85dm9VR1RXTVVRZGJDLW1uTXhWVDUxQ0lxbl82QUk2eXF1RHIxOVYybnFuNmlWSkRGLWNrdXZHQzd2WjdCY1ByQTA4cXRtcl8teGdjalkza2tlN1k0S0luTUlaRFVEN1lWVHpTYXBTRDVFbTJBeXR3ZVRwTTRuR3dsN2F0alU2anBNZmViWFRJWGc3d19QTWZIb0J6UG90SDNyWTc4TEZjcFVEUVY1QVF0RWNSZlNiUlNuRmtBbkhTS2tkSmtz?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261214T170051Z",
           "source": "GoogleNews"
         },
         {
@@ -2201,15 +2197,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261109T080000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "XA0200010 NUCLEAR DISARMAMENT AND ONGOING MONITORING AND VERIFICATION IN IRAQ J. BAUTE International Atomic Energy Agency, Vienn",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pampxeTJ0Z0JWRDNHM2lFam5PcklZcXRDam95R2YyYXJsVUhmaTU3TUIxTEE4ZlNhbVRpWm1WZmNaNkUtbWtHSnhBSG9HUEdvS015cEMzUlJGQl9pU0ltM0d0dTZrSExNVG51Ylhva3pwckR2YUxxRV81bw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261221T144903Z",
           "source": "GoogleNews"
         },
         {
@@ -2291,15 +2278,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20260916T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "XA9949341 IAEA-SM-351/20 IAEA Symposium on International Safeguards (SM-351) A Model Safeguards Approach for a Geological Reposi",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qT3FrcVdhc2hCZXIyR0tDNDJXazE2MlVVVkJ6cW4wUzlyVmU0dnN1MGpMd214SDlCUUwybDlzR2FJVVgtRGg2eHdzbGVSb1Z1OFVUYVlfVmU4ZW1hSVowSFQ2RTZLVXljbFg4eA?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261222T085856Z",
           "source": "GoogleNews"
         },
         {
@@ -2399,15 +2377,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20260916T070000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Safeguards: Our Shared Responsibility",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcHJaRC1rOXRjdnR6U09veVhTbVhVNnJ5d1BJUDJrNER1MTVRNmZiSmxjcklob3pXZEdocVZGNS1ITzNXOUhGejREdzBGc3UyeVdSWG9lc1lDMElFT0pERjFUNmVYSERqVFZ3NGZoT0FmMWlxN3FPa29GTWF2UF9PZGdha1ViSWUta0k5Z013?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261109T080000Z",
           "source": "GoogleNews"
         }
       ],
@@ -2656,17 +2625,6 @@
           "reported_by": "Nuclear Safety and Security Commission (NSSC)",
           "reported_date": "29 Dec 2025",
           "description": "In May 2024, two workers at a semiconductor manufacturing company were exposed to radiation while inspecting an X-ray generator(60 kV, 100 mA) used for wafer thickness analysis. The workers were unaware that X-rays were being emitted and, in the process of identifying an malfunction of the device,... Reported by Nuclear Safety and Security Commission (NSSC) of Korea, Republic of on 29 Dec 2025. Last update on 29 Dec 2025",
-          "source": "IAEA NEWS"
-        },
-        {
-          "title": "Worker Exceeded Annual Whole Body Dose Limit",
-          "url": "https://www-news.iaea.org/ErfView.aspx?mId=780c70c0-0dfd-4a3d-9775-257a3c69d0da",
-          "country": "Germany",
-          "event_date": "19 Aug 2025",
-          "ines": "2",
-          "reported_by": "Gesellschaft für Anlagen und Reaktorsicherheit (GRS) mbH",
-          "reported_date": "23 Dec 2025",
-          "description": "On 19.08.2025, an employee of a company carried out a non-destructive testing using a Se-75 source with an activity of 1.95 TBq. When winding back the source into its safety position in a tube, the source detached from its holder, so that the source remained in the collimator. When the radiation... Reported by Gesellschaft für Anlagen und Reaktorsicherheit (GRS) mbH of Germany on 23 Dec 2025. Last update on 23 Dec 2025",
           "source": "IAEA NEWS"
         }
       ],
@@ -10096,6 +10054,22 @@
           "lon": 85.6945,
           "lat": 42.3799,
           "depth_km": 10,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928495",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1798024732199,
+          "magnitude": 1.52,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "60 km SSW of Goldfield, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928495",
+          "lon": -117.3707,
+          "lat": 37.1722,
+          "depth_km": 3.0166,
           "source": "USGS"
         },
         {
@@ -38865,18 +38839,6 @@
     }
   },
   "events": [
-    {
-      "title": "XA0200010 NUCLEAR DISARMAMENT AND ONGOING MONITORING AND VERIFICATION IN IRAQ J. BAUTE International Atomic Energy Agency, Vienn",
-      "url": null,
-      "date": "2026-12-21",
-      "weight": 1.0
-    },
-    {
-      "title": "XA9949341 IAEA-SM-351/20 IAEA Symposium on International Safeguards (SM-351) A Model Safeguards Approach for a Geological Reposi",
-      "url": null,
-      "date": "2026-12-22",
-      "weight": 1.0
-    },
     {
       "title": "Exposure of a worker",
       "url": "https://www-news.iaea.org/ErfView.aspx?mId=7b6f1991-b52c-442e-85ff-4c16f8062f7e",
