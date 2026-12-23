@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-22T23:34:05.056333+00:00",
+    "generated": "2026-12-23T06:34:29.765534+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,10 +14,10 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-22T23:34:05.050783+00:00",
+    "issued_at": "2026-12-23T06:34:29.758483+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
-    "score": 7.6,
+    "score": 4.4,
     "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 100.0,
@@ -26,12 +26,12 @@
         "id": "iaea_safeguards_strain",
         "label": "IAEA safeguards and access strain",
         "available": true,
-        "score": 19.2,
+        "score": 9.9,
         "current_14d_weight": 2.0,
-        "current_14d_titles": 6,
+        "current_14d_titles": 5,
         "baseline_periods": 8,
-        "baseline_median": 0.5,
-        "anomaly_z": 2.02,
+        "baseline_median": 1.0,
+        "anomaly_z": 0.67,
         "evidence": [
           {
             "title": "XA0200010 NUCLEAR DISARMAMENT AND ONGOING MONITORING AND VERIFICATION IN IRAQ J. BAUTE International Atomic Energy Agency, Vienn",
@@ -94,7 +94,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1810,
+        "events_considered": 1807,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -110,17 +110,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-10T13:04:21.470534+00:00",
-        "score": 7.6,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 19.2,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-10T22:00:29.247155+00:00",
         "score": 3.5,
@@ -2089,12 +2078,23 @@
           "facility_security_incidents": 4.5,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-23T06:34:29.758483+00:00",
+        "score": 4.4,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 9.9,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 4.5,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 26,
+      "iaea_titles": 28,
       "npwmd_entries": 1204,
       "iaea_events": 23,
       "test_sites": 8
@@ -2136,12 +2136,12 @@
   "stats": [
     {
       "label": "Escalation Pressure",
-      "value": "7.6/100",
+      "value": "4.4/100",
       "delta": "BASELINE"
     },
     {
       "label": "IAEA Signals",
-      "value": "26",
+      "value": "28",
       "delta": "official indexed pages"
     },
     {
@@ -2165,15 +2165,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261218T095715Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "IAEA Supports Introduction of Improved Wheat Varieties in Egypt",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObmtCeklTMk1DLWw2Wk14THE1OGdoWWVXZ1FjdnB5QlF6T29sbUVzV0xtbHo3d2Y1V09aTDFuMWRlZnVvd3FwOExfRnZ3Qm9hTS0tSFNZU2xvd1NzbkFRMkluaVotMHc3ZTgxYWxNTzY4QjVsWjQ1bDY2aFF5S0ZqRWlMR0JySWpsVWdZZ0NJTlRJbE5qOVFvaDJkcnJLSS0t?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261217T125222Z",
           "source": "GoogleNews"
         },
         {
@@ -2390,6 +2381,33 @@
           "language": "",
           "tone": 0,
           "seendate": "20260916T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Social Media Toolkit | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ta3FlWTRKdEIxS2FsTjhxcDlxV1VUSHQtdlVmaG9KT2ZEZDJxYzNmMEhpSzlVQl9ibmMxdlEzZEFJeEtzeVF5Y3h2aURRaHVmSThzaFlQbGxCRWhsNDAwYm1KQUs2Zw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261112T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Nuclear safety, security and safeguards in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GUDNjcnpmOXJmLWVySnZtVjI3djlFS3hBZHZJLWV0TTUwWVFwUUVrcU5PVjliSDdxWkl6MFRjOGhsbW1XeDFmZzNR?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260916T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Safeguards: Our Shared Responsibility",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcHJaRC1rOXRjdnR6U09veVhTbVhVNnJ5d1BJUDJrNER1MTVRNmZiSmxjcklob3pXZEdocVZGNS1ITzNXOUhGejREdzBGc3UyeVdSWG9lc1lDMElFT0pERjFUNmVYSERqVFZ3NGZoT0FmMWlxN3FPa29GTWF2UF9PZGdha1ViSWUta0k5Z013?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261109T080000Z",
           "source": "GoogleNews"
         }
       ],
@@ -10085,15 +10103,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1797981823120,
-          "magnitude": 1.67,
+          "time": 1797981823040,
+          "magnitude": 1.55,
           "magnitude_type": "ml",
           "event_type": "earthquake",
           "place": "15 km NE of Little Lake, CA",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379239",
-          "lon": -117.77817,
-          "lat": 36.022,
-          "depth_km": 0.94,
+          "lon": -117.77833,
+          "lat": 36.02067,
+          "depth_km": 2.02,
           "source": "USGS"
         },
         {
@@ -38609,70 +38627,6 @@
           "source": "USGS"
         },
         {
-          "id": "nn00908838",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766442065289,
-          "magnitude": 1.72,
-          "magnitude_type": "ml",
-          "event_type": "explosion",
-          "place": "57 km S of Kingston, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908838",
-          "lon": -117.0499,
-          "lat": 38.6963,
-          "depth_km": 3.4762,
-          "source": "USGS"
-        },
-        {
-          "id": "nc75284916",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766435898490,
-          "magnitude": 2.61,
-          "magnitude_type": "md",
-          "event_type": "earthquake",
-          "place": "3 km SE of Wilkerson, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75284916",
-          "lon": -118.361831665039,
-          "lat": 37.2574996948242,
-          "depth_km": 14.3199996948242,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908826",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766384785287,
-          "magnitude": 1.56,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "50 km WNW of Beatty, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908826",
-          "lon": -117.2922,
-          "lat": 37.0689,
-          "depth_km": 10.889,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908825",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766371528151,
-          "magnitude": 2,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "78 km NE of Tonopah, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908825",
-          "lon": -116.4944,
-          "lat": 38.4674,
-          "depth_km": 7.3684,
-          "source": "USGS"
-        },
-        {
           "id": "us7000u5vh",
           "site": "Chagai",
           "site_lat": 28.9,
@@ -38686,6 +38640,22 @@
           "lon": 66.055,
           "lat": 26.89,
           "depth_km": 36.842,
+          "source": "USGS"
+        },
+        {
+          "id": "us6000uh84",
+          "site": "Chagai",
+          "site_lat": 28.9,
+          "site_lon": 64.95,
+          "time": 1796187359994,
+          "magnitude": 4.3,
+          "magnitude_type": "mb",
+          "event_type": "earthquake",
+          "place": "43 km WNW of Khuzdar, Pakistan",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh84",
+          "lon": 66.1767,
+          "lat": 27.9,
+          "depth_km": 10,
           "source": "USGS"
         },
         {
