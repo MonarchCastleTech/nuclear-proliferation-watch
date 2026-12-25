@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-25T07:01:03.076060+00:00",
+    "generated": "2026-12-25T19:02:39.961410+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-25T07:01:03.070090+00:00",
+    "issued_at": "2026-12-25T19:02:39.954704+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 5.0,
@@ -104,17 +104,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-12T16:09:07.938011+00:00",
-        "score": 7.6,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 19.2,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-13T00:58:48.558343+00:00",
         "score": 7.6,
@@ -2075,6 +2064,17 @@
       },
       {
         "timestamp": "2026-12-25T07:01:03.070090+00:00",
+        "score": 5.0,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 9.6,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 8.1,
+          "test_site_seismicity": 0.0
+        }
+      },
+      {
+        "timestamp": "2026-12-25T19:02:39.954704+00:00",
         "score": 5.0,
         "level": "BASELINE",
         "components": {
