@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-26T13:46:55.361980+00:00",
+    "generated": "2026-12-26T22:27:33.739993+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,21 +14,21 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-26T13:46:55.357071+00:00",
+    "issued_at": "2026-12-26T22:27:33.732866+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
-    "score": 2.5,
+    "score": 1.6,
     "level": "BASELINE",
-    "confidence": "MEDIUM",
-    "confidence_score": 65.0,
+    "confidence": "HIGH",
+    "confidence_score": 100.0,
     "components": [
       {
         "id": "iaea_safeguards_strain",
         "label": "IAEA safeguards and access strain",
-        "available": false,
+        "available": true,
         "score": 0.0,
         "current_14d_weight": 0.0,
-        "current_14d_titles": 0,
+        "current_14d_titles": 4,
         "baseline_periods": 8,
         "baseline_median": 0.0,
         "anomaly_z": 0.0,
@@ -97,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-13T23:07:48.777917+00:00",
-        "score": 7.6,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 19.2,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-14T05:26:02.435347+00:00",
         "score": 7.6,
@@ -2076,12 +2065,23 @@
           "facility_security_incidents": 8.1,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-26T22:27:33.732866+00:00",
+        "score": 1.6,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 8.1,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
-      "available_components": 3,
+      "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 0,
+      "iaea_titles": 22,
       "npwmd_entries": 1204,
       "iaea_events": 22,
       "test_sites": 8
@@ -2123,12 +2123,12 @@
   "stats": [
     {
       "label": "Escalation Pressure",
-      "value": "2.5/100",
+      "value": "1.6/100",
       "delta": "BASELINE"
     },
     {
       "label": "IAEA Signals",
-      "value": "0",
+      "value": "22",
       "delta": "official indexed pages"
     },
     {
@@ -2138,13 +2138,212 @@
     },
     {
       "label": "Model Coverage",
-      "value": "3/4",
-      "delta": "MEDIUM confidence"
+      "value": "4/4",
+      "delta": "HIGH confidence"
     }
   ],
   "live_data": {
     "iaea_titles": {
-      "signals": [],
+      "signals": [
+        {
+          "title": "Update 381 – IAEA Director General Statement on Situation in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXB5V2g2TTlDb1ZLNEVVbDRkUmxiMW9HOWZfV29icFFzMDJJcFdvUC1mZW9RMjZkeVRBR2tDckVZOGxncUMzTXRxaUwwQjdFdmVfT2p1cDh6Sk9ZRWx1Z3hzbHIzR3h1SnRTTWFqT1c5WXNTVXBMZTdVOTBqaEcycVA5RkI5ZUxVYV9yYlZTYUtRLVc5d3gwRnM1cG95VnRuSldQQTMtcVd0OTRtbWQ2LWxn?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261223T182357Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Licensing Process for Nuclear Installations",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZndEQWxLbHdJVmh6bkQ1MnlJcmhIU0liZUJ3emxyTkw3VGNnY05TQ1ZDTzUyOU1rMlZVMVhvUXNtdk5GNldJSDBIbElST0l1T0FFVGx3ajNBSk9FOEZYY3Axc0pQdUJWU05PcE91QzhNbVdYM2lSX2NXMHhwQ3MtMkpZd1E1V2V5UDFJ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261218T235632Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Call for Applications: 2027 USA–IAEA Nuclear Stakeholder Engagement School",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTjBoZHZfeFhhV202V2hGbFl4N1VfT3FhU1FhYVZPOWd6dG5OS1g5cFFJMzFqcmktVnoxM0tEQU42d3ZiaG9zQ2FhUzRvMGlDdEdZTFB1ZXRhXzI5VGN0Q0lOZkFIQ0JsQk1MMHJvaWVzZ1U0bm9yeFdxMGRuOG5ld0k1SjVUS1RGTHBOeV83VkFtNlBpVVI0c0RMYWhOOTdrZWUzWkZJSF9mMDBFMjNnMA?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261218T135710Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA Mission Reviews Bangladesh's Nuclear Infrastructure Ahead of First Nuclear Power Plant Operation",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV2lnanFvNUJoNnhjZUpVdTNmMXFFelFwSjNPRGtPYUcyWUdCc2h0cFU1Z0lxeDh6b3lLYnZfR1hPMER5bXlqVEktc2dpRlYzeGJzY0dHeGpwQzNPRUFkNzZkZXhVanotODRsOFpSX1ViOFN2Mmd6VTBfQVdHZzd1MENqRE84bURiOGdCWU5rSFI0aVNSRTU5dVZ3WUdYX1FRUmVCZ1pzZk92bEVRR1lJSHNRZ3hkSGtnczd2cFkzSWVZTVRsNDIwalNESXh2cEZNT0JfZjhCYVlSRTJQaWZV?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261223T100000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "USA-IAEA Nuclear Stakeholder Engagement School",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15dWtSZlotYWYzLWJ0b05HRGVoVlNWeGpEWmxvd2M5a3hLbkNDam84UloxWjJYdm5MUFhMVFhJc2VTdXJIUlp3eUtBWE5NQQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261109T135009Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA to Host Symposium on International Safeguards, 9 to 12 November",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMW5KV09KOXNkTGV6NWVMbDFEZXZpZ3ZIejI1azVPY3ZtaDBwVHk1RUNqdkw4Z1UwOVhZc1BEbUZrUzdJZkltYXhTeXlHNjJiYUN6bG1MQkxLZ1FPa0E4Q3kzM2sxeUVSZWJ2SXZCbG1zbnJxdFpVbHhTVjdRM1pfTmtfR1JzcGs0R1VzVUZtMDQtakdiS0pzaVc3WU04c1VnZjItTllmYnVTNVBHdHFmbnZMT2o?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261105T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Event Schedule Draft Overview",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQazQ4WUVxcEwwamtvZlhFZjNlOXV4US02MHY1NlRHZW1BUHQ2YzhkeWtVekVKNTJKYzc5dkJ6WDdDQmFPUTRBTmNsUjVfVGpCVXhnbXR1Mkp6dDFNcGMyRkJjcTZ2Uk5xTURFc2N3enlIS2hyVkZxTmxSM3IxenhqWjJOVmFvTnVRNXdwSUdwWWhDMnBtUVJ3TFlITWFzaURsWTdvZ0xDWQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261013T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Press Arrangements for IAEA Board of Governors Meeting, 7–11 September 2026",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb1I4WWpHLUJSWmlxVHNoWHFacmhydmNNcHgyOTJkOXcxNUxvMDJQRzhwb0lTalE3V1ZTVDFRSU8xRHN0ZVhQUTVEaFFiWWFyeWs4ZTZvOFZlRHBta0ZwejVFMm1KVm5NeGswLWpBSms3aFdURmN5Yk55T1QyRzYzUVM4R0ZNV2ZzMy1qQm9KNk9VU3B3LS1ydWYxNXV2aXNjNFFGZXdHbmtRSjZDWUdfbVJLOWFDZDg0Q20ydk5B?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260902T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Application of IAEA safeguards in the Middle East",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83aU96bWZ4QWxkeDlESVdLUWctaXZkOUdpaW1DeTY3UUtTak1mYjVPZFlubDdqUlltTTBaYmNsRkFGSlZ4LVd1bEpjcUwwdG5nZTlRU1YtS0c0SFFNM3EyeDVlYlRlakh0dGc?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260917T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Nuclear Safety, Security and Safeguards in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9McmxWZHNWUE1UZUFFenhyOXg0ZlFadWFyMEJ1S0NBZUhidnpBaWw4Rlh4dTJ3T3dyS05HMk1EY0JRTHpRNmc?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260911T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Nuclear Safeguards in a Changing World – 15th Symposium on International Safeguards Opens in Vienna",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWF1NUxqbVg4UWwzTWZvQVVBYkJSVDl1SDFDTHNvVXRJZlhUZWJPZ1NZdGJIWU44ekRzSjU1dnh5N3JHdVhEVUVDaVpXMC03N2dSOW51VEVNckpadHpfTHNwbFllQloyZjRzXzJFc1lmXzN0OWYzLVNfUmtia0NxcXo4VmRXT3Y1czc5SjNQOTVpd1NRQU5SOEY5NG1KTGF3RkpTQkJSMnZYMjlYVW5WZEhZak5pM2tZM1pkZk5kSFhHUXhRdFFVaGdSaHNfQQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261109T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Technical Meeting on Bulk Analysis of Environmental Samples for Safeguards.",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMYl8xS2Rxal9DcUFleHlRbUpONW1GdExubWpDVEJMQzZpTEI1ZjFjeXliYmZKazFfTXhSY1ViT3ZRTjJRTmZobjdlSmFZQQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20251003T161439Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Implementation of the NPT Safeguards Agreement and relevant provisions of the United Nations Security Council resolutions in the",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ycHNHQkFQbFNWWGpWZVJJX2FfcFVyRUlwRk5KYVliOVdfenM3MDNqZHFUQWdjMGNBdkJlWHpqMGo1dnpLNlJUZmtVMFo0Z3RNYldWWjVxVDJZSEsyMWdJRzNyUFZPZw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260901T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Application of IAEA safeguards in the Middle East",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE45QWtpajZpM1hFVkVVSXZJandqYkhCVmtXMjRTcVpaMmN2aXVpdVVzb0xEX2drdkZUeUdhY1ZYRHJfd05GSXJkMEpB?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260916T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Communication from the Permanent Mission of the Islamic Republic of Iran to the Agency",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsTDdiS3NSVWp4SFl5d2tQX1E3TFYtUURCUU43V0tqbmZaSUJjZXpyTmZxR0hWU1ItQlFQd3lIeVNfcEExM2ZINF9BLThqZmxsVG9Cd0ljOE9KRk9OVmk0RWNOaVpzcnJULUNkeDljR2ZlZw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261118T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Implementation of the NPT Safeguards Agreement in the Syrian Arab Republic",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tZVlxQVdiNXk4cUlrdHVwWmZnMm0xM3BFSnVVVzZZR2Z1V0xDZ0hpZXpnaEc4V1dkVDVGVG9qajBFdHNLUndUMHBSV054eDhyblg5YVBPYmp4RzZjcXRlQk9NS0JMZw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260909T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Symposium on International Safeguards: Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Participation and Registration | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rY2taa0pHV2puaFNCMDVLR2szMnB5YmdNd3A1QlR1d29HRXRiN2kwbFF3QVZVcDFXQVZPVmVlcktJNnhjM1R2RTdWR0NudGR0bGlPOUVGOGtNSC1QUnBsS2F2VE43OWRjcFljTDVWd2p6MG8?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260224T070517Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Event Schedule Draft Overview",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUVRaX0t1ZGgwSXhqODdPMUU1Y0FmdGx6c2hIb0F3X1c0ZWY0aVU5MkRjMzlEdXhIYVFOdlBPajduckhLcHJHQmNqc0o0V3FoYnM1d3hNXzM5YlhQTERHcF9jTmlnRWs2OWZrd09UVmwxaXNWUTM1VXhyMjRXZVRvSVBPeG52UEVJRl9SNlB5ZTFCaTlES1o2YjdXUnl1Z3ZsMWlOejBSc0E3QQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261027T021157Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Symposium on International Safeguards: Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Exhibitions | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kYVRONUdfR09yNUZtMUVuWWludE5BM0FLRndwQnRzVTh5dFJlS1VvOTNQcjlTVXVIRi0xa0FhVDduUmpSVUoyX1RleWZlcEVWLU4tSTNBYkNIZw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260224T070505Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Implementation of the NPT safeguards agreement between the Agency and the Democratic People's Republic of Korea",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTMWo5MUlvNEVhOUdEemFBb1FrdXhGQm1lSFkwb2JSTXhKSGRHVFBLVVJ5Nl9MTTdWaFd0R1ZfSHZ6QmVCM08weHVWcjdaMWlqVmlZTHlEV1lPWTQxNTFVcC1raHRyMWZs?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260917T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Implementation of the NPT Safeguards Agreement in the Syrian Arab Republic",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1aWxESXpNcFhwOVR2YXVOZTc5MUxDQXVsX0VaUjVPZWZFcUpWU0RKN1RiNHlEaWJpQ2ZnVHpXWkJybU5OUXJnWExmOHk3S1BMa3BONlJodlNwYTh2TzZNd1NLUFNpQQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260901T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Implementation of the NPT safeguards agreement between the Agency and the Democratic People's Republic of Korea",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83WTd4b1VnaUUtLVUtdTVNZlhudnpDZTd0eXJ1NVNCVVNtanJ2akVONnZBR0tINW5zaEdqbnRETVBPb0hUMFZvYw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260916T070000Z",
+          "source": "GoogleNews"
+        }
+      ],
       "query": "site:iaea.org (safeguards OR enrichment OR inspectors OR undeclared OR verification OR proliferation) when:120d",
       "cached": false
     },
