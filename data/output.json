@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-25T19:02:39.961410+00:00",
+    "generated": "2026-12-26T06:42:52.716201+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-25T19:02:39.954704+00:00",
+    "issued_at": "2026-12-26T06:42:52.710784+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 5.0,
@@ -28,7 +28,7 @@
         "available": true,
         "score": 9.6,
         "current_14d_weight": 1.0,
-        "current_14d_titles": 7,
+        "current_14d_titles": 6,
         "baseline_periods": 8,
         "baseline_median": 0.0,
         "anomaly_z": 1.0,
@@ -88,7 +88,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1809,
+        "events_considered": 1811,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -104,17 +104,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-13T00:58:48.558343+00:00",
-        "score": 7.6,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 19.2,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-13T14:35:44.886091+00:00",
         "score": 7.6,
@@ -2083,6 +2072,17 @@
           "facility_security_incidents": 8.1,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-26T06:42:52.710784+00:00",
+        "score": 5.0,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 9.6,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 8.1,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
@@ -2198,21 +2198,21 @@
           "source": "GoogleNews"
         },
         {
-          "title": "New IAEA Training: Applying AI to Strengthen Nuclear Security",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSmw0SnRBN3ZkUlpzZUZSa2I2ZnVlSkpGTUpsSzdBR0lpRlJVeWxKcy1EN2pNeFRyWEw4LVdqYkdTNzFaZmYyUTRHOGJIOU5pTVBubmVPeUpydngwZWdTM1VqLXJ5X1gyc0JJNFVEVG1JVHRpMERtOWpaVHQ1RWhOaEc4cExYWVhKTWRVRjlPXzVFTU5jSFhCVjFaNTk5Zw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261222T150000Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "USA-IAEA Nuclear Stakeholder Engagement School",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15dWtSZlotYWYzLWJ0b05HRGVoVlNWeGpEWmxvd2M5a3hLbkNDam84UloxWjJYdm5MUFhMVFhJc2VTdXJIUlp3eUtBWE5NQQ?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
           "seendate": "20261109T135009Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Naval nuclear propulsion: Australia",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LVWdxbXQ4eG1DLUFrc0ExR25aWHc4dzZyaTEzcm8zNTZMNEo5eG84S3pJcHhnVURTbEd1blZVMjFCTDhXSGVranpYbDRNNm45M1lfQWRuVGV3dGU0UXNMbDdkM2IyVmxwTDdXX3Zxc2xxR1hvTnVV?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261109T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -10061,6 +10061,38 @@
           "lon": 85.6945,
           "lat": 42.3799,
           "depth_km": 10,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928592",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1798266261817,
+          "magnitude": 1.57,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "32 km SSE of Mina, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928592",
+          "lon": -117.9201,
+          "lat": 38.1428,
+          "depth_km": 6.9968,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928584",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1798227815961,
+          "magnitude": 1.51,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "43 km NW of Furnace Creek, California",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928584",
+          "lon": -117.2208,
+          "lat": 36.7018,
+          "depth_km": 1.3782,
           "source": "USGS"
         },
         {
