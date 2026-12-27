@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-27T14:00:16.254237+00:00",
+    "generated": "2026-12-27T22:40:02.256456+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-27T14:00:16.247430+00:00",
+    "issued_at": "2026-12-27T22:40:02.250926+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 3.0,
@@ -28,7 +28,7 @@
         "available": true,
         "score": 4.0,
         "current_14d_weight": 1.0,
-        "current_14d_titles": 5,
+        "current_14d_titles": 6,
         "baseline_periods": 8,
         "baseline_median": 0.0,
         "anomaly_z": 1.0,
@@ -88,7 +88,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1814,
+        "events_considered": 1816,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -104,17 +104,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-14T17:37:17.111547+00:00",
-        "score": 7.6,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 19.2,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-14T21:56:59.719592+00:00",
         "score": 7.6,
@@ -2083,12 +2072,23 @@
           "facility_security_incidents": 8.1,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-27T22:40:02.250926+00:00",
+        "score": 3.0,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 4.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 8.1,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 22,
+      "iaea_titles": 24,
       "npwmd_entries": 1204,
       "iaea_events": 22,
       "test_sites": 8
@@ -2135,7 +2135,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "22",
+      "value": "24",
       "delta": "official indexed pages"
     },
     {
@@ -2176,7 +2176,7 @@
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
-          "seendate": "20261218T135710Z",
+          "seendate": "20261218T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2189,12 +2189,30 @@
           "source": "GoogleNews"
         },
         {
+          "title": "The IAEA in 2026",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hbjVaNTRpUXhsVlFzMU1lUEwxbVlNRHE1T3lMelhrTEZ5S2hhT2dITVNTOEVoZUNiMnBIMkhUTllzVlk0TE4tNXJKMkFNODJiYnRjSGN6a3dmZEdMRURhNll0THNtZFViSm1MTmlld0lTaVk?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261221T100404Z",
+          "source": "GoogleNews"
+        },
+        {
           "title": "USA-IAEA Nuclear Stakeholder Engagement School",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15dWtSZlotYWYzLWJ0b05HRGVoVlNWeGpEWmxvd2M5a3hLbkNDam84UloxWjJYdm5MUFhMVFhJc2VTdXJIUlp3eUtBWE5NQQ?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
           "seendate": "20261109T135009Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Naval nuclear propulsion: Australia",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LVWdxbXQ4eG1DLUFrc0ExR25aWHc4dzZyaTEzcm8zNTZMNEo5eG84S3pJcHhnVURTbEd1blZVMjFCTDhXSGVranpYbDRNNm45M1lfQWRuVGV3dGU0UXNMbDdkM2IyVmxwTDdXX3Zxc2xxR1hvTnVV?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261109T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -10028,6 +10046,38 @@
           "source": "USGS"
         },
         {
+          "id": "nn00928642",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1798408387687,
+          "magnitude": 1.84,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "32 km SSW of Goldfield, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928642",
+          "lon": -117.3234,
+          "lat": 37.4281,
+          "depth_km": 0.6743,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928627",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1798386648654,
+          "magnitude": 2.28,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "25 km SW of Mina, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928627",
+          "lon": -118.2854,
+          "lat": 38.2096,
+          "depth_km": 2.7469,
+          "source": "USGS"
+        },
+        {
           "id": "nn00928620",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
@@ -10064,15 +10114,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1798369803030,
+          "time": 1798369803050,
           "magnitude": 2.13,
           "magnitude_type": "ml",
           "event_type": "earthquake",
           "place": "16 km SSW of Searles Valley, CA",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381055",
-          "lon": -117.481,
-          "lat": 35.633,
-          "depth_km": 8.1,
+          "lon": -117.48167,
+          "lat": 35.63467,
+          "depth_km": 7.18,
           "source": "USGS"
         },
         {
@@ -10084,11 +10134,11 @@
           "magnitude": 1.95,
           "magnitude_type": "ml",
           "event_type": "earthquake",
-          "place": "39 km ESE of Johannesburg, CA",
+          "place": "40 km ESE of Johannesburg, CA",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380983",
-          "lon": -117.2405,
-          "lat": 35.22667,
-          "depth_km": 1.25,
+          "lon": -117.23783,
+          "lat": 35.22483,
+          "depth_km": 1.39,
           "source": "USGS"
         },
         {
