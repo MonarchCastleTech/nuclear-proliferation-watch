@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-27T22:40:02.256456+00:00",
+    "generated": "2026-12-28T07:27:03.418398+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-27T22:40:02.250926+00:00",
+    "issued_at": "2026-12-28T07:27:03.412963+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 3.0,
@@ -88,7 +88,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1816,
+        "events_considered": 1812,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -104,17 +104,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-14T21:56:59.719592+00:00",
-        "score": 7.6,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 19.2,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-15T05:15:46.572187+00:00",
         "score": 7.6,
@@ -2083,12 +2072,23 @@
           "facility_security_incidents": 8.1,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-28T07:27:03.412963+00:00",
+        "score": 3.0,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 4.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 8.1,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 24,
+      "iaea_titles": 26,
       "npwmd_entries": 1204,
       "iaea_events": 22,
       "test_sites": 8
@@ -2135,7 +2135,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "24",
+      "value": "26",
       "delta": "official indexed pages"
     },
     {
@@ -2162,21 +2162,21 @@
           "source": "GoogleNews"
         },
         {
-          "title": "Licensing Process for Nuclear Installations",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZndEQWxLbHdJVmh6bkQ1MnlJcmhIU0liZUJ3emxyTkw3VGNnY05TQ1ZDTzUyOU1rMlZVMVhvUXNtdk5GNldJSDBIbElST0l1T0FFVGx3ajNBSk9FOEZYY3Axc0pQdUJWU05PcE91QzhNbVdYM2lSX2NXMHhwQ3MtMkpZd1E1V2V5UDFJ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261218T235632Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "Call for Applications: 2027 USA–IAEA Nuclear Stakeholder Engagement School",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTjBoZHZfeFhhV202V2hGbFl4N1VfT3FhU1FhYVZPOWd6dG5OS1g5cFFJMzFqcmktVnoxM0tEQU42d3ZiaG9zQ2FhUzRvMGlDdEdZTFB1ZXRhXzI5VGN0Q0lOZkFIQ0JsQk1MMHJvaWVzZ1U0bm9yeFdxMGRuOG5ld0k1SjVUS1RGTHBOeV83VkFtNlBpVVI0c0RMYWhOOTdrZWUzWkZJSF9mMDBFMjNnMA?oc=5",
           "domain": "internationalatomicenergyagency",
           "language": "",
           "tone": 0,
           "seendate": "20261218T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Licensing Process for Nuclear Installations",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZndEQWxLbHdJVmh6bkQ1MnlJcmhIU0liZUJ3emxyTkw3VGNnY05TQ1ZDTzUyOU1rMlZVMVhvUXNtdk5GNldJSDBIbElST0l1T0FFVGx3ajNBSk9FOEZYY3Axc0pQdUJWU05PcE91QzhNbVdYM2lSX2NXMHhwQ3MtMkpZd1E1V2V5UDFJ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261218T235632Z",
           "source": "GoogleNews"
         },
         {
@@ -2366,6 +2366,24 @@
           "language": "",
           "tone": 0,
           "seendate": "20260901T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Implementation of the NPT safeguards agreement between the Agency and the Democratic People's Republic of Korea",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83WTd4b1VnaUUtLVUtdTVNZlhudnpDZTd0eXJ1NVNCVVNtanJ2akVONnZBR0tINW5zaEdqbnRETVBPb0hUMFZvYw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260916T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Social Media Toolkit | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ta3FlWTRKdEIxS2FsTjhxcDlxV1VUSHQtdlVmaG9KT2ZEZDJxYzNmMEhpSzlVQl9ibmMxdlEzZEFJeEtzeVF5Y3h2aURRaHVmSThzaFlQbGxCRWhsNDAwYm1KQUs2Zw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261112T080000Z",
           "source": "GoogleNews"
         }
       ],
@@ -10043,6 +10061,22 @@
           "lon": 85.6945,
           "lat": 42.3799,
           "depth_km": 10,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928644",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1798411283891,
+          "magnitude": 1.62,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "31 km SE of Mina, Nevada",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928644",
+          "lon": -117.8761,
+          "lat": 38.1749,
+          "depth_km": 1.8973,
           "source": "USGS"
         },
         {
@@ -38635,86 +38669,6 @@
           "lon": -116.4925,
           "lat": 38.4303,
           "depth_km": 8.8451,
-          "source": "USGS"
-        },
-        {
-          "id": "nc75287256",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766877461530,
-          "magnitude": 2.42,
-          "magnitude_type": "md",
-          "event_type": "earthquake",
-          "place": "5 km WNW of Dixon Lane-Meadow Creek, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75287256",
-          "lon": -118.464666666667,
-          "lat": 37.4125,
-          "depth_km": 9.08,
-          "source": "USGS"
-        },
-        {
-          "id": "uu80126211",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766816799420,
-          "magnitude": 1.64,
-          "magnitude_type": "md",
-          "event_type": "earthquake",
-          "place": "9 km W of Veyo, Utah",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80126211",
-          "lon": -113.802666666667,
-          "lat": 37.3521666666667,
-          "depth_km": 5.72,
-          "source": "USGS"
-        },
-        {
-          "id": "uu80005958",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766813687510,
-          "magnitude": 1.94,
-          "magnitude_type": "md",
-          "event_type": "earthquake",
-          "place": "8 km W of Veyo, Utah",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80005958",
-          "lon": -113.793,
-          "lat": 37.3465,
-          "depth_km": 0.02,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908927",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766813414802,
-          "magnitude": 2.1,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "56 km WNW of Rachel, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908927",
-          "lon": -116.353,
-          "lat": 37.8117,
-          "depth_km": 6.5731,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908921",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766793915867,
-          "magnitude": 2.17,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "38 km SW of Rachel, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908921",
-          "lon": -116.0334,
-          "lat": 37.3893,
-          "depth_km": 7.4915,
           "source": "USGS"
         },
         {
