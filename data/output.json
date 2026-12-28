@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-28T07:27:03.418398+00:00",
+    "generated": "2026-12-28T23:00:24.640604+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-28T07:27:03.412963+00:00",
+    "issued_at": "2026-12-28T23:00:24.633696+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 3.0,
@@ -28,7 +28,7 @@
         "available": true,
         "score": 4.0,
         "current_14d_weight": 1.0,
-        "current_14d_titles": 6,
+        "current_14d_titles": 5,
         "baseline_periods": 8,
         "baseline_median": 0.0,
         "anomaly_z": 1.0,
@@ -88,7 +88,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1812,
+        "events_considered": 1816,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -104,17 +104,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-15T05:15:46.572187+00:00",
-        "score": 7.6,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 19.2,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-15T12:08:59.255521+00:00",
         "score": 7.6,
@@ -2083,12 +2072,23 @@
           "facility_security_incidents": 8.1,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-28T23:00:24.633696+00:00",
+        "score": 3.0,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 4.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 8.1,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 26,
+      "iaea_titles": 28,
       "npwmd_entries": 1204,
       "iaea_events": 22,
       "test_sites": 8
@@ -2135,7 +2135,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "26",
+      "value": "28",
       "delta": "official indexed pages"
     },
     {
@@ -2186,33 +2186,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261223T100000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "The IAEA in 2026",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hbjVaNTRpUXhsVlFzMU1lUEwxbVlNRHE1T3lMelhrTEZ5S2hhT2dITVNTOEVoZUNiMnBIMkhUTllzVlk0TE4tNXJKMkFNODJiYnRjSGN6a3dmZEdMRURhNll0THNtZFViSm1MTmlld0lTaVk?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261221T100404Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "USA-IAEA Nuclear Stakeholder Engagement School",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15dWtSZlotYWYzLWJ0b05HRGVoVlNWeGpEWmxvd2M5a3hLbkNDam84UloxWjJYdm5MUFhMVFhJc2VTdXJIUlp3eUtBWE5NQQ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261109T135009Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Naval nuclear propulsion: Australia",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LVWdxbXQ4eG1DLUFrc0ExR25aWHc4dzZyaTEzcm8zNTZMNEo5eG84S3pJcHhnVURTbEd1blZVMjFCTDhXSGVranpYbDRNNm45M1lfQWRuVGV3dGU0UXNMbDdkM2IyVmxwTDdXX3Zxc2xxR1hvTnVV?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261109T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2384,6 +2357,51 @@
           "language": "",
           "tone": 0,
           "seendate": "20261112T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Nuclear safety, security and safeguards in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GUDNjcnpmOXJmLWVySnZtVjI3djlFS3hBZHZJLWV0TTUwWVFwUUVrcU5PVjliSDdxWkl6MFRjOGhsbW1XeDFmZzNR?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260916T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Safeguards: Our Shared Responsibility",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcHJaRC1rOXRjdnR6U09veVhTbVhVNnJ5d1BJUDJrNER1MTVRNmZiSmxjcklob3pXZEdocVZGNS1ITzNXOUhGejREdzBGc3UyeVdSWG9lc1lDMElFT0pERjFUNmVYSERqVFZ3NGZoT0FmMWlxN3FPa29GTWF2UF9PZGdha1ViSWUta0k5Z013?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261109T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Symposium on International Safeguards: Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Programme | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzbDN1MWdXdGxjU3hIYjU3MVJLSW9YOTZYaUFxTzVkZm52cGcyUzEzUlBOaURkd2JuUzZCTVltSXpsekc4cHhTem9pYw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260224T143447Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Director General Statement to the United Nations Security Council | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFNFbWNGOXdIQmg2RTMtdWpGYlhicU1oalNQOEVMOTRFLXdjT05CTlJJaURoNzltWkphejlULVVhYktyUTdLNHJPbTI3S1pOd0RoZ0RmTDNzdlVYbFFJbXlHcDNaYVZqRVlBcWsyZ3hVWVp2WkxOUjIzUDJKMHBuYmNGeExpbm9rNURORm1qNVlOTWZJa2tQUm1lb3dOa096NnB6UzNCTUgzcDA?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261027T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Symposium on International Safeguards: Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - News | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10V0d2b3Z4YThLQ2Z4S1lhMG9DU1o0cFpwOThJSGgtNFBnZzRIYzU0di1PaC1iWENVSXhZZXpoNkRpRGlleE03c0J3YTZtd1JS?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260224T070442Z",
           "source": "GoogleNews"
         }
       ],
@@ -10064,6 +10082,70 @@
           "source": "USGS"
         },
         {
+          "id": "nn00928670",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1798478558802,
+          "magnitude": 1.57,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "59 km NE of Keeler, California",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928670",
+          "lon": -117.4398,
+          "lat": 36.8893,
+          "depth_km": 4.7304,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928668",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1798477732156,
+          "magnitude": 1.61,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "26 km NNE of Benton, California",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928668",
+          "lon": -118.3288,
+          "lat": 38.0284,
+          "depth_km": 13.6744,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928659",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1798446689641,
+          "magnitude": 2,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "11 km N of Benton, California",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928659",
+          "lon": -118.4921,
+          "lat": 37.923,
+          "depth_km": 3.8605,
+          "source": "USGS"
+        },
+        {
+          "id": "ci41381415",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1798443274720,
+          "magnitude": 2.14,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "28 km WSW of Olancha, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381415",
+          "lon": -118.29733,
+          "lat": 36.18617,
+          "depth_km": 1.96,
+          "source": "USGS"
+        },
+        {
           "id": "nn00928644",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
@@ -10580,15 +10662,15 @@
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1797481190460,
-          "magnitude": 2.75,
+          "time": 1797481190500,
+          "magnitude": 2.6,
           "magnitude_type": "md",
           "event_type": "earthquake",
-          "place": "11 km WSW of Toms Place, CA",
+          "place": "11 km W of Toms Place, CA",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479341",
-          "lon": -118.80583190918,
-          "lat": 37.541332244873,
-          "depth_km": 8.55000019073486,
+          "lon": -118.805166666667,
+          "lat": 37.5425,
+          "depth_km": 7.56,
           "source": "USGS"
         },
         {
