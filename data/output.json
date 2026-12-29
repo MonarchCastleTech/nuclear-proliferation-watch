@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-28T23:00:24.640604+00:00",
+    "generated": "2026-12-29T07:41:48.031046+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,7 +14,7 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-28T23:00:24.633696+00:00",
+    "issued_at": "2026-12-29T07:41:48.025523+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
     "score": 3.0,
@@ -88,7 +88,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1816,
+        "events_considered": 1811,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -104,17 +104,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-15T12:08:59.255521+00:00",
-        "score": 7.6,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 19.2,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-15T17:22:50.997090+00:00",
         "score": 7.6,
@@ -2083,14 +2072,25 @@
           "facility_security_incidents": 8.1,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-29T07:41:48.025523+00:00",
+        "score": 3.0,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 4.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 8.1,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 28,
+      "iaea_titles": 29,
       "npwmd_entries": 1204,
-      "iaea_events": 22,
+      "iaea_events": 20,
       "test_sites": 8
     },
     "method": {
@@ -2135,7 +2135,7 @@
     },
     {
       "label": "IAEA Signals",
-      "value": "28",
+      "value": "29",
       "delta": "official indexed pages"
     },
     {
@@ -2403,6 +2403,15 @@
           "tone": 0,
           "seendate": "20260224T070442Z",
           "source": "GoogleNews"
+        },
+        {
+          "title": "From Concept to Implementation: Safeguards by Design implementation strategies for effective and efficient safeguards",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYjNiSVFFVU9zMEFfWDBTVjlGZG5fTWI2MkJ3MW94U1YtRVJ3UG05RkRadjJpZW52VWt0SVVoS0RpMDlfRUxPd0wtQS0zQ0IzLUVfa3RuZFdjUy12Z2FoeEFJRmtxZlN3TXgxM1JZWkxxNmxBSEJXWDhQXzRBN21iSzZJaHQtVXA3UUdTeUZzWW81elFFeTdubDdQR1hlN3lyMDJ6YUNTNlFDQXZhZjlPWGlkU1NlVVpPclAtSmp4Z3BWdEI3d3pFQlo3S2FvS2JyMkVicW1YQ21VTVNIT3JvczZoN1YwR2JUUDh0eFNtN1FCM2lKd0RHb0Q0ZUtuZFU?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260820T083335Z",
+          "source": "GoogleNews"
         }
       ],
       "query": "site:iaea.org (safeguards OR enrichment OR inspectors OR undeclared OR verification OR proliferation) when:120d",
@@ -2628,28 +2637,6 @@
           "reported_by": "Iran Nuclear Regulatory Authority (INRA)",
           "reported_date": "08 Mar 2026",
           "description": "Despite the prohibition of attacks on nuclear facilities and the fact that such actions contravene all international norms and principles of international law, again the Natanz nuclear facility was subjected to aerial and missile attacks by the Zionist regime and the United States of America on 1... Reported by Iran Nuclear Regulatory Authority (INRA) of Iran, Islamic Republic of on 08 Mar 2026. Last update on 08 Mar 2026",
-          "source": "IAEA NEWS"
-        },
-        {
-          "title": "Worker Exposure Caused by a Radiation-Generating Device",
-          "url": "https://www-news.iaea.org/ErfView.aspx?mId=90ca4695-9701-443c-8001-237103fdf3c7",
-          "country": "Korea, Republic of",
-          "event_date": "19 Nov 2024",
-          "ines": "3",
-          "reported_by": "Nuclear Safety and Security Commission (NSSC)",
-          "reported_date": "29 Dec 2025",
-          "description": "In November 2024, a worker was exposed to radiation during the inspection of an X-ray device used for foreign object detection in manufactured products at a facility that produces and sells such devices. The worker was conducting performance improvement work on the device (80kV, 1.25mA) and,... Reported by Nuclear Safety and Security Commission (NSSC) of Korea, Republic of on 29 Dec 2025. Last update on 29 Dec 2025",
-          "source": "IAEA NEWS"
-        },
-        {
-          "title": "Worker Exposure Caused by a Radiation-Generating Device",
-          "url": "https://www-news.iaea.org/ErfView.aspx?mId=603d2b49-c823-44c9-a271-c17b8c8730e4",
-          "country": "Korea, Republic of",
-          "event_date": "27 May 2024",
-          "ines": "3",
-          "reported_by": "Nuclear Safety and Security Commission (NSSC)",
-          "reported_date": "29 Dec 2025",
-          "description": "In May 2024, two workers at a semiconductor manufacturing company were exposed to radiation while inspecting an X-ray generator(60 kV, 100 mA) used for wafer thickness analysis. The workers were unaware that X-rays were being emitted and, in the process of identifying an malfunction of the device,... Reported by Nuclear Safety and Security Commission (NSSC) of Korea, Republic of on 29 Dec 2025. Last update on 29 Dec 2025",
           "source": "IAEA NEWS"
         }
       ],
@@ -10162,35 +10149,19 @@
           "source": "USGS"
         },
         {
-          "id": "nn00928642",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1798408387687,
-          "magnitude": 1.84,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "32 km SSW of Goldfield, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928642",
-          "lon": -117.3234,
-          "lat": 37.4281,
-          "depth_km": 0.6743,
-          "source": "USGS"
-        },
-        {
           "id": "nn00928627",
           "site": "Nevada National Security Site",
           "site_lat": 37.12,
           "site_lon": -116.05,
-          "time": 1798386648654,
-          "magnitude": 2.28,
+          "time": 1798386648950,
+          "magnitude": 1.76,
           "magnitude_type": "ml",
           "event_type": "earthquake",
-          "place": "25 km SW of Mina, Nevada",
+          "place": "30 km SSW of Mina, Nevada",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928627",
-          "lon": -118.2854,
-          "lat": 38.2096,
-          "depth_km": 2.7469,
+          "lon": -118.269,
+          "lat": 38.1422,
+          "depth_km": 10.6287,
           "source": "USGS"
         },
         {
@@ -10319,6 +10290,22 @@
           "lon": -117.2208,
           "lat": 36.7018,
           "depth_km": 1.3782,
+          "source": "USGS"
+        },
+        {
+          "id": "nn00928573",
+          "site": "Nevada National Security Site",
+          "site_lat": 37.12,
+          "site_lon": -116.05,
+          "time": 1798182089597,
+          "magnitude": 1.57,
+          "magnitude_type": "ml",
+          "event_type": "earthquake",
+          "place": "10 km NNE of Big Pine, California",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928573",
+          "lon": -118.2382,
+          "lat": 37.2484,
+          "depth_km": 1.6481,
           "source": "USGS"
         },
         {
@@ -38671,86 +38658,6 @@
           "lon": -116.5029,
           "lat": 38.4623,
           "depth_km": 7.253,
-          "source": "USGS"
-        },
-        {
-          "id": "nc75287626",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766948527730,
-          "magnitude": 3.29,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "39 km E of Lee Vining, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75287626",
-          "lon": -118.679666666667,
-          "lat": 37.9438333333333,
-          "depth_km": 14.01,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908973",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766933251539,
-          "magnitude": 2.57,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "94 km NNW of Rachel, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908973",
-          "lon": -116.1433,
-          "lat": 38.439,
-          "depth_km": 3.8221,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908971",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766931897671,
-          "magnitude": 2.5,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "50 km S of Goldfield, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908971",
-          "lon": -117.2738,
-          "lat": 37.2569,
-          "depth_km": 6.2306,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908968",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766902304954,
-          "magnitude": 1.65,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "34 km SSE of Silver Peak, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908968",
-          "lon": -117.545,
-          "lat": 37.4485,
-          "depth_km": 10.8985,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908965",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766890933181,
-          "magnitude": 1.82,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "76 km ENE of Tonopah, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908965",
-          "lon": -116.4925,
-          "lat": 38.4303,
-          "depth_km": 8.8451,
           "source": "USGS"
         },
         {
