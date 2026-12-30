@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-29T20:29:13.136002+00:00",
+    "generated": "2026-12-30T07:20:28.222030+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,10 +14,10 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2026-12-29T20:29:13.128935+00:00",
+    "issued_at": "2026-12-30T07:20:28.214834+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
-    "score": 5.0,
+    "score": 2.6,
     "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 100.0,
@@ -26,20 +26,13 @@
         "id": "iaea_safeguards_strain",
         "label": "IAEA safeguards and access strain",
         "available": true,
-        "score": 9.6,
-        "current_14d_weight": 1.0,
-        "current_14d_titles": 6,
+        "score": 0.0,
+        "current_14d_weight": 0.0,
+        "current_14d_titles": 4,
         "baseline_periods": 8,
         "baseline_median": 0.0,
-        "anomaly_z": 1.0,
-        "evidence": [
-          {
-            "title": "XA0200010 NUCLEAR DISARMAMENT AND ONGOING MONITORING AND VERIFICATION IN IRAQ J. BAUTE International Atomic Energy Agency, Vienn",
-            "url": null,
-            "date": "2026-12-21",
-            "weight": 1.0
-          }
-        ],
+        "anomaly_z": 0.0,
+        "evidence": [],
         "retained": false
       },
       {
@@ -61,11 +54,11 @@
         "id": "facility_security_incidents",
         "label": "IAEA-reported facility security incidents",
         "available": true,
-        "score": 8.1,
+        "score": 13.1,
         "current_30d_weight": 1.6,
         "baseline_months": 11,
-        "baseline_median": 0.8,
-        "anomaly_z": 0.67,
+        "baseline_median": 0.0,
+        "anomaly_z": 1.6,
         "evidence": [
           {
             "title": "Exposure of a worker",
@@ -88,7 +81,7 @@
         "available": true,
         "score": 0.0,
         "current_30d_diagnostic_weight": 0.0,
-        "events_considered": 1813,
+        "events_considered": 1808,
         "sites_monitored": 8,
         "anomaly_z": 0.0,
         "evidence": [],
@@ -104,17 +97,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-15T21:47:58.940914+00:00",
-        "score": 7.6,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 19.2,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 4.5,
-          "test_site_seismicity": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-16T05:04:03.459781+00:00",
         "score": 7.6,
@@ -2083,12 +2065,23 @@
           "facility_security_incidents": 8.1,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-30T07:20:28.214834+00:00",
+        "score": 2.6,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 0.0,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 13.1,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 32,
+      "iaea_titles": 31,
       "npwmd_entries": 1204,
       "iaea_events": 20,
       "test_sites": 8
@@ -2130,12 +2123,12 @@
   "stats": [
     {
       "label": "Escalation Pressure",
-      "value": "5.0/100",
+      "value": "2.6/100",
       "delta": "BASELINE"
     },
     {
       "label": "IAEA Signals",
-      "value": "32",
+      "value": "31",
       "delta": "official indexed pages"
     },
     {
@@ -2171,15 +2164,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "Licensing Process for Nuclear Installations",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZndEQWxLbHdJVmh6bkQ1MnlJcmhIU0liZUJ3emxyTkw3VGNnY05TQ1ZDTzUyOU1rMlZVMVhvUXNtdk5GNldJSDBIbElST0l1T0FFVGx3ajNBSk9FOEZYY3Axc0pQdUJWU05PcE91QzhNbVdYM2lSX2NXMHhwQ3MtMkpZd1E1V2V5UDFJ?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261218T235632Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "IAEA Mission Reviews Bangladesh's Nuclear Infrastructure Ahead of First Nuclear Power Plant Operation",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV2lnanFvNUJoNnhjZUpVdTNmMXFFelFwSjNPRGtPYUcyWUdCc2h0cFU1Z0lxeDh6b3lLYnZfR1hPMER5bXlqVEktc2dpRlYzeGJzY0dHeGpwQzNPRUFkNzZkZXhVanotODRsOFpSX1ViOFN2Mmd6VTBfQVdHZzd1MENqRE84bURiOGdCWU5rSFI0aVNSRTU5dVZ3WUdYX1FRUmVCZ1pzZk92bEVRR1lJSHNRZ3hkSGtnczd2cFkzSWVZTVRsNDIwalNESXh2cEZNT0JfZjhCYVlSRTJQaWZV?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2195,15 +2179,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20261222T150000Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "XA0200010 NUCLEAR DISARMAMENT AND ONGOING MONITORING AND VERIFICATION IN IRAQ J. BAUTE International Atomic Energy Agency, Vienn",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pampxeTJ0Z0JWRDNHM2lFam5PcklZcXRDam95R2YyYXJsVUhmaTU3TUIxTEE4ZlNhbVRpWm1WZmNaNkUtbWtHSnhBSG9HUEdvS015cEMzUlJGQl9pU0ltM0d0dTZrSExNVG51Ylhva3pwckR2YUxxRV81bw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261221T144903Z",
           "source": "GoogleNews"
         },
         {
@@ -2438,6 +2413,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20261023T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Innovation and Resilience in a Changing World - Safeguards as a Shared Responsibility - Training Days | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mM0h6SEpFeWRoMEZtdHBqWk1UVTZUVmdia0Iza3pVWERzcXZGRTBmUWpyMFlySUtVb3ZQNGQtM3d4MFk4QUZIM0UyYw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261112T080000Z",
           "source": "GoogleNews"
         }
       ],
@@ -38640,86 +38624,6 @@
           "source": "USGS"
         },
         {
-          "id": "ci41148999",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1767034200630,
-          "magnitude": 1.92,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "14 km W of Johannesburg, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41148999",
-          "lon": -117.783333333333,
-          "lat": 35.3578333333333,
-          "depth_km": 5.7,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908999",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1767003460389,
-          "magnitude": 1.65,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "31 km SE of Mina, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908999",
-          "lon": -117.8641,
-          "lat": 38.1854,
-          "depth_km": 12.9733,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41148671",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766990611850,
-          "magnitude": 1.6,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "34 km E of Barstow, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41148671",
-          "lon": -116.647,
-          "lat": 34.929,
-          "depth_km": 6.49,
-          "source": "USGS"
-        },
-        {
-          "id": "ci41148591",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766984251190,
-          "magnitude": 1.95,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "10 km ESE of Coso Junction, CA",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41148591",
-          "lon": -117.844666666667,
-          "lat": 36.0135,
-          "depth_km": 3.16,
-          "source": "USGS"
-        },
-        {
-          "id": "nn00908991",
-          "site": "Nevada National Security Site",
-          "site_lat": 37.12,
-          "site_lon": -116.05,
-          "time": 1766979982647,
-          "magnitude": 2.79,
-          "magnitude_type": "ml",
-          "event_type": "earthquake",
-          "place": "77 km NE of Tonopah, Nevada",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00908991",
-          "lon": -116.5029,
-          "lat": 38.4623,
-          "depth_km": 7.253,
-          "source": "USGS"
-        },
-        {
           "id": "us7000u5vh",
           "site": "Chagai",
           "site_lat": 28.9,
@@ -38958,12 +38862,6 @@
     }
   },
   "events": [
-    {
-      "title": "XA0200010 NUCLEAR DISARMAMENT AND ONGOING MONITORING AND VERIFICATION IN IRAQ J. BAUTE International Atomic Energy Agency, Vienn",
-      "url": null,
-      "date": "2026-12-21",
-      "weight": 1.0
-    },
     {
       "title": "Exposure of a worker",
       "url": "https://www-news.iaea.org/ErfView.aspx?mId=7b6f1991-b52c-442e-85ff-4c16f8062f7e",
