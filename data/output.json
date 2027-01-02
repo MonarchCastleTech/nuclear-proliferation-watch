@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2027-01-02T07:12:14.791510+00:00",
+    "generated": "2027-01-02T18:44:29.787396+00:00",
     "mode": "live",
     "sources": [
       "IAEA official pages",
@@ -14,10 +14,10 @@
     "version": "2.0.0"
   },
   "early_warning": {
-    "issued_at": "2027-01-02T07:12:14.783751+00:00",
+    "issued_at": "2027-01-02T18:44:29.781454+00:00",
     "horizon": "0-30 days",
     "classification": "nuclear-escalation-pressure-not-test-or-weapon-probability",
-    "score": 4.8,
+    "score": 12.1,
     "level": "BASELINE",
     "confidence": "HIGH",
     "confidence_score": 100.0,
@@ -28,7 +28,7 @@
         "available": true,
         "score": 2.6,
         "current_14d_weight": 1.0,
-        "current_14d_titles": 7,
+        "current_14d_titles": 5,
         "baseline_periods": 8,
         "baseline_median": 1.0,
         "anomaly_z": 0.0,
@@ -61,12 +61,48 @@
         "id": "facility_security_incidents",
         "label": "IAEA-reported facility security incidents",
         "available": true,
-        "score": 19.7,
-        "current_30d_weight": 4.6,
+        "score": 56.0,
+        "current_30d_weight": 16.6,
         "baseline_months": 11,
         "baseline_median": 1.6,
-        "anomaly_z": 1.26,
+        "anomaly_z": 6.32,
         "evidence": [
+          {
+            "title": "Aerial and missile attacks on Shazand Petrochemical Complexes in Arak by the Zionist regime and the United States of America",
+            "url": "https://www-news.iaea.org/ErfView.aspx?mId=ef04b4f1-9f18-4401-996c-affab9a7e60b",
+            "country": "Iran, Islamic Republic of",
+            "event_date": "02 Jan 2027",
+            "ines": null,
+            "reported_by": "Iran Nuclear Regulatory Authority (INRA)",
+            "reported_date": "02 Jan 2027",
+            "description": "On 2nd of January 2027, the Iran Nuclear Regulatory Authority was informed that Shazand Petrochemical Complexes in Arak, which uses sealed radioactive sources for gauging, had been subjected to aerial and missile strikes by the Zionist regime and the United States of America. No increase in... Reported by Iran Nuclear Regulatory Authority (INRA) of Iran, Islamic Republic of on 02 Jan 2027. Last update on 02 Jan 2027",
+            "source": "IAEA NEWS",
+            "weight": 6.0
+          },
+          {
+            "title": "Aerial and missile attacks on Shahid Ahmadi Roshan (Natanz) Nuclear Facility by the Zionist regime and the United States of America",
+            "url": "https://www-news.iaea.org/ErfView.aspx?mId=bcca8b25-ee3d-45f2-833b-687dd57992e7",
+            "country": "Iran, Islamic Republic of",
+            "event_date": "02 Jan 2027",
+            "ines": null,
+            "reported_by": "Iran Nuclear Regulatory Authority (INRA)",
+            "reported_date": "02 Jan 2027",
+            "description": "On 2nd of January 2027, at approximately 13:50 Iran Standard Time (IRST), Iran Nuclear Regulatory Authority was informed that Shahid Ahmadi Roshan (Natanz) nuclear facility was subjected to aerial and missile attacks by the Zionist regime and the United States of America. Due to predetermined... Reported by Iran Nuclear Regulatory Authority (INRA) of Iran, Islamic Republic of on 02 Jan 2027. Last update on 02 Jan 2027",
+            "source": "IAEA NEWS",
+            "weight": 3.0
+          },
+          {
+            "title": "Aerial and missile attacks on Shahid Ayatollah Raisi (Isfahan) Nuclear Facility by the Zionist regime and the United States of America",
+            "url": "https://www-news.iaea.org/ErfView.aspx?mId=558ca534-b6cb-448a-88c1-b7be6835e491",
+            "country": "Iran, Islamic Republic of",
+            "event_date": "02 Jan 2027",
+            "ines": null,
+            "reported_by": "Iran Nuclear Regulatory Authority (INRA)",
+            "reported_date": "02 Jan 2027",
+            "description": "On 2nd of January 2027, early morning ,Iran Nuclear Regulatory Authority was informed that Shahid Ayatollah Raisi (Isfahan) nuclear facility was subjected to aerial and missile attacks by the Zionist regime and the United States of America. Due to predetermined safety provisions, no increase in... Reported by Iran Nuclear Regulatory Authority (INRA) of Iran, Islamic Republic of on 02 Jan 2027. Last update on 02 Jan 2027",
+            "source": "IAEA NEWS",
+            "weight": 3.0
+          },
           {
             "title": "Aerial and missile attacks on Shahid Alimohammadi (Fordow) Nuclear Facility by the Zionist regime and the United States of America",
             "url": "https://www-news.iaea.org/ErfView.aspx?mId=fc647500-5466-4c6b-8ce3-34982566a26e",
@@ -111,22 +147,20 @@
     "concurrence": {
       "active": false,
       "official_components": [],
-      "physical_components": [],
+      "physical_components": [
+        "facility_security_incidents"
+      ],
       "score_bonus": 0.0
     },
-    "alerts": [],
-    "history": [
+    "alerts": [
       {
-        "timestamp": "2026-10-17T15:57:10.616296+00:00",
-        "score": 0.9,
-        "level": "BASELINE",
-        "components": {
-          "iaea_safeguards_strain": 2.6,
-          "npwmd_designation_delta": 0.0,
-          "facility_security_incidents": 0.0,
-          "test_site_seismicity": 0.0
-        }
-      },
+        "id": "facility_security_incidents",
+        "title": "IAEA-reported facility security incidents",
+        "score": 56.0,
+        "level": "ELEVATED"
+      }
+    ],
+    "history": [
       {
         "timestamp": "2026-10-17T20:59:27.426544+00:00",
         "score": 0.9,
@@ -2095,14 +2129,25 @@
           "facility_security_incidents": 19.7,
           "test_site_seismicity": 0.0
         }
+      },
+      {
+        "timestamp": "2027-01-02T18:44:29.781454+00:00",
+        "score": 12.1,
+        "level": "BASELINE",
+        "components": {
+          "iaea_safeguards_strain": 2.6,
+          "npwmd_designation_delta": 0.0,
+          "facility_security_incidents": 56.0,
+          "test_site_seismicity": 0.0
+        }
       }
     ],
     "data_health": {
       "available_components": 4,
       "retained_components": [],
-      "iaea_titles": 64,
+      "iaea_titles": 70,
       "npwmd_entries": 1204,
-      "iaea_events": 21,
+      "iaea_events": 24,
       "test_sites": 8
     },
     "method": {
@@ -2142,12 +2187,12 @@
   "stats": [
     {
       "label": "Escalation Pressure",
-      "value": "4.8/100",
+      "value": "12.1/100",
       "delta": "BASELINE"
     },
     {
       "label": "IAEA Signals",
-      "value": "64",
+      "value": "70",
       "delta": "official indexed pages"
     },
     {
@@ -2471,15 +2516,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "IAEA Mission Reviews Bangladesh's Nuclear Infrastructure Ahead of First Nuclear Power Plant Operation",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV2lnanFvNUJoNnhjZUpVdTNmMXFFelFwSjNPRGtPYUcyWUdCc2h0cFU1Z0lxeDh6b3lLYnZfR1hPMER5bXlqVEktc2dpRlYzeGJzY0dHeGpwQzNPRUFkNzZkZXhVanotODRsOFpSX1ViOFN2Mmd6VTBfQVdHZzd1MENqRE84bURiOGdCWU5rSFI0aVNSRTU5dVZ3WUdYX1FRUmVCZ1pzZk92bEVRR1lJSHNRZ3hkSGtnczd2cFkzSWVZTVRsNDIwalNESXh2cEZNT0JfZjhCYVlSRTJQaWZV?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261223T100000Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "IAEA Director General's Introductory Statement to the Board of Governors",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSEwzMzYwQjVRakYxQnZmM0ppam5zLUdOSlZnMzMxeXk4b25DYnZGb3Zfa0lEd3A2ZFNCUWx0U0NmSFBIbXo3bWQyT0FJQlZYUkU3bVA3RTZ0UHY4NzM3OExDb2prXzlSZzltcUMxUFVSVURZMHJkbDY5MmRSYW95T2ZXbXh2M2tORG9fMmdNcVVSZ1FEbm5RbGx4TF9DM29INl9nMzhkYUFXaDg4dGMtcG1SMWwxTDdVQmhlMklSY3NEUmNMOEl2Vkxn?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2534,15 +2570,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "Site Pages - By Author",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdzdsZVpIYU9IT0NQVmYyOTh0NzhuYkh3enlYUkVpUFlMWnRnc0dwZHhGQTB0bnc0ZUpWZUoxSkltckdHd3ktZlQ1dHdfdXRGWEE1MmJTMlA4YXJXSlktbDBqb3dqOWp2NFJ3VHFMbVpGUFV0Qkx2MThJTWZxclhQaC1Td2R1TkZOdFgtTU9B?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20261223T125539Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "S T A T E M E N T",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YcDNZY3hQbzVOcnpsYVJUM05JN3Y1NHFseDhuclZmZUZfN1c4c1VTTnlIRjA3V0pTVkE3M3NWSWp4cTJjNXBIR3RkX3RTdHJxZjkzVlp4cENPVE9aUVJFQVNBZl9JN25Da01kQ1dMMG1Id3dzSFBJ?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2585,15 +2612,6 @@
           "language": "",
           "tone": 0,
           "seendate": "20260513T090056Z",
-          "source": "GoogleNews"
-        },
-        {
-          "title": "Past Events Listing",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQdXVkQVc3WlJBZldDNFJRVDdwUGs5cVZ6QU5CcGRpdXZfTXpxczktYngtdDRSa09BY2F3cFhicTRYNlhTU012cmJyUWNBMXNxQlBaemZabw?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20251110T232122Z",
           "source": "GoogleNews"
         },
         {
@@ -2651,15 +2669,6 @@
           "source": "GoogleNews"
         },
         {
-          "title": "International Conference on Radiation Protection and Safety: Promoting Harmonization, Enabling Innovation - News",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DUWZRbU5lbWFDendWVU96YmxkNGZIUzhWQXo3S1ZPREhjdHVSTlBXMmkwU2lMa04zRUlNSW5MUmZiME9zajZTRllLUi1qODlJUENvVHVR?oc=5",
-          "domain": "internationalatomicenergyagency",
-          "language": "",
-          "tone": 0,
-          "seendate": "20270101T014930Z",
-          "source": "GoogleNews"
-        },
-        {
           "title": "Videos",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lQm01SUNjLVdMQ1JZMzI5VE92eTBURjMxVUdtQldCUmNNVC1KRTNzNlZRd1Z2SUNuVDB1VUlFU2k0c3R3TTktZm9OOHY2cTZGUk1BZVpzdkhTV2U1?oc=5",
           "domain": "internationalatomicenergyagency",
@@ -2675,6 +2684,15 @@
           "language": "",
           "tone": 0,
           "seendate": "20260914T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA Mission Reviews Bangladesh's Nuclear Infrastructure Ahead of First Nuclear Power Plant Operation",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV2lnanFvNUJoNnhjZUpVdTNmMXFFelFwSjNPRGtPYUcyWUdCc2h0cFU1Z0lxeDh6b3lLYnZfR1hPMER5bXlqVEktc2dpRlYzeGJzY0dHeGpwQzNPRUFkNzZkZXhVanotODRsOFpSX1ViOFN2Mmd6VTBfQVdHZzd1MENqRE84bURiOGdCWU5rSFI0aVNSRTU5dVZ3WUdYX1FRUmVCZ1pzZk92bEVRR1lJSHNRZ3hkSGtnczd2cFkzSWVZTVRsNDIwalNESXh2cEZNT0JfZjhCYVlSRTJQaWZV?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261223T080000Z",
           "source": "GoogleNews"
         },
         {
@@ -2739,6 +2757,87 @@
           "tone": 0,
           "seendate": "20261023T070000Z",
           "source": "GoogleNews"
+        },
+        {
+          "title": "Japan’s ALPS-Treated Water Discharge Continues to Comply with International Safety Standards, IAEA Task Force Mission Confirms",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVmd2UzlpWUl2Q2lxRGRmS1ZTVTZBSER3M0FXcmJjU2lPazVocUdtTE96NTVWa2RhX1JIV0ZmNFR1ZmlBdFA2ckJPM1R0dGlrWV9qajFiNnpyY2p6a0theUc3SlB4Uzg5clRpNHdMa2tyQUhDV2xGTHhic3BvajhubU9fMmxMbEl5ZWc1WGwyaUd2UnZrYW5lNEZhOUxVNW5YdEN4NDFDWHJhWXZXZEFDYl8tOS1kYVNUcThQRWVHaUFsSGNBSEE0M252UllYcDRrbEpvMXVrRnZ0NGM2V2lkWWUwMUdRQkZodzExLVdPLUQ0ZTJvLXhDOXRuM2xYUQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261211T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "International Symposium on Trends in Radiopharmaceuticals - News | IAEA",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40LUpJX1BDcXh4RGo0ZHM3WWlLTHBJOXBTUnBITkVZT0JkQlZ4eld0U3ZhdXFtSGdyaDRIMzRjVFhmaHlMQ1U2eTdFLUlOanE0dHc?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260512T093618Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "STATEMENT",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11ai1PTTE1VXo0RGpINVM1blFiSWZxVVFOV3pQSzNwc2NvanZUdnE2VnpkaEVjVWFPZjJMeGswOGRlakgxRlIyN3hTcXp1SUxUU1d4UDByWnZ6WXRnU3lvbFZyN0xDWDhqN1l3ZHJFME01c19l?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260915T163101Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "The Syrian Arab Republic Signs a Country Programme Framework (CPF) for 2026–2031",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdVdodVMyaGlROXplekhvY2hkNy1HNG9yOFRsNGhienZqNWI3SDF3aGp2ejZGVG05bnBMNW1Ba28xNnZ0M1FoSWdnM3hUZ3pZcWF0Ulc2bm14RTJ5QkFNQnd1WmxWUUVBLTBOWng5V2VSMGJ1S2pVME81dFNVVTRkdDRFMWloTF9MTVExc3RZR0dIVEk4ZEhvTFZ3Z2NUUkkwUVBHREN0Y3pjMXRhdlNqdUdJSW8?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20260916T070000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Update 375 – IAEA Director General Statement on Situation in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2tzZ1dPVS1HZUdJTUxzdzhtOF9pSmc3a3Jia3BxNzdjYzhGTGh5d1YyMTlmYUt5UDZtWFE2eVZKYnVyNnJTZmlocUhvdks2eVlUUzJQRU9CZjJjZUN4VjhWWVlYX1BJaDhBMk9RbnF5cFFsWEVaNUx5ay1UdUhiMEJqZkh6MzFSR2FleTJQZ2ZkNXk1NTk1ZkFhakFvZjZUbTlxZEVLbVM0T1RfaWloZQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261114T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "IAEA and Urenco Renew Partnership on Workforce Development, with Total Contributions Exceeding €1 Million",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOUVEOHVTMEg4TjdwUEdSQnRndTNYOE01QVdmRjVFUFZyVVFGNE55TkFKZC1FTldld3Z0QzFFdWJNbFdfckNWai1GY2s4YWdTV3dpT3FVcnVvUnVTelUxalQyMmJDQ0JfQ0xKNTlpckFmT1lMSTBfZVlrQUhWWXhjTHd0eEFScnBRSEJGdmluNDUxb1Vnc05FME53b3djSlp2eUZsWmhfQlN2VEl5b1FaeDNtZU9RXzc5V1ltYzB0WmJET2FaLUh0Y2NkUUh6ZHAtNXFlSnNrcFBzUQ?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261201T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdEhrSThqVnlwTzZMalphMHE0MGV4aEgyUE1lZlVEdXluZzUtV1l1bkxiN3NoNEdfTnZtMmIwSFZXR2ZKTVRaNkFTdHl6dEhJQ3p2VGJrUmFmSXBLVVZRN19fZUV0amRLeUZHUkp2LTR6M3JQbF9JYjFJYWw2a2J6ZnhnaERTbFRoMnNyQXVOVjh3eVRhY1V1V0Y4aGl5dnk5Z1dUUTNLczhNeUpWTU16SA?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261218T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Update 376 – IAEA Director General Statement on Situation in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObjJ0T2Fwcm5XcWk2dlJieVN1Yl9nT19lQzVuS2FPOVFOTHNnVkFlMDQybFotcVhqNmRxQmxSVGwyaHh4eFFNSnJCWTRreWlycDNKcm1XRjZuZUxtLU81MTZ4bEFJSDZVdy1WMTlDLTRHQXRua2E0bmVqcmVDbFFFcEdoZm1Vc2xFSGhCX19mU0w3TDZmeVNZbDlWNG1vMDlIRHcySzBKTjAzb0ljREVjSw?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20261119T080000Z",
+          "source": "GoogleNews"
+        },
+        {
+          "title": "Project Listing - CRP",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3QWJteEhIaXlaMHNNMFZ3bGQ0cmZVeUxlSVNDSXJldkx5VFlCQndZRXJKWDNzX3Y0SWF2RTJzTFBaLVNGYTRxQ2tRQWNReFNPWk50MWZfXzlfTG5YZTM2SzJHbTRBWGZxWjRpY2lENA?oc=5",
+          "domain": "internationalatomicenergyagency",
+          "language": "",
+          "tone": 0,
+          "seendate": "20251122T114753Z",
+          "source": "GoogleNews"
         }
       ],
       "query": "site:iaea.org (safeguards OR enrichment OR inspectors OR undeclared OR verification OR proliferation) when:120d",
@@ -2746,6 +2845,39 @@
     },
     "iaea_events": {
       "events": [
+        {
+          "title": "Aerial and missile attacks on Shahid Ahmadi Roshan (Natanz) Nuclear Facility by the Zionist regime and the United States of America",
+          "url": "https://www-news.iaea.org/ErfView.aspx?mId=bcca8b25-ee3d-45f2-833b-687dd57992e7",
+          "country": "Iran, Islamic Republic of",
+          "event_date": "02 Jan 2027",
+          "ines": null,
+          "reported_by": "Iran Nuclear Regulatory Authority (INRA)",
+          "reported_date": "02 Jan 2027",
+          "description": "On 2nd of January 2027, at approximately 13:50 Iran Standard Time (IRST), Iran Nuclear Regulatory Authority was informed that Shahid Ahmadi Roshan (Natanz) nuclear facility was subjected to aerial and missile attacks by the Zionist regime and the United States of America. Due to predetermined... Reported by Iran Nuclear Regulatory Authority (INRA) of Iran, Islamic Republic of on 02 Jan 2027. Last update on 02 Jan 2027",
+          "source": "IAEA NEWS"
+        },
+        {
+          "title": "Aerial and missile attacks on Shazand Petrochemical Complexes in Arak by the Zionist regime and the United States of America",
+          "url": "https://www-news.iaea.org/ErfView.aspx?mId=ef04b4f1-9f18-4401-996c-affab9a7e60b",
+          "country": "Iran, Islamic Republic of",
+          "event_date": "02 Jan 2027",
+          "ines": null,
+          "reported_by": "Iran Nuclear Regulatory Authority (INRA)",
+          "reported_date": "02 Jan 2027",
+          "description": "On 2nd of January 2027, the Iran Nuclear Regulatory Authority was informed that Shazand Petrochemical Complexes in Arak, which uses sealed radioactive sources for gauging, had been subjected to aerial and missile strikes by the Zionist regime and the United States of America. No increase in... Reported by Iran Nuclear Regulatory Authority (INRA) of Iran, Islamic Republic of on 02 Jan 2027. Last update on 02 Jan 2027",
+          "source": "IAEA NEWS"
+        },
+        {
+          "title": "Aerial and missile attacks on Shahid Ayatollah Raisi (Isfahan) Nuclear Facility by the Zionist regime and the United States of America",
+          "url": "https://www-news.iaea.org/ErfView.aspx?mId=558ca534-b6cb-448a-88c1-b7be6835e491",
+          "country": "Iran, Islamic Republic of",
+          "event_date": "02 Jan 2027",
+          "ines": null,
+          "reported_by": "Iran Nuclear Regulatory Authority (INRA)",
+          "reported_date": "02 Jan 2027",
+          "description": "On 2nd of January 2027, early morning ,Iran Nuclear Regulatory Authority was informed that Shahid Ayatollah Raisi (Isfahan) nuclear facility was subjected to aerial and missile attacks by the Zionist regime and the United States of America. Due to predetermined safety provisions, no increase in... Reported by Iran Nuclear Regulatory Authority (INRA) of Iran, Islamic Republic of on 02 Jan 2027. Last update on 02 Jan 2027",
+          "source": "IAEA NEWS"
+        },
         {
           "title": "Aerial and missile attacks on Shahid Alimohammadi (Fordow) Nuclear Facility by the Zionist regime and the United States of America",
           "url": "https://www-news.iaea.org/ErfView.aspx?mId=fc647500-5466-4c6b-8ce3-34982566a26e",
@@ -39242,6 +39374,42 @@
       "url": null,
       "date": "2026-12-29",
       "weight": 1.0
+    },
+    {
+      "title": "Aerial and missile attacks on Shazand Petrochemical Complexes in Arak by the Zionist regime and the United States of America",
+      "url": "https://www-news.iaea.org/ErfView.aspx?mId=ef04b4f1-9f18-4401-996c-affab9a7e60b",
+      "country": "Iran, Islamic Republic of",
+      "event_date": "02 Jan 2027",
+      "ines": null,
+      "reported_by": "Iran Nuclear Regulatory Authority (INRA)",
+      "reported_date": "02 Jan 2027",
+      "description": "On 2nd of January 2027, the Iran Nuclear Regulatory Authority was informed that Shazand Petrochemical Complexes in Arak, which uses sealed radioactive sources for gauging, had been subjected to aerial and missile strikes by the Zionist regime and the United States of America. No increase in... Reported by Iran Nuclear Regulatory Authority (INRA) of Iran, Islamic Republic of on 02 Jan 2027. Last update on 02 Jan 2027",
+      "source": "IAEA NEWS",
+      "weight": 6.0
+    },
+    {
+      "title": "Aerial and missile attacks on Shahid Ahmadi Roshan (Natanz) Nuclear Facility by the Zionist regime and the United States of America",
+      "url": "https://www-news.iaea.org/ErfView.aspx?mId=bcca8b25-ee3d-45f2-833b-687dd57992e7",
+      "country": "Iran, Islamic Republic of",
+      "event_date": "02 Jan 2027",
+      "ines": null,
+      "reported_by": "Iran Nuclear Regulatory Authority (INRA)",
+      "reported_date": "02 Jan 2027",
+      "description": "On 2nd of January 2027, at approximately 13:50 Iran Standard Time (IRST), Iran Nuclear Regulatory Authority was informed that Shahid Ahmadi Roshan (Natanz) nuclear facility was subjected to aerial and missile attacks by the Zionist regime and the United States of America. Due to predetermined... Reported by Iran Nuclear Regulatory Authority (INRA) of Iran, Islamic Republic of on 02 Jan 2027. Last update on 02 Jan 2027",
+      "source": "IAEA NEWS",
+      "weight": 3.0
+    },
+    {
+      "title": "Aerial and missile attacks on Shahid Ayatollah Raisi (Isfahan) Nuclear Facility by the Zionist regime and the United States of America",
+      "url": "https://www-news.iaea.org/ErfView.aspx?mId=558ca534-b6cb-448a-88c1-b7be6835e491",
+      "country": "Iran, Islamic Republic of",
+      "event_date": "02 Jan 2027",
+      "ines": null,
+      "reported_by": "Iran Nuclear Regulatory Authority (INRA)",
+      "reported_date": "02 Jan 2027",
+      "description": "On 2nd of January 2027, early morning ,Iran Nuclear Regulatory Authority was informed that Shahid Ayatollah Raisi (Isfahan) nuclear facility was subjected to aerial and missile attacks by the Zionist regime and the United States of America. Due to predetermined safety provisions, no increase in... Reported by Iran Nuclear Regulatory Authority (INRA) of Iran, Islamic Republic of on 02 Jan 2027. Last update on 02 Jan 2027",
+      "source": "IAEA NEWS",
+      "weight": 3.0
     },
     {
       "title": "Aerial and missile attacks on Shahid Alimohammadi (Fordow) Nuclear Facility by the Zionist regime and the United States of America",
